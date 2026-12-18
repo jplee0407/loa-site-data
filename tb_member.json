@@ -1,6 +1,6 @@
 {
  "table": "tb_member",
- "next_id": 2,
+ "next_id": 3,
  "rows": [
   {
    "member_id": 1,
@@ -19,6 +19,26 @@
    "biz_file_id": null,
    "status_cd": "ACTIVE",
    "reg_dt": "2026-12-18T09:00:00",
+   "last_login_dt": null,
+   "withdraw_dt": null
+  },
+  {
+   "member_id": 2,
+   "login_id": "jp0407",
+   "pwd_hash": "sha256$u9xbcp4a$49c3d056cd5b672c08954dba5a85da24521e2797fd7d9eab14e893fe699695ee",
+   "member_nm": "홍길동",
+   "email": "jplee@to21.co.kr",
+   "phone_no": "010-1234-5678",
+   "company_nm": "(주)티오이십일",
+   "biz_no": "123-45-65789",
+   "ceo_nm": "테스트",
+   "company_size_cd": "MEDIUM",
+   "zip_cd": "06631",
+   "addr1": "서울특별시 서초구 서초대로 350 (서초동, 동아빌라트)",
+   "addr2": "12",
+   "biz_file_id": 8,
+   "status_cd": "ACTIVE",
+   "reg_dt": "2026-12-18T22:09:20",
    "last_login_dt": null,
    "withdraw_dt": null
   }
