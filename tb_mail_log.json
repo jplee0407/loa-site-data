@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 2,
+ "next_id": 3,
  "rows": [
   {
    "mail_id": 1,
@@ -9,6 +9,14 @@
    "subject": "[LOA] 인증코드",
    "body": "인증코드: 575025 (5분간 유효)",
    "reg_dt": "2026-12-18T22:06:32"
+  },
+  {
+   "mail_id": 2,
+   "mail_kind_cd": "AUTH_CODE",
+   "to_addr": "jplee@to21.co.kr",
+   "subject": "[LOA] 인증코드",
+   "body": "인증코드: 293368 (5분간 유효)",
+   "reg_dt": "2026-12-18T22:09:01"
   }
  ]
 }
