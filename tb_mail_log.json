@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 5,
+ "next_id": 6,
  "rows": [
   {
    "mail_id": 1,
@@ -33,6 +33,14 @@
    "subject": "[LOA] 관리자 로그인 인증코드",
    "body": "인증코드: 668515 (5분간 유효)",
    "reg_dt": "2026-12-18T22:25:00"
+  },
+  {
+   "mail_id": 5,
+   "mail_kind_cd": "AUTH_CODE",
+   "to_addr": "lead@example.com",
+   "subject": "[LOA] 관리자 로그인 인증코드",
+   "body": "인증코드: 420179 (5분간 유효)",
+   "reg_dt": "2026-12-18T22:26:13"
   }
  ]
 }
