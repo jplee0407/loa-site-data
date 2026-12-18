@@ -1,6 +1,6 @@
 {
  "table": "tb_file",
- "next_id": 9,
+ "next_id": 10,
  "rows": [
   {
    "file_id": 1,
@@ -65,6 +65,14 @@
    "file_size": 99371,
    "storage_path": "files/u/8_TO21_사업자등록증.pdf",
    "reg_dt": "2026-12-18T22:09:16"
+  },
+  {
+   "file_id": 9,
+   "file_nm": "참조권 구매신청서_7440-02-0_A-20261218-0001-v1.pdf",
+   "mime_type": "application/pdf",
+   "file_size": 2414359,
+   "storage_path": "files/u/9_참조권_구매신청서_7440-02-0_A-20261218-0001-v1.pdf",
+   "reg_dt": "2026-12-18T22:13:00"
   }
  ]
 }
