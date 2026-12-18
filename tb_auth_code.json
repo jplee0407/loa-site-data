@@ -1,6 +1,6 @@
 {
  "table": "tb_auth_code",
- "next_id": 5,
+ "next_id": 6,
  "rows": [
   {
    "code_id": 1,
@@ -37,6 +37,15 @@
    "expire_dt": "2026-12-18T22:31:11",
    "used_yn": "Y",
    "reg_dt": "2026-12-18T22:26:12"
+  },
+  {
+   "code_id": 5,
+   "purpose_cd": "ADMIN_LOGIN",
+   "target_email": "lead@example.com",
+   "auth_code": "170506",
+   "expire_dt": "2026-12-18T22:32:16",
+   "used_yn": "N",
+   "reg_dt": "2026-12-18T22:27:16"
   }
  ]
 }
