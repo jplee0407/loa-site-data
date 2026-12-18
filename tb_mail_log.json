@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 8,
+ "next_id": 9,
  "rows": [
   {
    "mail_id": 1,
@@ -57,6 +57,14 @@
    "subject": "[LOA] 비판매물질 문의 – 예시화학(주) / 메탄올",
    "body": "예시화학(주) 홍길동(hong@example.com, 010-0000-0000) · 메탄올(67-56-1) · 1~10톤",
    "reg_dt": "2026-12-18T22:36:36"
+  },
+  {
+   "mail_id": 8,
+   "mail_kind_cd": "OWNER_CHANGE",
+   "to_addr": "head@example.com",
+   "subject": "[LOA] 실무 담당자 지정 – 니켈",
+   "body": "(주)티오이십일 / 니켈 1~10톤 구매요청의 실무 담당자로 지정되었습니다.",
+   "reg_dt": "2026-12-18T22:42:41"
   }
  ]
 }
