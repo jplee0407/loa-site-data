@@ -276,49 +276,49 @@
    "product_id": 5,
    "item_cd": "OP",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
    "item_cd": "T0",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
    "item_cd": "T1",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
    "item_cd": "T2",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
    "item_cd": "T3",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
    "item_cd": "RISK",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
    "item_cd": "ADM",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
    "item_cd": "DOC",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": 1000000
   },
   {
    "product_id": 5,
