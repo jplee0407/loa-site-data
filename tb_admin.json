@@ -13,8 +13,8 @@
    "tel_no": "02-0000-1000",
    "email": "lead@example.com",
    "status_cd": "ACTIVE",
-   "fail_cnt": 1,
-   "last_login_dt": "2026-12-18T22:25:16",
+   "fail_cnt": 0,
+   "last_login_dt": "2026-12-18T22:26:25",
    "reg_dt": "2026-12-18T09:00:00"
   },
   {
