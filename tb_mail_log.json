@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 7,
+ "next_id": 8,
  "rows": [
   {
    "mail_id": 1,
@@ -49,6 +49,14 @@
    "subject": "[LOA] 관리자 로그인 인증코드",
    "body": "인증코드: 170506 (5분간 유효)",
    "reg_dt": "2026-12-18T22:27:18"
+  },
+  {
+   "mail_id": 7,
+   "mail_kind_cd": "INQUIRY",
+   "to_addr": "kreach@to21.co.kr",
+   "subject": "[LOA] 비판매물질 문의 – 예시화학(주) / 메탄올",
+   "body": "예시화학(주) 홍길동(hong@example.com, 010-0000-0000) · 메탄올(67-56-1) · 1~10톤",
+   "reg_dt": "2026-12-18T22:36:36"
   }
  ]
 }
