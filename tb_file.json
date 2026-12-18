@@ -1,6 +1,6 @@
 {
  "table": "tb_file",
- "next_id": 11,
+ "next_id": 12,
  "rows": [
   {
    "file_id": 1,
@@ -81,6 +81,14 @@
    "file_size": 7730,
    "storage_path": "files/u/10_KICA_로고.png",
    "reg_dt": "2026-12-18T22:47:00"
+  },
+  {
+   "file_id": 11,
+   "file_nm": "티오이십일로고.png",
+   "mime_type": "image/png",
+   "file_size": 33331,
+   "storage_path": "files/u/11_티오이십일로고.png",
+   "reg_dt": "2026-12-18T22:47:17"
   }
  ]
 }
