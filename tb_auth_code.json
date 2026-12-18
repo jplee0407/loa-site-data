@@ -1,5 +1,15 @@
 {
  "table": "tb_auth_code",
- "next_id": 1,
- "rows": []
+ "next_id": 2,
+ "rows": [
+  {
+   "code_id": 1,
+   "purpose_cd": "SIGNUP",
+   "target_email": "jplee@to21.co.kr",
+   "auth_code": "575025",
+   "expire_dt": "2026-12-18T22:11:30",
+   "used_yn": "N",
+   "reg_dt": "2026-12-18T22:06:30"
+  }
+ ]
 }
