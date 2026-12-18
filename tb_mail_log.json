@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 3,
+ "next_id": 4,
  "rows": [
   {
    "mail_id": 1,
@@ -17,6 +17,14 @@
    "subject": "[LOA] 인증코드",
    "body": "인증코드: 293368 (5분간 유효)",
    "reg_dt": "2026-12-18T22:09:01"
+  },
+  {
+   "mail_id": 3,
+   "mail_kind_cd": "UPLOAD",
+   "to_addr": "kreach@to21.co.kr, kim@example.com",
+   "subject": "[LOA] 날인본 업로드 – (주)티오이십일 / 니켈",
+   "body": "(주)티오이십일 홍길동님이 니켈(7440-02-0) 1~10톤 날인본 업로드을(를) 했습니다.",
+   "reg_dt": "2026-12-18T22:13:12"
   }
  ]
 }
