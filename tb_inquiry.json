@@ -1,5 +1,13 @@
 {
  "table": "tb_inquiry",
- "next_id": 1,
- "rows": []
+ "next_id": 2,
+ "rows": [
+  {
+   "inquiry_id": 1,
+   "member_id": 1,
+   "product_id": 5,
+   "band_no": 0,
+   "reg_dt": "2026-12-18T22:36:34"
+  }
+ ]
 }
