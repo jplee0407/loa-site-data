@@ -1,5 +1,24 @@
 {
  "table": "tb_application",
- "next_id": 1,
- "rows": []
+ "next_id": 2,
+ "rows": [
+  {
+   "app_id": 1,
+   "member_id": 2,
+   "product_id": 1,
+   "cart_item_id": 1,
+   "reg_dt": "2026-12-18T22:12:14",
+   "form_cd": "KCIA",
+   "form_version_no": 1,
+   "band_no": 0,
+   "opt_json": "{\"doc\":true,\"exp\":true,\"risk\":false}",
+   "cu_cd": "X",
+   "buyer_json": "{\"co\":\"(주)티오이십일\",\"no\":\"\",\"addr\":\"서울특별시 서초구 서초대로 350 (서초동, 동아빌라트) 12\",\"ceo\":\"테스트\",\"date\":\"2026-12-18\"}",
+   "amount_krw": 15000000,
+   "status_cd": "UPLOAD_WAIT",
+   "owner_admin_id": 3,
+   "upd_dt": "2026-12-18T22:12:14",
+   "cancel_dt": null
+  }
+ ]
 }
