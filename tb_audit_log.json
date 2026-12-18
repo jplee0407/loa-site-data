@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 43,
+ "next_id": 44,
  "rows": [
   {
    "log_id": 1,
@@ -421,6 +421,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-18T22:36:02"
+  },
+  {
+   "log_id": 43,
+   "actor_type_cd": "MEMBER",
+   "actor_id": "hong01",
+   "action_cd": "CREATE",
+   "target": "문의 67-56-1",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-18T22:36:37"
   }
  ]
 }
