@@ -44,7 +44,7 @@
    "target_email": "lead@example.com",
    "auth_code": "170506",
    "expire_dt": "2026-12-18T22:32:16",
-   "used_yn": "N",
+   "used_yn": "Y",
    "reg_dt": "2026-12-18T22:27:16"
   }
  ]
