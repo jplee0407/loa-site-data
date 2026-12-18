@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 32,
+ "next_id": 33,
  "rows": [
   {
    "log_id": 1,
@@ -311,6 +311,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-18T22:30:13"
+  },
+  {
+   "log_id": 32,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "판매자 정보: 사업자등록번호",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-18T22:30:35"
   }
  ]
 }
