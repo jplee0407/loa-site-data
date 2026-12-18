@@ -1,5 +1,86 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 1,
- "rows": []
+ "next_id": 9,
+ "rows": [
+  {
+   "hist_id": 1,
+   "product_id": 5,
+   "item_cd": "OP",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 2,
+   "product_id": 5,
+   "item_cd": "T0",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 3,
+   "product_id": 5,
+   "item_cd": "T1",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 4,
+   "product_id": 5,
+   "item_cd": "T2",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 5,
+   "product_id": 5,
+   "item_cd": "T3",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 6,
+   "product_id": 5,
+   "item_cd": "RISK",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 7,
+   "product_id": 5,
+   "item_cd": "ADM",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 8,
+   "product_id": 5,
+   "item_cd": "DOC",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": 1000000,
+   "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  }
+ ]
 }
