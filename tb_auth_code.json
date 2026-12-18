@@ -1,6 +1,6 @@
 {
  "table": "tb_auth_code",
- "next_id": 2,
+ "next_id": 3,
  "rows": [
   {
    "code_id": 1,
@@ -10,6 +10,15 @@
    "expire_dt": "2026-12-18T22:11:30",
    "used_yn": "N",
    "reg_dt": "2026-12-18T22:06:30"
+  },
+  {
+   "code_id": 2,
+   "purpose_cd": "SIGNUP",
+   "target_email": "jplee@to21.co.kr",
+   "auth_code": "293368",
+   "expire_dt": "2026-12-18T22:13:59",
+   "used_yn": "N",
+   "reg_dt": "2026-12-18T22:08:59"
   }
  ]
 }
