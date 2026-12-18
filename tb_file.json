@@ -1,6 +1,6 @@
 {
  "table": "tb_file",
- "next_id": 10,
+ "next_id": 11,
  "rows": [
   {
    "file_id": 1,
@@ -73,6 +73,14 @@
    "file_size": 2414359,
    "storage_path": "files/u/9_참조권_구매신청서_7440-02-0_A-20261218-0001-v1.pdf",
    "reg_dt": "2026-12-18T22:13:00"
+  },
+  {
+   "file_id": 10,
+   "file_nm": "KICA 로고.png",
+   "mime_type": "image/png",
+   "file_size": 7730,
+   "storage_path": "files/u/10_KICA_로고.png",
+   "reg_dt": "2026-12-18T22:47:00"
   }
  ]
 }
