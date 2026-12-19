@@ -30,7 +30,7 @@
   {
    "member_id": 2,
    "login_id": "jp0407",
-   "pwd_hash": "sha256$u9xbcp4a$49c3d056cd5b672c08954dba5a85da24521e2797fd7d9eab14e893fe699695ee",
+   "pwd_hash": "pbkdf2_sha256$600000$CzzYkmZHdekYL/eTJE4eJg==$IrTC5Qcuy58Ao5unRqo1Mzok9qTr75JOI0bLA2trCLk=",
    "member_nm": "enc:v1:X2+Ca0JpOv2Bl4+kwS7oC5f+52JGEFykCcm3Vf6fww8Q2M17KA==",
    "email": "enc:v1:6tyUn+dYPZGwSVCV3L4JKpjAvRv0h80+rNzG4Q6yGP8srukK0vCqsOYbeU4=",
    "email_bidx": "904ab4853258b5fa7960aeecdcc2f48a81d266de5768ae39020a8ae777c683d1",
@@ -49,7 +49,7 @@
    "status_cd": "ACTIVE",
    "fail_cnt": 0,
    "reg_dt": "2026-12-18T22:09:20",
-   "last_login_dt": "2026-12-18T22:16:48",
+   "last_login_dt": "2026-12-20T04:28:36",
    "withdraw_dt": null
   },
   {
