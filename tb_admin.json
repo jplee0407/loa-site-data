@@ -10,7 +10,7 @@
    "position_nm": "팀장",
    "dept_nm": "규제본부",
    "role_cd": "LEAD",
-   "tel_no": "02-0000-1000",
+   "tel_no": "02-0000-1234",
    "email": "lead@example.com",
    "status_cd": "ACTIVE",
    "fail_cnt": 0,
