@@ -1,6 +1,6 @@
 {
  "table": "tb_member",
- "next_id": 3,
+ "next_id": 4,
  "rows": [
   {
    "member_id": 1,
@@ -51,6 +51,31 @@
    "reg_dt": "2026-12-18T22:09:20",
    "last_login_dt": "2026-12-18T22:16:48",
    "withdraw_dt": null
+  },
+  {
+   "member_id": 3,
+   "login_id": "jp8888",
+   "pwd_hash": "pbkdf2_sha256$600000$Qw3vqvAsCqGDHXp9m4oQnA==$YNXa6ACeykj5FBt9LpRjWKPWRLLs+de6SuhZwl6dnZ8=",
+   "member_nm": "enc:v1:96BcISwqYq2kNTRNc9prElbayBFRf6ZnkB8fwDaeLnvu0Vc+aQ==",
+   "email": "enc:v1:P1/5iiYsDlJHtide2+p9BAojj46KBJgX9ZNBuDCCrYoFAqPxCobqWC0EBL9ioCKCtg==",
+   "phone_no": "enc:v1:vGeYW9xgNhkfZ+qdNcOnPqVCC4g1YntrGXLRgJBtsMmgWMnwdNlB6F0=",
+   "position_nm": "",
+   "company_nm": "예시화학(주)",
+   "homepage_url": "www.example.com",
+   "company_tel_no": "02-000-0000",
+   "biz_no": "123-45-67890",
+   "ceo_nm": "김대표",
+   "company_size_cd": "MEDIUM",
+   "zip_cd": "06631",
+   "addr1": "서울특별시 서초구 서초대로 350",
+   "addr2": "3층",
+   "biz_file_id": 13,
+   "status_cd": "ACTIVE",
+   "fail_cnt": 0,
+   "reg_dt": "2026-12-20T03:19:41",
+   "last_login_dt": null,
+   "withdraw_dt": null,
+   "email_bidx": "a7592090ecb3846d9d5b759cf6eea622cafbc50cc9926948bb4d7b86c63bf4a2"
   }
  ]
 }
