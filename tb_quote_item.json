@@ -9,8 +9,8 @@
    "band_no": 0,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "Y",
-   "amount_krw": 15100000,
-   "lines_json": "[{\"k\":\"op\",\"g\":1,\"n\":\"협의체 운영비용\",\"v\":9800000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":9800000},{\"k\":\"t0\",\"g\":1,\"n\":\"시험자료 참조권 (1~10톤)\",\"v\":1200000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":1200000},{\"k\":\"adm\",\"g\":1,\"n\":\"컨설팅 기관의 참조권 행정비용\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"doc\",\"g\":2,\"n\":\"개별등록서류 작성 대행\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"exp\",\"g\":2,\"n\":\"위해성에 관한 자료 - 노출 시나리오 작성\",\"v\":null,\"cur\":\"KRW\",\"alpha\":true,\"krw\":0},{\"k\":\"stamp\",\"g\":3,\"n\":\"전자수입인지(행정수수료) · 중소기업(중기업)\",\"v\":100000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":100000}]"
+   "amount_krw": "enc:v1:CHsmqw0752NHwjtVv8lTVdiqUCvoVwBj6xZUmPBXCKBGrE1S",
+   "lines_json": "enc:v1:B1EGF2pejslpv/qLDni0pDVM/KSgaO5WoLf/9nXArydWcFvqMy8Rkp2i3ULlu0DmaOnN65p8sEbrb32NvDj0ySck+/FiU75DvrUdSCNRy4PoLRDKGHvKPVX+9E9Txj7j8iFbBoYGnz5XJCMAFKYl0XWL0Vra8CUVA1FDVXs4slONzivaSRYuKBXdtHI6Nn/LkcODW3CBAmfhcb+mHC/3QD3hzXwBu4erB5k37fgZtiitdEGaRaKTLxnyaDCp7Jy0zWJ92MgToCcSX1NFpK+XL9y70Jnn/ApfBRUxk3KVdg+7fE7FMPUFQpDR5nMNA2WPYDsOYTs+17JV5KVxAlKWjRFsrzXSezPr5j+X/rgXx/nxmmXyySf2rOhFn8JqqxrokYfZodkeXAFmziWLh2XdMOYLF5FtvDwubTxK3BJjuaKrjUgIVuokAvKQX5yHY209djYZsscDyNwjxnWvJ1IJdJRB208ZEkgQd7/+9k/Gl1mIOzo/ebby/81UgdbZ4w4Iy/G2MHYEh99N5RVlsZEN++d9ANKwh7GBIbo+qcA9EonF75kY/PWdxMBgCzJCgsbkDSU3fxMDfqJ4yaGQUUVs2fAwuQUqyCORFd7dWJtdYWqLejF/pLwhMo744gT+MkQoXmF6rsHmq06fbiJ6F+H+09evJKdgljJeIW4w3pNnTFW5eXZQEYgsHdZcdJSu4PMEfO8Evug3eojES7Uerpqev6OTaBN1UNiiJvAlfwVxkxOPSi8btPusyk7QXsTRK6nVOa6uHRiaOOo82oTRFFRqSKyTduFTVG/m2LeZNK/cOAmWyn37LTqMs7kfh3rEyhhTSbyZeKGB37M1etxXOLacrYkNAmITGhsj3D+LMAMQemkiIk4LuVoiT9iyoT3vgaF2bdmwwCWGvTc5GdZYkf8jAfGBNmrrwb8P0v86m/qZ3GVHYrZo0JtjgXhrJq4vwy1h4OdQ0w=="
   },
   {
    "quote_id": 1,
@@ -19,8 +19,8 @@
    "band_no": 0,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "N",
-   "amount_krw": 20010000,
-   "lines_json": "[{\"k\":\"op\",\"g\":1,\"n\":\"협의체 운영비용\",\"v\":7500000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":7500000},{\"k\":\"t0\",\"g\":1,\"n\":\"시험자료 참조권 (1~10톤)\",\"v\":5800,\"cur\":\"EUR\",\"alpha\":false,\"krw\":8410000},{\"k\":\"adm\",\"g\":1,\"n\":\"컨설팅 기관의 참조권 행정비용\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"doc\",\"g\":2,\"n\":\"개별등록서류 작성 대행\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"stamp\",\"g\":3,\"n\":\"전자수입인지(행정수수료) · 중소기업(중기업)\",\"v\":100000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":100000}]"
+   "amount_krw": "enc:v1:X5fjCkqUtz20D6/QE+lywlg5VOYdoshd7B0GWeFvnsJrRP2r",
+   "lines_json": "enc:v1:u8xp/ef6P1UhT4cwN41NEAyniARoa40V2pnj7sZWR+Xxs757DydluZxq/P/LXI1xY7nAXWKzk6zV1GJ2OLnRp+IjnLpPsoRYyjMgW9ox1mxnOqtm5N1u6nQO9oS+aFkm9JGZkV4h1jP7yW1rThSbs7H3sFhEK7yER1UhXQu8g6bAO3CakohVanvFZzFZZvP/b2wXPJ59/+QyrxW8aciNtiLFYP8WmAm9rPd4dQRt2qVjec9B1k/OkjrVCRzqNliotpbklQZRI3TGml9d4QeUx0bTfSUaShJje865fbcThEWS4aO/Sh+tIZVti+3ZoZ84+RaZepU/N52aez4ck+6BUgmGeCDgPxyFCAp1dt9IX2Ps4uKNDMlPtnvrYw/q/4e+Coo1pcPIy5NRiuBWAbvfQvc5J60npUUvgl7t290pGptkZsIn+eV3ucFou4fcEo0/CVP0hmCrM5t0920iQq19STxZpOOjhj1D8cokiQo6gX+AfpsAwug6bPLJh22MJBXUVBIKUNVaKWR8rJUlv8aXJ8MI01We1iLMNt7polNKsiqdfZwv7E3Sa13gwjTgdVB+nEiaEwPF3iSrAGMLTYN1hKxDygtayLKwcJYMqLQskxmR9Iu7A52cmCJ8/8VZpH1K7O6UN+2FZBSFkrKVjaYfiWr1RzIZPXrYfr9gXXGOKEzmCtzEe5yKrh69yoXuegzurSao6zqRvkq6j+iQu5mE5ZSt5GrSk89hJDS/k6HYCw5avN6t22hQ5lG1/I6b9UiQ0ZU5Rr9w9QFepM06shA3ZJi87h9TPDw="
   },
   {
    "quote_id": 2,
@@ -29,8 +29,8 @@
    "band_no": 0,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "N",
-   "amount_krw": 20010000,
-   "lines_json": "[{\"k\":\"op\",\"g\":1,\"n\":\"협의체 운영비용\",\"v\":7500000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":7500000},{\"k\":\"t0\",\"g\":1,\"n\":\"시험자료 참조권 (1~10톤)\",\"v\":5800,\"cur\":\"EUR\",\"alpha\":false,\"krw\":8410000},{\"k\":\"adm\",\"g\":1,\"n\":\"컨설팅 기관의 참조권 행정비용\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"doc\",\"g\":2,\"n\":\"개별등록서류 작성 대행\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"stamp\",\"g\":3,\"n\":\"전자수입인지(행정수수료) · 중소기업(중기업)\",\"v\":100000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":100000}]"
+   "amount_krw": "enc:v1:Ib2vEEEJyWlPwToeQynlOnGnZz/e1LHF9j8pZKQIdO2VqV45",
+   "lines_json": "enc:v1:+B6CJvzuu8/xk27oMEI+5WKmNNQfz17X12fOYsGq1bcJstQiRK/U+xJqT7BH3txQU/yPs+Kv+T7B0lMXdZGCToUjxpEnDgiPLxKVY6rs0WQIXqGVqQO9ARQfR9yNfQTryXQ0RFOXzTejDeESpi6QmWVSbC3Upe1TKvdmZUURGpfaj8a09PZVQ0PkR4SKkuSWF84DkKRZ9Mh0xfBaJfi/rYfQwDsYYpIVXEKEUBFINcWrHHcH3mAnHxED4QMij24RBThPwEv7obmoROZ1dRK2emQQqtUBTpHPW//2tpUBvgrkLKN160czTrP8mdK10aO2ek6hZN8Fl1A1Pq/KddUa2MjdniKnVuhfBnCx9ijTE5fKwCNO2NxTywdOM0d8aHjSXPq0/JiKU+mBJBmotdgJ1CosPmn1ljrj3mtzTQl+LD0GppsXzRncxXxDRwqHB3NcYAhrYT9K9ip/H8+A4kxeXFv5kiupKtEh8rwme+tMp9VDZxL+dXNJnnYrM1rwPvCOmRDX4THEynVf0a7efJtOFzqK0A0VpuFHHDcNONO4Axqix8ML5ENgR4g59D5fIZ8OyV78Z2hpgNdlfgORQdW23S3E6c2pQtAm7AKRWAqOXikdnHmSDhBaObzJ3hnBk/+O0NmOCV/dBjPH1qVgw/UKmncgyv2eLfyCdNsCjeIVfZ4MmmSThHQMex/Hww6FXoeBazYNZZ91sqgHeq+0WhxJa/qywryh285FP2a+ezyNaUe2HBO/1/XVL0impKDZopdgTpdcnp03cHT5PFdozl7wGKaHSH+oWAE="
   },
   {
    "quote_id": 3,
@@ -39,8 +39,8 @@
    "band_no": 0,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "N",
-   "amount_krw": 15100000,
-   "lines_json": "[{\"k\":\"op\",\"g\":1,\"n\":\"협의체 운영비용\",\"v\":9800000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":9800000},{\"k\":\"t0\",\"g\":1,\"n\":\"시험자료 참조권 (1~10톤)\",\"v\":1200000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":1200000},{\"k\":\"adm\",\"g\":1,\"n\":\"컨설팅 기관의 참조권 행정비용\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"doc\",\"g\":2,\"n\":\"개별등록서류 작성 대행\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"stamp\",\"g\":3,\"n\":\"전자수입인지(행정수수료) · 중소기업(중기업)\",\"v\":100000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":100000}]"
+   "amount_krw": "enc:v1:GKS9mNlQPu2WkuOIkqaeaPu7KdbsRWcSxnpYkZSdQB45Ske1",
+   "lines_json": "enc:v1:A/rZgJSFjxU2dL1grJg8j0Ph/XkHRqI9tGTPm3eaABt7eWhyybnGGeriXUl9mIWBUR27f/1nKfTQrtzkHiPhkfJW7ljgqhYaX/GoGWWPZy2u+gtVXgp1tOfL0uY7OkUW0c5blWLTWj5RNtcI3dZcmdmiW5u1RWUBlTB3YduohEV+2UuAq7PEYs80sAZ+QDO1Cs2waMALrxZOEs4jg+/GVVgjy3/NlTs5AHrHTjK7uD3G+P49xF7Lp3OmcPPbkioq0jO26nHYi3rMQbysjns0scObUmWWbaBlfI+Ly84T/3eceMOiNVOW3dLXRv6FKTF8bf4KME2P5vDrq+WdRiQSL0mFV9Vvf5YZukPlKx0bN1uEEdp+xQAEpPfcrzDQPt62ZevrSamFtIt20xEeq8YFjA0qcBR+z0LvnMm33DDV/heitEVWdbywPIMork34ZjE8a5kIt0zuPC/rlcbZy/YOajCCooyk40XCBCKiqx7hKjAr8H41VUELxXImHPU7P76KWFo5Dt/Z3XilJ7t9yVVNbvLCogsqRtjTLE65zf7fks3vu/784xIKarCNyw/gatn+aZ5W+q3eJ8HGSfb6HkP8HUlubViaUHbQpoIF1QkZuK5kuHD6HEGtipzO2ItABUziXCA3cZkY1NQV3WsUfEY20GJoQ8QgzdNSqv1QS6U1b+OItG9bgZqcaXJxcRIhJoywSn8OGSwSM1XL6OhSfQtw1EpXTR3QFlolfM5vsaQ6J/p0lO7OdJNul3PomKfil/0dP6VFXYxMyxCkJwm9ghaIx5zf4uiOkpqfK/g="
   },
   {
    "quote_id": 4,
@@ -49,8 +49,8 @@
    "band_no": 0,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "N",
-   "amount_krw": 15100000,
-   "lines_json": "[{\"k\":\"op\",\"g\":1,\"n\":\"협의체 운영비용\",\"v\":9800000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":9800000},{\"k\":\"t0\",\"g\":1,\"n\":\"시험자료 참조권 (1~10톤)\",\"v\":1200000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":1200000},{\"k\":\"adm\",\"g\":1,\"n\":\"컨설팅 기관의 참조권 행정비용\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"doc\",\"g\":2,\"n\":\"개별등록서류 작성 대행\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"stamp\",\"g\":3,\"n\":\"전자수입인지(행정수수료) · 중소기업(중기업)\",\"v\":100000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":100000}]"
+   "amount_krw": "enc:v1:ZgqCrfDEDlCcAFb+lWqVbSLRFL158pqiBOYppcyluFCQbvmy",
+   "lines_json": "enc:v1:3e//Ktoc3drMK8ZOpYvSwrnZ0Az7PhkreynOD09HgTPGvKRvRfGtb52zfoTOSpmGwjqtz2HMShdU5doq2kDtfF1whwyZ4tKWNOeH5apdl0dz7zhZatjLxMMowclaS3DAlu6ovDV6lLkkOBRlyjZuE116+J7s1NnHoZTXWJKHJAMwwUnl/oTRdNU1PG+Gu/hupejIGPasFIt3LZAy6+DfkSafILjjm8fLrKMwBiDJxm9fFzUnFfMSO3P6W23+Oynj3+1WP3PDnEjfTOtT9x0CGvEMmfZiuZ4c+O1n9iWYn4AC/jOX7xwNsUmAfa28m1NcnODcjjHMQjuXEGGk64kTDqYLHY62RaNfH17jg95NjrbQZwRRVkarnUyNslrIqB0u4ahRVT5pdHCk+k1gzCz68srzMYcdsWQBM80wGoCtGjzk+c06Am2qO2MNhbpu83jPkOMnIKfUW6UYqzSRyjFYLx9c2KAJ4116m5OUk9Ymj05+txwoB9ahrnbBV0N9ob3eRO0bTrBWeGX+x0K3taTDzvq+UO3smma+Dj2GESLjVQ+TaNpKyr7xHG3lJ1BuNPnZcWRmyF04/xf0rWQZ2qqiE9SjLUwg7pwtwGCflw1GiI8pJgJim+U7FeUGinohLlLumhGQaCshrw5OvmbYSW9Dmys5FRGOy6CesRZyx5CTAMWo64nUvXq2bVKmuZrGBDVNGP5WLZA0xgQmBsw/XaaKHgMZQPbjPRh2PvC+x+PMaHtF/HL0ksSL/75aEkF5XzQfGbRQdOeyihhpmkKzfrcWAO0tYTQbMrFSd2c="
   },
   {
    "quote_id": 5,
@@ -59,8 +59,8 @@
    "band_no": 0,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "N",
-   "amount_krw": 15100000,
-   "lines_json": "[{\"k\":\"op\",\"g\":1,\"n\":\"협의체 운영비용\",\"v\":9800000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":9800000},{\"k\":\"t0\",\"g\":1,\"n\":\"시험자료 참조권 (1~10톤)\",\"v\":1200000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":1200000},{\"k\":\"adm\",\"g\":1,\"n\":\"컨설팅 기관의 참조권 행정비용\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"doc\",\"g\":2,\"n\":\"개별등록서류 작성 대행\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"stamp\",\"g\":3,\"n\":\"전자수입인지(행정수수료) · 중소기업(중기업)\",\"v\":100000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":100000}]"
+   "amount_krw": "enc:v1:eRF+Ral+O8sSqKNLa9WMEpigJsr2S5zQa5vIbqA7RR4awFjF",
+   "lines_json": "enc:v1:D/qn9qqPMJqEhCCQFRcVz8L/iVIeXGQuRo9GhAMKCmu5Hl+l7cfFuyphtiJurd8zfw/E/awT9vRPKUyRUMZuJX644K8E/hQ/KjLG4NxHA1vudjYWYz2vcaipJR3GM7zKk8+4QFLp5D/PynzWcWzBirIIthRfoysj24vNcsMVoQMG4smaNi14pliUkeDEdCiXc3fQKfndb0Fho2zmrD5egQvFFFf0lRC00xPbqafAe09k9yjTJgyztapmL0CxPSazFMAnWrUrS/qYoBEzLSW5a3dMblRha7y9wUcf8oyXtQ3s8BMu1TP40BnH7I1kB7uHSCQGlg8A3Ll9QA8AB89UiwwvDWIREjOKI6kSVQrqEN8yHS7dhNX35aViQN7HDkUODf1iqElruDSQPVrLtXjnKlz+nOhTyooTvOoiFXquGPVKM6tLss+Nu7F7aGg30n7Nd+NJxP+TrtJ51SLEHl9ND4sa35EoBUXISrvjMe9yYIOy/YxLVY+Z8SKH9293XSrER2Xoz1OtdmGgPKnruFiqOaVnROFA4x4z+eC0bm0DA8JPJKBCfXnyjfEGB6OGjL7wqFjVO3jHkEIY1JzVMn9MYqqXU2f7gQZW5lwux2syHCWnQfro+/jl7PMow4dipjWZolf+surVIL2lMkYt3gmWKf6iZMLc+QN7VzUkvgfUVcC4o2H+vzEgMMFEOJrveix4MMyC+19Pv0r600kL0FXNlFq3TqeZL//cf8CFB6e4tnsreqf9cGZg5RvBGlp2oR8C91RDkIs4NT3WJDqK7fYl2LPUzy/PUnFt6dg="
   },
   {
    "quote_id": 6,
@@ -69,8 +69,8 @@
    "band_no": 0,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "N",
-   "amount_krw": 15100000,
-   "lines_json": "[{\"k\":\"op\",\"g\":1,\"n\":\"협의체 운영비용\",\"v\":9800000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":9800000},{\"k\":\"t0\",\"g\":1,\"n\":\"시험자료 참조권 (1~10톤)\",\"v\":1200000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":1200000},{\"k\":\"adm\",\"g\":1,\"n\":\"컨설팅 기관의 참조권 행정비용\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"doc\",\"g\":2,\"n\":\"개별등록서류 작성 대행\",\"v\":2000000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":2000000},{\"k\":\"stamp\",\"g\":3,\"n\":\"전자수입인지(행정수수료) · 중소기업(중기업)\",\"v\":100000,\"cur\":\"KRW\",\"alpha\":false,\"krw\":100000}]"
+   "amount_krw": "enc:v1:QME+roZutGuK7gWkqPVj0EOtRNZQC/80NATaF1E/7Qn/AQ0m",
+   "lines_json": "enc:v1:1W6wIkMEo3O+IMWAIU+ec2eHKkNeT/dZvnjre9RE3OCMVjoraRVHPDh5uRgIXprzlxyCs2tdD8hzlK1UoNgpNAO1UCZCqLFYCLJSEFXAuHN6Ai3eRO7Job8HenqO3YQRpbjFiri8m9z+KDvoyMIIpaj2maExF7Zlp+dvTi+jum+wOJ9XYi0QvSAoHtuogSB6WiW45B/C/VFC+4tj7TgS0fv0ZGbVI3sf6J/xqNZrfBBdbtGqnqVIYQ36jrtOf969F5VF4kLBcNkFjbDgl43BL1RFxFE5U6NkYZo0KXls4jDAa3G0BksqtdGovertK/wy3NfsHxosSswcop5Jb6YGukDWgfL9ohU+j61ZpzCUvBp10Y8wUlcuahYIj6W/3II5gcFmjZZghPGZmXljgLOxNSutQ4i0+5COTI4zhwrTtnXSh9FGAyR5LeBaQ+tpbI9vVYGquMGEDlADUXa24FI754RT/zdIIOXjwhJo5PWwR6O9wASi8mFQy+KxmCqSUzcJC32ic80Xap3jmzTo0Cz4FQGYXe3hEXSw+4ZbkDIdZv6hcip9uaQjnrRjL1q7seHFwOWrQhNNvI0y1ajnD7Nb6CAGNJZ4NFhYMuPnnhWslH8Zgcbc5XMvO0nCBQ3+ayU43OonV0DVweCqoM5EHqhqFH548XKHbiaXozkObFoliaFJPXCaNjbhKWjA5ZH3Nd2DIBnwowjFJq2H2ieqJ+4UAUORr1oL9GuKucXk3LmCyLJ8iYQph3LrB/91aQoNAWlkNSdODMvoK7d7O2dbbCXSeXLTBx+xV6L6TGM="
   }
  ]
 }

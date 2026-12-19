@@ -5,97 +5,97 @@
   {
    "mail_id": 1,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "jplee@to21.co.kr",
+   "to_addr": "enc:v1:OPJI7boMQiEmQDHJNJNnaKxUa0uej20htEltM0GSoZEQJNMNCZZ05VCN0Ys=",
    "subject": "[LOA] 인증코드",
-   "body": "인증코드: 575025 (5분간 유효)",
+   "body": "enc:v1:EjCcU2jKAlwUwOls0pUvLgpBJ4nIq2aZZbHLgi06rVPqfyKrpKCAsWjn//fcXC9U8nA68BbU31oFRcitcI28j9M=",
    "reg_dt": "2026-12-18T22:06:32"
   },
   {
    "mail_id": 2,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "jplee@to21.co.kr",
+   "to_addr": "enc:v1:lhmQ0DiIgJvOWwlJS7C4cl/icxiiqr3PdILzO1io7slyZM95ndgwjAl60UY=",
    "subject": "[LOA] 인증코드",
-   "body": "인증코드: 293368 (5분간 유효)",
+   "body": "enc:v1:WidLHxhJIp2SdLsPRv+Nwp4WwjGKqlF8nOGBnLnm0wrQwK8KVLljB6Om30DHZ8wTQIx2H/SZjm8T4NpzaKAQ1vE=",
    "reg_dt": "2026-12-18T22:09:01"
   },
   {
    "mail_id": 3,
    "mail_kind_cd": "UPLOAD",
-   "to_addr": "kreach@to21.co.kr, kim@example.com",
+   "to_addr": "enc:v1:rpRQTHwd9RRWkTrVrUvQThhA6aMJJd3y3fJg8FwAsxwEOSbhVpZsXaNZkPHqVt0GbzZ6Fndytqi8hrelCVE=",
    "subject": "[LOA] 날인본 업로드 – (주)티오이십일 / 니켈",
-   "body": "(주)티오이십일 홍길동님이 니켈(7440-02-0) 1~10톤 날인본 업로드을(를) 했습니다.",
+   "body": "enc:v1:cNG3k0evXS4BTnXs7f4mOU4YTSNmJF4qRngbIWKrhIT94pKBpWsHqg+wmSXOz/L46GrjZD1tpZYL7JdZOWJoBIlyZ23IElaXwwHfxpIAiGBriwKhBhHQvaFfRvneOBis3C4geHKf1D+kFzJLTjasZ5B387J1vHD3IOtuPFLinV1CIY/8",
    "reg_dt": "2026-12-18T22:13:12"
   },
   {
    "mail_id": 4,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "lead@example.com",
+   "to_addr": "enc:v1:Ak8uewh9xT7EA6iy1TYTFAoer94hToFkmfLlTp4ei71/gQUt8HFt7V+RPsE=",
    "subject": "[LOA] 관리자 로그인 인증코드",
-   "body": "인증코드: 668515 (5분간 유효)",
+   "body": "enc:v1:7PzdgKGEDo2SbavMHvbonmB76c/ekE/wBsZQFjQXLC3bKB7dV854PRJWqwg0Ld9GXbhi+XKztZ2Dqg8Wo3Md7WU=",
    "reg_dt": "2026-12-18T22:25:00"
   },
   {
    "mail_id": 5,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "lead@example.com",
+   "to_addr": "enc:v1:oNVdGAQ0F0I1gGu0Ty3slFXKjvljZnfRINQmpgXY9zHbOAkk0MKcw/iExyE=",
    "subject": "[LOA] 관리자 로그인 인증코드",
-   "body": "인증코드: 420179 (5분간 유효)",
+   "body": "enc:v1:e+Fh4aIR5DjLzH768AZoe6zjq4TL5v4NX/HHkzV6AMQESmQYuLQdvst4f176CD/RXzNU5m+yYjxl9rPcdpJsCoE=",
    "reg_dt": "2026-12-18T22:26:13"
   },
   {
    "mail_id": 6,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "lead@example.com",
+   "to_addr": "enc:v1:LhnWIUsmrkKpBIUVh+AnuYs9qO6DwIfjZf8Zs80ns88Ienbx1k9SHlfx47s=",
    "subject": "[LOA] 관리자 로그인 인증코드",
-   "body": "인증코드: 170506 (5분간 유효)",
+   "body": "enc:v1:NFP8HJrUYJyTe81T3s6cFOGmGzJpTsMpLlDdvGi7IXnwoRnuVZfLovFaLpU3QrJcHF1mlpmkBR5vp8OYBpl2JzU=",
    "reg_dt": "2026-12-18T22:27:18"
   },
   {
    "mail_id": 7,
    "mail_kind_cd": "INQUIRY",
-   "to_addr": "kreach@to21.co.kr",
+   "to_addr": "enc:v1:WeZjAstyt/ayufpXOCzBRvDsGs1F0XEwUNWkCExKXnORM47dryRXspgUJBJd",
    "subject": "[LOA] 비판매물질 문의 – 예시화학(주) / 메탄올",
-   "body": "예시화학(주) 홍길동(hong@example.com, 010-0000-0000) · 메탄올(67-56-1) · 1~10톤",
+   "body": "enc:v1:dUruY0Bp+I9Sh9j88VaJtsSPwqBavHzDokZxu1tVxaBEoX4fW6ZomboHfEhZaaZpB9U1oHlkkCSPYe5BzYcD8hufOioSVQPE98P3vAqmT+vIii3VvQCUUVpk/nDrmM1slKKVoyzRvkXPZpIqNcaQmaEw+Az2yLIoTw==",
    "reg_dt": "2026-12-18T22:36:36"
   },
   {
    "mail_id": 8,
    "mail_kind_cd": "OWNER_CHANGE",
-   "to_addr": "head@example.com",
+   "to_addr": "enc:v1:0EUeFCIngDl3oL8KXYokh69EHPj7T0qFC2zq4/5U5m03OelvUyQuuq5OmxQ=",
    "subject": "[LOA] 실무 담당자 지정 – 니켈",
-   "body": "(주)티오이십일 / 니켈 1~10톤 구매요청의 실무 담당자로 지정되었습니다.",
+   "body": "enc:v1:EVL8J6W7biNCKrmvEziRDoDo7OzzYYm+66wbrZkoLW8gBFV/Hrwx7fpCNJN4vnCcqCIJdaYB2y1uSUCp3jOTREDUeH8DK7AuJHOpSmJk0KJ3/im+ndafBF+RvD9nvBwtIvg4dwoX/DU3JpwUvTla7KE77oDPdx1wfInjNA==",
    "reg_dt": "2026-12-18T22:42:41"
   },
   {
    "mail_id": 9,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "lead@example.com",
+   "to_addr": "enc:v1:TjmYl4HDqIFflPXVKWwWL7uFK+syPMGRAOfMDnlfakeYBnNaHsB4nvQhDuI=",
    "subject": "[LOA] 관리자 로그인 인증코드",
-   "body": "인증코드: 286755 (5분간 유효)",
+   "body": "enc:v1:xxLJr41Ol/Q/ZrIWXRiaGUVpEhsKEMIkDRaYV6jNdnlTED/g3K5P7sr0F8KivLHa+HaZD2755KrLwJ8gxo+kkwI=",
    "reg_dt": "2026-12-18T22:56:15"
   },
   {
    "mail_id": 10,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "lead@example.com",
+   "to_addr": "enc:v1:cvnJSCuF+FYChFiwtJXGLwg5F5bzRE6EYKc5vIQ8nRXJXz7qcfdLi1embog=",
    "subject": "[LOA] 관리자 로그인 인증코드",
-   "body": "인증코드: 370515 (5분간 유효)",
+   "body": "enc:v1:wI/Zev9RVunAgUD8kBPESow3ErpWdQLWmNhXmC9t6BNBlL/4BgnZLjTlsSDjqtPyBFSyc5fc0u66SCujDPjbCPA=",
    "reg_dt": "2026-12-18T22:56:58"
   },
   {
    "mail_id": 11,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "lead@example.com",
+   "to_addr": "enc:v1:ZjhpQhOVhb8ea9kf2Vz21ySvzRilVD0jYe710+17+WkVuc3+dHblIZ45lgI=",
    "subject": "[LOA] 관리자 로그인 인증코드",
-   "body": "인증코드: 669035 (5분간 유효)",
+   "body": "enc:v1:SBqXgVpYKOLNnYV2BeE54RHa61Tjlgm7b5XeHRl+4hk0BbS0Jzu3BjqAEiB10tllz6vaCkonF28jKC0tFcYjAac=",
    "reg_dt": "2026-12-19T17:15:09"
   },
   {
    "mail_id": 12,
    "mail_kind_cd": "AUTH_CODE",
-   "to_addr": "lead@example.com",
+   "to_addr": "enc:v1:ECJd0kRA1ubkg9nnhQHgwaIHRCV0xMlU+pa5L8P5eY91OYeiMGDJRDRd4i8=",
    "subject": "[LOA] 관리자 로그인 인증코드",
-   "body": "인증코드: 453951 (5분간 유효)",
+   "body": "enc:v1:WnhP2Rt6n3xmv4fvNpRQcWRt/YBopqxpwjiIzOcBfsnBFhQ+zbnV//GP4R43PveceWvkuTvm/w1KSE72lqY/OeM=",
    "reg_dt": "2026-12-19T18:01:33"
   }
  ]

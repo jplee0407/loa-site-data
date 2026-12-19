@@ -5,83 +5,92 @@
   {
    "code_id": 1,
    "purpose_cd": "SIGNUP",
-   "target_email": "jplee@to21.co.kr",
+   "target_email": "enc:v1:xOYVWAZVFwVvnwRxpKnHMc1gM3CSPAssS2GTQug38am8FNCa2UAciCy73Gw=",
    "auth_code": "575025",
    "expire_dt": "2026-12-18T22:11:30",
    "used_yn": "N",
-   "reg_dt": "2026-12-18T22:06:30"
+   "reg_dt": "2026-12-18T22:06:30",
+   "target_email_bidx": "904ab4853258b5fa7960aeecdcc2f48a81d266de5768ae39020a8ae777c683d1"
   },
   {
    "code_id": 2,
    "purpose_cd": "SIGNUP",
-   "target_email": "jplee@to21.co.kr",
+   "target_email": "enc:v1:fEty6Vt8WimuzRZkQWDZfV0S6Ey/Y+VPGtOfQSHlHeVi3PLooTeUYAiTXhc=",
    "auth_code": "293368",
    "expire_dt": "2026-12-18T22:13:59",
    "used_yn": "Y",
-   "reg_dt": "2026-12-18T22:08:59"
+   "reg_dt": "2026-12-18T22:08:59",
+   "target_email_bidx": "904ab4853258b5fa7960aeecdcc2f48a81d266de5768ae39020a8ae777c683d1"
   },
   {
    "code_id": 3,
    "purpose_cd": "ADMIN_LOGIN",
-   "target_email": "lead@example.com",
+   "target_email": "enc:v1:xCdDZyyCrESm/eADMZD68ojcybwC5z9c/jbR9ulmCaXrA1XGBWXNCiXNYV4=",
    "auth_code": "668515",
    "expire_dt": "2026-12-18T22:29:57",
    "used_yn": "Y",
-   "reg_dt": "2026-12-18T22:24:58"
+   "reg_dt": "2026-12-18T22:24:58",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   },
   {
    "code_id": 4,
    "purpose_cd": "ADMIN_LOGIN",
-   "target_email": "lead@example.com",
+   "target_email": "enc:v1:uc3367StvIaT0QWX7lZpeDj67bPOQSkVf+VmUA16jKJuuVRGKAZ8nZI+KxM=",
    "auth_code": "420179",
    "expire_dt": "2026-12-18T22:31:11",
    "used_yn": "Y",
-   "reg_dt": "2026-12-18T22:26:12"
+   "reg_dt": "2026-12-18T22:26:12",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   },
   {
    "code_id": 5,
    "purpose_cd": "ADMIN_LOGIN",
-   "target_email": "lead@example.com",
+   "target_email": "enc:v1:KUO7CEmSN+j3bYxZqfaWDDEzld7AQlSFG2iQY3Vyw/mBDFrl58+m30HIoBg=",
    "auth_code": "170506",
    "expire_dt": "2026-12-18T22:32:16",
    "used_yn": "Y",
-   "reg_dt": "2026-12-18T22:27:16"
+   "reg_dt": "2026-12-18T22:27:16",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   },
   {
    "code_id": 6,
    "purpose_cd": "ADMIN_LOGIN",
-   "target_email": "lead@example.com",
+   "target_email": "enc:v1:OJQaPgefBii6L1oK9ARII5zJahgfNc7/dC3ZAiH17gXFmRNhun/Fr8svS/Y=",
    "auth_code": "286755",
    "expire_dt": "2026-12-18T23:01:12",
    "used_yn": "Y",
-   "reg_dt": "2026-12-18T22:56:13"
+   "reg_dt": "2026-12-18T22:56:13",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   },
   {
    "code_id": 7,
    "purpose_cd": "ADMIN_LOGIN",
-   "target_email": "lead@example.com",
+   "target_email": "enc:v1:MJkPYF/4+tIiE61P2aPoAvUaEAmdFhxI5RLEQjcDam38jYne8i6RGGvtDMQ=",
    "auth_code": "370515",
    "expire_dt": "2026-12-18T23:01:56",
    "used_yn": "Y",
-   "reg_dt": "2026-12-18T22:56:57"
+   "reg_dt": "2026-12-18T22:56:57",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   },
   {
    "code_id": 8,
    "purpose_cd": "ADMIN_LOGIN",
-   "target_email": "lead@example.com",
+   "target_email": "enc:v1:eqTENQlCBfhKbMZ/HbBEJSmrnxhTzdwNn4cKOBGG0vYnqlqxMmi5Mmcim/c=",
    "auth_code": "669035",
    "expire_dt": "2026-12-19T17:20:06",
    "used_yn": "Y",
-   "reg_dt": "2026-12-19T17:15:07"
+   "reg_dt": "2026-12-19T17:15:07",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   },
   {
    "code_id": 9,
    "purpose_cd": "ADMIN_LOGIN",
-   "target_email": "lead@example.com",
+   "target_email": "enc:v1:blbMMs3yzaxkqihXeXQAgGMsSIMu4+qHXWvXa/H+Z0i9CAWpSPFy5X6b+zA=",
    "auth_code": "453951",
    "expire_dt": "2026-12-19T18:06:31",
    "used_yn": "Y",
-   "reg_dt": "2026-12-19T18:01:31"
+   "reg_dt": "2026-12-19T18:01:31",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   }
  ]
 }
