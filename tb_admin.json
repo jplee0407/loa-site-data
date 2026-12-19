@@ -13,7 +13,7 @@
    "tel_no": "enc:v1:8CspykmOGqmXhkatoiXhSA8ju4GK7yBE6Yjwqv738g4v7DDRQmid1Q==",
    "email": "enc:v1:X4/mXeahNJmjGxd5TS8kRr8c2+rfLCYKosv4TxQr7JdgzFqlkvUAvmX97x8=",
    "status_cd": "ACTIVE",
-   "fail_cnt": 1,
+   "fail_cnt": 2,
    "last_login_dt": "2026-12-20T03:22:30",
    "reg_dt": "2026-12-18T09:00:00",
    "email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
