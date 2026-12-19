@@ -18,7 +18,8 @@
    "status_cd": "RECEIVED",
    "owner_admin_id": 2,
    "upd_dt": "2026-12-18T22:42:39",
-   "cancel_dt": null
+   "cancel_dt": null,
+   "quote_no": null
   },
   {
    "app_id": 2,
@@ -36,7 +37,8 @@
    "status_cd": "UPLOAD_WAIT",
    "owner_admin_id": 3,
    "upd_dt": "2026-12-18T22:23:13",
-   "cancel_dt": null
+   "cancel_dt": null,
+   "quote_no": null
   },
   {
    "app_id": 3,
@@ -54,7 +56,8 @@
    "status_cd": "UPLOAD_WAIT",
    "owner_admin_id": 4,
    "upd_dt": "2026-12-18T22:39:42",
-   "cancel_dt": null
+   "cancel_dt": null,
+   "quote_no": null
   },
   {
    "app_id": 4,
@@ -72,7 +75,8 @@
    "status_cd": "UPLOAD_WAIT",
    "owner_admin_id": 4,
    "upd_dt": "2026-12-18T22:51:21",
-   "cancel_dt": null
+   "cancel_dt": null,
+   "quote_no": null
   }
  ]
 }
