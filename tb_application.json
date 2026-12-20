@@ -122,7 +122,7 @@
    "product_id": 4,
    "cart_item_id": 11,
    "reg_dt": "2026-12-20T16:52:18",
-   "quote_no": "Q-20261220-024",
+   "quote_no": "Q-20261220-025",
    "form_cd": "TO21",
    "form_version_no": 1,
    "band_no": 0,
@@ -132,7 +132,7 @@
    "amount_krw": "enc:v1:CrVtDj75CbSax52P1eTOenXTVZp84y2bFRLAGX4nDc8bzHc=",
    "status_cd": "UPLOAD_WAIT",
    "owner_admin_id": 3,
-   "upd_dt": "2026-12-20T22:10:16",
+   "upd_dt": "2026-12-20T22:47:50",
    "cancel_dt": null
   },
   {
