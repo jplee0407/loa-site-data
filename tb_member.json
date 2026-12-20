@@ -1,6 +1,6 @@
 {
  "table": "tb_member",
- "next_id": 5,
+ "next_id": 6,
  "rows": [
   {
    "member_id": 1,
@@ -99,6 +99,31 @@
    "fail_cnt": 0,
    "reg_dt": "2026-12-20T09:50:14",
    "last_login_dt": "2026-12-20T09:50:33",
+   "withdraw_dt": null,
+   "email_bidx": "a7592090ecb3846d9d5b759cf6eea622cafbc50cc9926948bb4d7b86c63bf4a2"
+  },
+  {
+   "member_id": 5,
+   "login_id": "test5555",
+   "pwd_hash": "pbkdf2_sha256$600000$37C7Hr8C+mHeJa1VAVvxPg==$akS2gBwD5qUBzum8UeRklDFV01IP37/Kni80byxOqLo=",
+   "member_nm": "enc:v1:uSd3CV3MsKIQYcJuKbJxTg458rFzex2QI3vR89g7rJv2VwWdVQ==",
+   "email": "enc:v1:1M5J5RNaifSMmBjDKT1DWxYicvGoTd6r94s2sT+l4GOvP6PmOXpiIh+caIEuVy2gJQ==",
+   "phone_no": "enc:v1:mU7eI90HL9IgwdZ26PFnN2JZABY+47QgF4Eg46lcILukr5Gvxny1Tg==",
+   "position_nm": "",
+   "company_nm": "77777",
+   "homepage_url": "",
+   "company_tel_no": "",
+   "biz_no": "111-11-77777",
+   "ceo_nm": "박현수",
+   "company_size_cd": "SMALL",
+   "zip_cd": "06631",
+   "addr1": "서울특별시 서초구 서초대로 350",
+   "addr2": "(서초동, 동아빌라트)",
+   "biz_file_id": 15,
+   "status_cd": "ACTIVE",
+   "fail_cnt": 0,
+   "reg_dt": "2026-12-20T09:55:59",
+   "last_login_dt": null,
    "withdraw_dt": null,
    "email_bidx": "a7592090ecb3846d9d5b759cf6eea622cafbc50cc9926948bb4d7b86c63bf4a2"
   }
