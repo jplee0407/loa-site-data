@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 389,
+ "next_id": 390,
  "rows": [
   {
    "log_id": 1,
@@ -3881,6 +3881,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T19:50:07"
+  },
+  {
+   "log_id": 389,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "관리자 계정 잠금 해제 김담당",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T19:50:11"
   }
  ]
 }
