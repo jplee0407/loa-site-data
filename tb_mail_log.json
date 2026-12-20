@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 31,
+ "next_id": 32,
  "rows": [
   {
    "mail_id": 1,
@@ -241,6 +241,14 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:S++W72/zH2qBwFWgQLzzMsIOC6lM9HTFkt0jdTH7QrNol44FspqhKmtLmH+xcHrqiHDLzSzSNapW4sxd2sgKsNLLBNlLv7VJ0RQbQDQu6xfP/Li11kqjbphTuitA0FiPPfxH6IhQJEyTwQa94voOeD/Brp7vQjvsO4iB4/1oDvOTOkSf6TBv/q25uXfcsOhMu4C900au4j3rZEUv6JmpprhOe32PDSS7MV7M/FecFdbPRbKBOm0457tE+3B5M8txZDVOQLLsuWAnDqW6/0+UQSJLwfm7Pa0Fa1QM5ySOOOgb7fR/bw==",
    "reg_dt": "2026-12-20T16:49:36"
+  },
+  {
+   "mail_id": 31,
+   "mail_kind_cd": "UPLOAD",
+   "to_addr": "enc:v1:Y5ZTkxZBMsIDVtx3uU73GgUSxLK7rMHnMZVznh1Dt8MtE1SfdHSncTO5CGjmx1ZH2NV1gGX+jFHKVT0yoOQ=",
+   "subject": "[LOAHUB] 날인본 업로드 – 예시화학(주) / 포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드",
+   "body": "enc:v1:zO7N/6KQXdVwQbYbTXpAOV1XdQsoIyMKaLP85Q12PJxIxahyJoiQWAMYhRkiMqUsqVx0ea4YGH9WI+cwnO+VcGNQOCy4pxL9J1ubYjeuaAjgd8jECA1oLdbgYytxQn95k/age2JXt5K3JX+BAgcMX02L04fxkLV1GKQfqykIIrWopNi7Ugcwzih//cneY1ih57plEVB+9axLatbqrB3j+I548qGRYwV9VZvrPNnejM0yBkIePWKXleD6thyFclBNrPFNnw4VoihxTO03Z5rlLmFhMbFufoPP/1CEzcoK4JrQ8AXpq7J5BeRqWgmX4vuiC7zIrLN273S7nZjCdTzPifZISICtayZ59doBIvR5S5Cl3km3ejq8h07HOy9qEJ7UmTW7HQdp8baLN5t0YD+ZPBcrPUgZosL3TIRGs5bEefCmiDY0qA3gSx3bEJUyW0wlQA8V/Y6er84IBuwZ5S08CucMkA==",
+   "reg_dt": "2026-12-20T16:58:48"
   }
  ]
 }
