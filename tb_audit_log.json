@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 470,
+ "next_id": 471,
  "rows": [
   {
    "log_id": 1,
@@ -4691,6 +4691,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T23:46:29"
+  },
+  {
+   "log_id": 470,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-12 견적서 양식 관리",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T23:46:30"
   }
  ]
 }
