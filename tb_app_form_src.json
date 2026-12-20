@@ -1,0 +1,22 @@
+{
+ "table": "tb_app_form_src",
+ "next_id": 3,
+ "rows": [
+  {
+   "src_id": 1,
+   "form_cd": "KCIA",
+   "file_id": null,
+   "file_nm": "(KCIA) 참조권 구매 신청서.docx",
+   "reg_dt": "2026-12-18T09:00:00",
+   "reg_admin_id": 1
+  },
+  {
+   "src_id": 2,
+   "form_cd": "TO21",
+   "file_id": null,
+   "file_nm": "Nickel(CAS No. 7440-02-0)_공동제출 등록신청자료 활용 계약서.docx",
+   "reg_dt": "2026-12-18T09:00:00",
+   "reg_admin_id": 1
+  }
+ ]
+}
