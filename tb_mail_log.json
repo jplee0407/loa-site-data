@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 46,
+ "next_id": 47,
  "rows": [
   {
    "mail_id": 1,
@@ -449,6 +449,16 @@
    "subject": "[LOAHUB] 날인본 업로드 – 예시화학(주) / 니켈 (7440-02-0)",
    "body": "enc:v1:BmAU6MBdvKnS74xfPWNfdqWrD4tfd0SJE6afxYgx0ztgI1e1i51vmcFe7zOMn6cs49DtxGrxc9KFNqDmzDRPYmyL0WkubY+WfDc8xE5I7ImG3vJrpiCFjRPNehg9JSWdfReISKnfrR29zVF2WfZ0HCj2W4wp3zw0SP/DWF+23mKp",
    "reg_dt": "2026-12-20T22:20:52"
+  },
+  {
+   "mail_id": 46,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:Qlge3XokY8TQ4Ekw8TqKrvMAg9DdVELC6pHqK9p1deN3u2kARcKPhFR2MDk=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:2vPEVu59EJUaMSJf+JB0mkI4bi0tA+mmpWPRGnMGeKBwjMUW/CmMM5UbQXJZZ+YbMsf0h9s9t51cEh/eYx/nKGE5avOUJjh7AgGRuJdjQc93WuoXfNhDDJ4xsl2yTRHpONSqGDs6OAeOSG79eVpntrUVskh8s4Sus1Z/LurSJlTQjBgzXOCoojKB+o9KwV9jijOkuhDqrlZpA2+cBkF0x5yhEKwxw8jp0nmp8rH6VrN2tGUdNar7+eVwEqAoysto0Lv7Fvs2ZLUitOKj3CPuIYnTvTh6y1DDmJybBI9IYv0f/u1Qiw==",
+   "reg_dt": "2026-12-20T22:48:58"
   }
  ]
 }
