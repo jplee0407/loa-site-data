@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 401,
+ "next_id": 402,
  "rows": [
   {
    "log_id": 1,
@@ -4001,6 +4001,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T20:01:07"
+  },
+  {
+   "log_id": 401,
+   "actor_type_cd": "MEMBER",
+   "actor_id": "hong01",
+   "action_cd": "DOWNLOAD",
+   "target": "신청서 A-20261220-005-v1",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T20:01:26"
   }
  ]
 }
