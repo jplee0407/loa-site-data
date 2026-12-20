@@ -86,7 +86,7 @@
    "reg_dt": "2026-12-20T12:59:53",
    "quote_no": "Q-20261220-004",
    "form_cd": "KCIA",
-   "form_version_no": 5,
+   "form_version_no": 6,
    "band_no": 0,
    "opt_json": "{\"doc\":true,\"exp\":false,\"risk\":false}",
    "cu_cd": "X",
@@ -94,7 +94,7 @@
    "amount_krw": "enc:v1:vAkxfDZVBCrbxv6fJJjtv699b5xwXeUdhCYVQ0d/SY71JZp7",
    "status_cd": "UPLOAD_WAIT",
    "owner_admin_id": 3,
-   "upd_dt": "2026-12-20T12:59:53",
+   "upd_dt": "2026-12-20T13:05:52",
    "cancel_dt": null
   }
  ]
