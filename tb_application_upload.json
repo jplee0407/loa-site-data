@@ -43,9 +43,9 @@
    "app_id": 12,
    "doc_no": "A-20261220-005-v1",
    "file_id": 20,
-   "cancel_yn": "N",
+   "cancel_yn": "Y",
    "reg_dt": "2026-12-20T20:14:13",
-   "cancel_dt": null
+   "cancel_dt": "2026-12-20T22:19:06"
   }
  ]
 }
