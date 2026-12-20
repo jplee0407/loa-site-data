@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 44,
+ "next_id": 45,
  "rows": [
   {
    "mail_id": 1,
@@ -429,6 +429,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:22ly58zOB1115js/LMr7/Z5uWBsnOxeuK0tvhgnTo4qUJpNR4pNtZszOkR+eW5Cvfh4h3yZutGKjHv5t59dY086hF58TyZrSo+pDbkA+dwx0sRZDGHsDRSC2QFaxbJXn3E0uv4+ci0kosDeOErT/7Aa0x3BRYM/TFv/S8OlrUhteBaYmsD3olYstfSHPH5vMX3EOgbDWkRwuGywOVyuVpk8yVzXMyh6YgXwUm61Cq+j3J/XnF498y7I+OwE+jz0RJ3GRJdj1G0YNyOgbh83wrqqlUE2DoJ6eMgHJj3voiLdRFRdj8w==",
    "reg_dt": "2026-12-20T22:06:42"
+  },
+  {
+   "mail_id": 44,
+   "mail_kind_cd": "CANCEL",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:w+zl/Mmd8RJaaJrTtaVn7o+yeHSSQx4jool/YU79FFwb1FaVmdLna5amFp2dx2ZPEHLgerZowMTS1cC5Y7wM",
+   "subject": "[LOAHUB] 구매신청 취소 – 예시화학(주) / 메탄올 (67-56-1)",
+   "body": "enc:v1:a96EjmJFb5iIapHE2SVbOFlUlSxmM0mQXwIxCxCtS3Is+roz6us724RG+oiCRxkux5JyPG3WnFmzTgIkGK1D5mJq5wTuDhOpW8pJ5B4rENC/UHFzzKq//GAUQJ+oLDz2yydCbcEVGX17sa3OrS9IO3VT8doUtDl8AGTVQTnrM/b+gQ==",
+   "reg_dt": "2026-12-20T22:19:13"
   }
  ]
 }
