@@ -1,6 +1,6 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 9,
+ "next_id": 10,
  "rows": [
   {
    "hist_id": 1,
@@ -80,6 +80,16 @@
    "before_amt": null,
    "after_amt": "enc:v1:O6hu4OWDeSNVxpLzFKXXKiMHJ5v8uuFabfmn+lhUVyQzDwM=",
    "reg_dt": "2026-12-18T22:39:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 9,
+   "product_id": 4,
+   "item_cd": "DOC",
+   "currency_cd": "EUR",
+   "before_amt": "enc:v1:sGEa54EkBRgQGdLVk73qKbtWLopsx4GTLbJfwEgxpcBsuiY=",
+   "after_amt": "enc:v1:VJOcqy7Zu6ueKpMVGi1/+VAKywsZemMkJKRRTw6MnYg=",
+   "reg_dt": "2026-12-20T15:53:08",
    "reg_admin_id": 1
   }
  ]
