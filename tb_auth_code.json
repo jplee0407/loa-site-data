@@ -1,6 +1,6 @@
 {
  "table": "tb_auth_code",
- "next_id": 36,
+ "next_id": 37,
  "rows": [
   {
    "code_id": 1,
@@ -351,6 +351,16 @@
    "used_yn": "Y",
    "reg_dt": "2026-12-20T21:07:26",
    "target_email_bidx": "491d940e4762c64ca546756e27fc2dd1dc83508d3bb559567e6c1c13d0afaeb5"
+  },
+  {
+   "code_id": 36,
+   "purpose_cd": "ADMIN_LOGIN",
+   "target_email": "enc:v1:ZinyrkxqijmeS1AK6w9RfUh/gluXNiJ7jcSRImZxnsmffT8iNXRxNPKzdgQ=",
+   "auth_code": "493864",
+   "expire_dt": "2026-12-20T22:11:40",
+   "used_yn": "N",
+   "reg_dt": "2026-12-20T22:06:40",
+   "target_email_bidx": "65ea44ad416f784615cdfab1daee496b5d0e72069cef37547581136e66ad3b05"
   }
  ]
 }
