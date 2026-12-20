@@ -46,12 +46,12 @@
    "role_cd": "STAFF",
    "tel_no": "enc:v1:B5M+0PNwWEC3e2oLnhvZaibfKx43NRzMx9lip4BSwx0FHtFd2XXKgg==",
    "email": "enc:v1:VB3ZqSp6kWOeUUaofQ3FFgFJKfF2NchwpgwAxYDMGwiSTzSfZYtT98U4YA==",
-   "status_cd": "ACTIVE",
+   "status_cd": "LOCKED",
    "fail_cnt": 0,
    "last_login_dt": null,
    "reg_dt": "2026-12-18T09:00:00",
    "email_bidx": "491d940e4762c64ca546756e27fc2dd1dc83508d3bb559567e6c1c13d0afaeb5",
-   "upd_dt": null
+   "upd_dt": "2026-12-20T19:48:51"
   },
   {
    "admin_id": 4,
