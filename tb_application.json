@@ -1,6 +1,6 @@
 {
  "table": "tb_application",
- "next_id": 10,
+ "next_id": 11,
  "rows": [
   {
    "app_id": 1,
@@ -171,6 +171,25 @@
    "status_cd": "RECEIVED",
    "owner_admin_id": 3,
    "upd_dt": "2026-12-20T17:35:11",
+   "cancel_dt": null
+  },
+  {
+   "app_id": 10,
+   "member_id": 1,
+   "product_id": 4,
+   "cart_item_id": 12,
+   "reg_dt": "2026-12-20T18:47:21",
+   "quote_no": "Q-20261220-020",
+   "form_cd": "TO21",
+   "form_version_no": 1,
+   "band_no": 1,
+   "opt_json": "{\"doc\":false,\"exp\":false,\"risk\":true}",
+   "cu_cd": "X",
+   "buyer_json": "{\"co\":\"예시화학(주)\",\"no\":\"\",\"addr\":\"서울특별시 서초구 서초대로 350 3층\",\"ceo\":\"김대표\",\"date\":\"2026-12-20\"}",
+   "amount_krw": "enc:v1:M8QLbfvQ4WoShox1/+GBEUtEzzWEsmGWgmzzlb3JaF85SCtk",
+   "status_cd": "UPLOAD_WAIT",
+   "owner_admin_id": 1,
+   "upd_dt": "2026-12-20T18:47:21",
    "cancel_dt": null
   }
  ]
