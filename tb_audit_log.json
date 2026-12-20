@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 340,
+ "next_id": 341,
  "rows": [
   {
    "log_id": 1,
@@ -3391,6 +3391,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T18:43:51"
+  },
+  {
+   "log_id": 340,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-14 환율 관리",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T18:44:06"
   }
  ]
 }
