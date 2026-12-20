@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 45,
+ "next_id": 46,
  "rows": [
   {
    "mail_id": 1,
@@ -439,6 +439,16 @@
    "subject": "[LOAHUB] 구매신청 취소 – 예시화학(주) / 메탄올 (67-56-1)",
    "body": "enc:v1:a96EjmJFb5iIapHE2SVbOFlUlSxmM0mQXwIxCxCtS3Is+roz6us724RG+oiCRxkux5JyPG3WnFmzTgIkGK1D5mJq5wTuDhOpW8pJ5B4rENC/UHFzzKq//GAUQJ+oLDz2yydCbcEVGX17sa3OrS9IO3VT8doUtDl8AGTVQTnrM/b+gQ==",
    "reg_dt": "2026-12-20T22:19:13"
+  },
+  {
+   "mail_id": 45,
+   "mail_kind_cd": "UPLOAD",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:/sCDKwZY6ZbwoEeBqCy9YfeaCBjLovaq9IlUF//mZozkqFlj3Kq3E6K5IFP1XFuBdg0wOtC1g9vc22O17ec=",
+   "subject": "[LOAHUB] 날인본 업로드 – 예시화학(주) / 니켈 (7440-02-0)",
+   "body": "enc:v1:BmAU6MBdvKnS74xfPWNfdqWrD4tfd0SJE6afxYgx0ztgI1e1i51vmcFe7zOMn6cs49DtxGrxc9KFNqDmzDRPYmyL0WkubY+WfDc8xE5I7ImG3vJrpiCFjRPNehg9JSWdfReISKnfrR29zVF2WfZ0HCj2W4wp3zw0SP/DWF+23mKp",
+   "reg_dt": "2026-12-20T22:20:52"
   }
  ]
 }
