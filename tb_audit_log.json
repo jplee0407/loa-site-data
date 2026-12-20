@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 324,
+ "next_id": 325,
  "rows": [
   {
    "log_id": 1,
@@ -3231,6 +3231,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T18:39:07"
+  },
+  {
+   "log_id": 324,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-09 수신메일 조회",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T18:39:18"
   }
  ]
 }
