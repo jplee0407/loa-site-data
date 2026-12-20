@@ -1,6 +1,6 @@
 {
  "table": "tb_member",
- "next_id": 4,
+ "next_id": 5,
  "rows": [
   {
    "member_id": 1,
@@ -74,6 +74,31 @@
    "fail_cnt": 0,
    "reg_dt": "2026-12-20T03:19:41",
    "last_login_dt": "2026-12-20T03:20:10",
+   "withdraw_dt": null,
+   "email_bidx": "a7592090ecb3846d9d5b759cf6eea622cafbc50cc9926948bb4d7b86c63bf4a2"
+  },
+  {
+   "member_id": 4,
+   "login_id": "jplee9999",
+   "pwd_hash": "pbkdf2_sha256$600000$zP4oQR/7AJROgjXAUgwqug==$iXohH+ros1S7p7coZv+Z3N0gmejpI8/aHhPLkBrkmYs=",
+   "member_nm": "enc:v1:XgtEUy3Auy0egn2C2T6gPdnHpyN7gTyn6DFreNZCJej1Jyr9Pg==",
+   "email": "enc:v1://vc/sraQ1k7Qj0iAjOgqGzjnV3oEzodO57/Xa050H3HBoJme7W1x23kmHSEfxugJQ==",
+   "phone_no": "enc:v1:lO6x1LdI5MMXNdQXw/HMvxajVl3+TJKCgxPdr3cIBloYwR6Q/w6RTbE=",
+   "position_nm": "",
+   "company_nm": "(주)티오이십일",
+   "homepage_url": "",
+   "company_tel_no": "",
+   "biz_no": "119-81-34254",
+   "ceo_nm": "박현수",
+   "company_size_cd": "SMALL",
+   "zip_cd": "06631",
+   "addr1": "서울특별시 서초구 서초대로 350",
+   "addr2": "2층 (서초동, 동아빌라트)",
+   "biz_file_id": 14,
+   "status_cd": "ACTIVE",
+   "fail_cnt": 0,
+   "reg_dt": "2026-12-20T09:50:14",
+   "last_login_dt": null,
    "withdraw_dt": null,
    "email_bidx": "a7592090ecb3846d9d5b759cf6eea622cafbc50cc9926948bb4d7b86c63bf4a2"
   }
