@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 40,
+ "next_id": 41,
  "rows": [
   {
    "mail_id": 1,
@@ -389,6 +389,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:xja8bHb9kRSSiLzH5SGk3gsPChuGq25nYq+kPlP66pe4uhzEWY6QSCQqN1Pi+zw7VXRAHPQeOHtLuJ3G6KZvkZn0gkPKndfb/NiwJhEwe7jJV04PwTCuQNGZHLMx/FC8ZDEqki0IF9UkNBEdg4DIlvf09xmOwabfmZR3v6Xwxl1rs6SCC2w/y857PUc9iSN7MYSKwQP41JYSUAbexpvieoIVVdAxFnoedGYYUDaCXtvi322w76x5Q676Qhdzl7TQvI+BqP6VkLKEk8QO8iEjgK4C5nSJ6jxL6czd2ftHGOhmGOsrWw==",
    "reg_dt": "2026-12-20T19:49:24"
+  },
+  {
+   "mail_id": 40,
+   "mail_kind_cd": "UPLOAD",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:q0XGPO+PjHFa7DkqahEJXySWg65PTENMpGA4YU18WmTvzwoS+xSgP/oXx1u4cfw63Ubl1eJJxFDDku3Sov4P",
+   "subject": "[LOAHUB] 날인본 업로드 – 예시화학(주) / 메탄올 (67-56-1)",
+   "body": "enc:v1:Y+HW4njodGhoFOd0k45vvSKhaYS2PZuTVRUkWiPkd1Oee5apaSth81IC/xmmytTN70/XuIvyPo0L8+S5du9moQAjv6zYuNrLifXkwHDZIDi4jHYgquGcEqk/5oPXq2gZjyPkngHDyrs4kJ5kRspYj3IBS9ESgXQKGvBpsn2UqoPiUw==",
+   "reg_dt": "2026-12-20T20:14:19"
   }
  ]
 }
