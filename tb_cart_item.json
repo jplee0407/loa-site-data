@@ -23,16 +23,6 @@
    "reg_dt": "2026-12-18T22:10:56"
   },
   {
-   "cart_item_id": 3,
-   "member_id": 1,
-   "product_id": 1,
-   "band_no": 0,
-   "opt_doc_yn": "Y",
-   "opt_exp_yn": "N",
-   "done_yn": "N",
-   "reg_dt": "2026-12-18T22:20:44"
-  },
-  {
    "cart_item_id": 4,
    "member_id": 1,
    "product_id": 5,
