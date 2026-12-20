@@ -1,6 +1,6 @@
 {
  "table": "tb_file",
- "next_id": 16,
+ "next_id": 17,
  "rows": [
   {
    "file_id": 1,
@@ -121,6 +121,14 @@
    "file_size": 99371,
    "storage_path": "files/u/15_TO21_사업자등록증.pdf",
    "reg_dt": "2026-12-20T09:55:55"
+  },
+  {
+   "file_id": 16,
+   "file_nm": "(21년도) [KCIA_64742-95-6] 참조권 구매 신청서.docx",
+   "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "file_size": 57968,
+   "storage_path": "files/u/16__21년도___KCIA_64742-95-6__참조권_구매_신청서.docx",
+   "reg_dt": "2026-12-20T11:54:21"
   }
  ]
 }
