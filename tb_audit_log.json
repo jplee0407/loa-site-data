@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 260,
+ "next_id": 261,
  "rows": [
   {
    "log_id": 1,
@@ -2591,6 +2591,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T15:45:44"
+  },
+  {
+   "log_id": 260,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "환율 직접 입력: 고시일 2026-12-18 USD 1500 EUR 1600",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T15:46:14"
   }
  ]
 }
