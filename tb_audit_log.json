@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 368,
+ "next_id": 369,
  "rows": [
   {
    "log_id": 1,
@@ -3671,6 +3671,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T18:50:46"
+  },
+  {
+   "log_id": 368,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-02 구매요청 관리",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T18:51:32"
   }
  ]
 }
