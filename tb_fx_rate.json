@@ -1,6 +1,6 @@
 {
  "table": "tb_fx_rate",
- "next_id": 5,
+ "next_id": 6,
  "rows": [
   {
    "fx_id": 1,
@@ -40,6 +40,16 @@
    "src_cd": "MANUAL",
    "memo": "테스트2",
    "reg_dt": "2026-12-20T15:42:14",
+   "reg_admin_id": 1
+  },
+  {
+   "fx_id": 5,
+   "notice_dt": "2026-12-18",
+   "usd_rate": 1400,
+   "eur_rate": 100,
+   "src_cd": "MANUAL",
+   "memo": null,
+   "reg_dt": "2026-12-20T15:44:08",
    "reg_admin_id": 1
   }
  ]
