@@ -76,7 +76,7 @@
    "role_cd": "STAFF",
    "tel_no": "enc:v1:HO5ZTc8v7moJxV/Dz1nUeTf4uwcb7mPGwVN/weEnaPNvwZM6tyn//g==",
    "email": "enc:v1:zMtsXHapQVH3inpkRBcprYuAg7BirO++OHfGlUGGFwW8r6YCUn/JAvVzXO4=",
-   "status_cd": "LOCKED",
+   "status_cd": "ACTIVE",
    "fail_cnt": 0,
    "last_login_dt": null,
    "reg_dt": "2026-12-18T09:00:00",
