@@ -84,12 +84,12 @@
    "sale_yn": "Y",
    "kcia_yn": "N",
    "status_cd": "ON_SALE",
-   "owner_admin_id": 4,
+   "owner_admin_id": 1,
    "quote_admin_id": 1,
    "quote_note": "견적서 비고 테스트 입니다.",
    "del_yn": "N",
    "reg_dt": "2026-12-18T09:00:00",
-   "upd_dt": "2026-12-18T22:39:05",
+   "upd_dt": "2026-12-20T18:49:21",
    "upd_admin_id": 1
   },
   {
