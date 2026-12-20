@@ -22,7 +22,7 @@
    "addr2": "3층",
    "biz_file_id": 13,
    "status_cd": "ACTIVE",
-   "fail_cnt": 1,
+   "fail_cnt": 2,
    "reg_dt": "2026-12-18T09:00:00",
    "last_login_dt": "2026-12-20T22:07:25",
    "withdraw_dt": null
