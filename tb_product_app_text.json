@@ -83,8 +83,8 @@
   {
    "product_id": 1,
    "field_cd": "FOOT",
-   "mode_cd": "CUSTOM",
-   "content_json": "\"* 협의체의 최대 등록 톤수구간은 100톤 이상 1,000톤 미만으로 등록함에 따라 본 협의체는 1,000톤 미만 참조권만 판매\""
+   "mode_cd": "INHERIT",
+   "content_json": null
   },
   {
    "product_id": 1,
