@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 361,
+ "next_id": 362,
  "rows": [
   {
    "log_id": 1,
@@ -3601,6 +3601,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T18:49:11"
+  },
+  {
+   "log_id": 361,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "상품 메탄올 (PRODUCT)",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T18:49:22"
   }
  ]
 }
