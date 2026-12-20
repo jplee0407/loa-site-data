@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 206,
+ "next_id": 207,
  "rows": [
   {
    "log_id": 1,
@@ -2051,6 +2051,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-20T11:48:07"
+  },
+  {
+   "log_id": 206,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "신청서 양식 KCIA v4",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-20T11:48:33"
   }
  ]
 }
