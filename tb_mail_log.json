@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 53,
+ "next_id": 54,
  "rows": [
   {
    "mail_id": 1,
@@ -521,6 +521,16 @@
    "subject": "[LOAHUB] 실무 담당자 지정 – 포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드… (50-00-0)",
    "body": "enc:v1:YrpEab9vIrBH1hyycr3YRuyFR4UACucLiS9NbRCnk1inNRDM7n14ECDjOqkLjkSbioUh3Bfo/c5N4hF5g62fk2Uoe/HkQzPjA/XkQe3Fons7j0okst08wn3laLxePl6SpF+gWGM710ohhoTZApBGfPJzuK8FD8FPA6GisUzYV74m1iyy/l5Pm4W8YbhrDAnzMdiDzI5/lWOToTkuCXLHHLu6Bz+xQ52NQlXZEBLwXadY7f99VxH51r8LguyevbwV8Gmdp7a6NF1EBq7lPV6q6IXk6LBCPo9Z5YYGx4g/fK2TLDCkttY8Zt4sPEbyT5JIWeTn7rDEYf95GKnXwS3yz4eno0ADB6W0bcQJd5ibmzi3LfC1CEwNDRrhz0IsGoL3fGHUmx0FdVZvtw++rIOZbJtZnrv1PbenULRbaqvdaOMiCLaNtXXsb1Nvbam0QGmLSiIebSomtGWJLAibwA==",
    "reg_dt": "2026-12-21T12:07:28"
+  },
+  {
+   "mail_id": 53,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:rfEMwPO51Vk+jV0Vq7x+0BjFUFRTGDxmjnqGOrOfyY5IYW3glsZ8hH6649Q=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:ad4Vfe8zdIxqGUOS3ZuK8Ksmr+GNfxnmuDNpoVBkaGm9DgYdabv2Hs6uQFdNNtoTj1qci7hiIJIShpZXlJAg23mxBtInqgdzETuASt8ngVsJ//gJ1zckU2TlYcmtWGHS6BPzH/NeLEKC+YBm7h0Fkl5OrkwdH8/EpP0DZnyVU6yPfOjTDRACwd0SbU5my8AQczG05kOFKlFsnqhIStDKRau0OxCXhr0gVLawTe2s1IZpi6KEIu7KJXgR1qgj4wDkE6EaGp9/QMUSKMDqbReiXUxy1caX6YguQsb0LEdToenVguPLQw==",
+   "reg_dt": "2026-12-21T12:23:47"
   }
  ]
 }
