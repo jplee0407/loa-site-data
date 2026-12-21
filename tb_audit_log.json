@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 662,
+ "next_id": 663,
  "rows": [
   {
    "log_id": 1,
@@ -6611,6 +6611,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T17:48:36"
+  },
+  {
+   "log_id": 662,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "상품 7 ON_SALE",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T17:48:41"
   }
  ]
 }
