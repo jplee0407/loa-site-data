@@ -1,6 +1,6 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 11,
+ "next_id": 12,
  "rows": [
   {
    "hist_id": 1,
@@ -100,6 +100,16 @@
    "before_amt": "enc:v1:VBY0/3wfmpOMXi5d+TL/y6lK0rgiJ8VmwhmrwRjYUL2qy74=",
    "after_amt": "enc:v1:NhZNJY2UAAO0qX1R7v9rKKD9lXpUj4EEiu5xGLuoxZKpW0c=",
    "reg_dt": "2026-12-21T11:35:07",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 11,
+   "product_id": 1,
+   "item_cd": "ADM",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:QqHUK1OPpsVkTDrVZJIuFe5mcpk0ZcL2YeaYtQx9x9bCPJA=",
+   "after_amt": "enc:v1:vPkpvNK5uQo/4Mri39bahPDuTQKyBYfariYXAtVmC+giXTU=",
+   "reg_dt": "2026-12-21T11:36:29",
    "reg_admin_id": 1
   }
  ]
