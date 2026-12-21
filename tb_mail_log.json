@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 57,
+ "next_id": 58,
  "rows": [
   {
    "mail_id": 1,
@@ -561,6 +561,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:Ai+tB+khZdSoFVJeOyu251PrzWlhgZvcelWfm4t82VNPesP1c+DmPyDQxDtke0huuyEagqzRFI1ahfQ8HiZhxw8Ev4a/R0zDYI2tNr2wq4598u2lsjyWKFHzfnCaBDchVjsuc4Ha5M9bzwpqFyfHho2mh+/KDM/G1+OTCr5pi7DCFao5ab/SKaOkxoxVswlzBBQVV+I3UYblSdDfbOxmPKYKx5c/p3l6Q8xDoxEtCfOWZIVzVFhYfh+u+2oN7VLpZ+7O2q/cftIj2W7YoqgO4qYuXqosy5P8rlL6VWtIcsSaz6Oe+Q==",
    "reg_dt": "2026-12-21T17:16:07"
+  },
+  {
+   "mail_id": 57,
+   "mail_kind_cd": "INQUIRY",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:hzFkt47h49Fot9mVYjJVxwTN09M8VuMn9xLVt42IZIiOFmQcS+CVN9Q8WZQz",
+   "subject": "[LOAHUB] 비판매물질 문의 – 예시화학(주) / 황산 (7664-93-9)",
+   "body": "enc:v1:pD7enlw5l+j9DL/ErOg4pkxqJQyrET/FmcWNxuDCnShqd4sgml8XzYLjMtQQong5TGJoCDfinmowThEsUpm5Jp9M5rqEnGgh5tBxWOjf5Ce+U42xytDF5D/R8reD0Btfhei7zVU6f6H5Wbc66t5pYvuwjLO1rN3YmWU=",
+   "reg_dt": "2026-12-21T17:49:17"
   }
  ]
 }
