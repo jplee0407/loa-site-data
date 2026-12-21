@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 598,
+ "next_id": 599,
  "rows": [
   {
    "log_id": 1,
@@ -5971,6 +5971,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T12:03:48"
+  },
+  {
+   "log_id": 598,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "구매요청 15 실무 담당자 박담당 → 이담당",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T12:07:12"
   }
  ]
 }
