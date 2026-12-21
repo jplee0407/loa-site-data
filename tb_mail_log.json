@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 51,
+ "next_id": 52,
  "rows": [
   {
    "mail_id": 1,
@@ -501,6 +501,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:Axwlc9Hs1qwmezyKvF+auByPTkvoGBWMViKDICYIoPTperfhJ3aNZOLhcq9Tfs/iMrlPh5k7DR9n82Ql680kQt5n/Nz1iWUWDTWsXOX+AMIQ6iSBMyo3Dl+O9amRicNVv5nAGFe+2dzf709ALgPVmKh0cUbVeNbbq9ZzVGohv86nDhYKF7WorlQAeJDhyI618u7bAub/bo4yBmfmcrOdvym4qlK9w5EIvntkAai5gu8ml9CK9iQXQ/H0MVrSyujbXeDi7JAxiQ2umjC5E90fq8/f5qlp5JRJCwzhMgrtTPLJdJPGhQ==",
    "reg_dt": "2026-12-21T11:23:44"
+  },
+  {
+   "mail_id": 51,
+   "mail_kind_cd": "OWNER_CHANGE",
+   "req_type_cd": "ADMIN",
+   "req_id": 1,
+   "to_addr": "enc:v1:9LvXyPDP0IBF2gx/ebAcnTWTipL6FIHQGVi7QOwNN9H5ZH7Gw+gXpPLVkw==",
+   "subject": "[LOAHUB] 실무 담당자 지정 – 크실렌 (1330-20-7)",
+   "body": "enc:v1:jayum3UnqPjbr2EPfE+7CXGTKUozUwffoIUziedANJdUF9j7cwFYrDx+R/jK55q9OIpF/Yi2WQ3xt7x70GJ4/CzStEBye+Rl75opsLf0A2/zfrb5XCFe7N9YT4W7NZ0NhRQUxzRcBFfaUi7pb7cePH6Ig4ZiIKR0vZiEiA==",
+   "reg_dt": "2026-12-21T12:07:10"
   }
  ]
 }
