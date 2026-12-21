@@ -169,8 +169,8 @@
    "buyer_json": "{\"co\":\"예시화학(주)\",\"no\":\"\",\"addr\":\"서울특별시 서초구 서초대로 350 3층\",\"ceo\":\"김대표\",\"date\":\"2026-12-20\"}",
    "amount_krw": "enc:v1:L3lrPzqDEMBUJzjPcKsu+AQrcrXbCGv409+JFC8lz8UgJGk=",
    "status_cd": "RECEIVED",
-   "owner_admin_id": 3,
-   "upd_dt": "2026-12-20T17:35:11",
+   "owner_admin_id": 5,
+   "upd_dt": "2026-12-21T12:07:26",
    "cancel_dt": null
   },
   {
