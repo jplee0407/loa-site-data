@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 608,
+ "next_id": 609,
  "rows": [
   {
    "log_id": 1,
@@ -6071,6 +6071,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T12:14:54"
+  },
+  {
+   "log_id": 608,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-07 공지 관리",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T12:14:56"
   }
  ]
 }
