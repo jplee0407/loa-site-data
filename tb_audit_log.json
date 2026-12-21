@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 490,
+ "next_id": 491,
  "rows": [
   {
    "log_id": 1,
@@ -4891,6 +4891,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T09:37:02"
+  },
+  {
+   "log_id": 490,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-16 내 정보",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T09:38:10"
   }
  ]
 }
