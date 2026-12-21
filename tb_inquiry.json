@@ -1,6 +1,6 @@
 {
  "table": "tb_inquiry",
- "next_id": 3,
+ "next_id": 4,
  "rows": [
   {
    "inquiry_id": 1,
@@ -15,6 +15,14 @@
    "product_id": 7,
    "band_no": 1,
    "reg_dt": "2026-12-21T17:49:15"
+  },
+  {
+   "inquiry_id": 3,
+   "member_id": 1,
+   "product_id": 7,
+   "band_no": 0,
+   "reg_dt": "2026-12-21T19:20:11",
+   "mail_id": 59
   }
  ]
 }
