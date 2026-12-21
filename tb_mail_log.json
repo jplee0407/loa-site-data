@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 56,
+ "next_id": 57,
  "rows": [
   {
    "mail_id": 1,
@@ -551,6 +551,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:2mBzW2zj81JXC5ShQpFJZrnvFs4GBkrYXfxup+qps7DVjqFO6cYHug7/4Z78guZO1eiGvQc7vcGc973HOmAVZBUqtrnjuIGZR0HhzsZwsSssGIZixRNCHjNkAl/Vk7JKfqnmCyz+QNqjCT/abYrskgiXK1HqIBrTHnuy2SdZMuzDfMtGJh7fy9RNtnrGf852RsSQi6B7bKTcirSqYH7Ex/ghmdpiiP+W/r3hnE1wPNb24TBklMfH0FeyEuubNSSOcoFDRiMQPSGx8ur72xc9XY1dDfZ408ambeKJbWhm0QXFSY/Z2g==",
    "reg_dt": "2026-12-21T15:07:33"
+  },
+  {
+   "mail_id": 56,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:aZQI4UlOVdc4jyYHWlt74V6hjhgPhMO8B5j3V7xV6JdlAecJs62zg6ku8+Q=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:Ai+tB+khZdSoFVJeOyu251PrzWlhgZvcelWfm4t82VNPesP1c+DmPyDQxDtke0huuyEagqzRFI1ahfQ8HiZhxw8Ev4a/R0zDYI2tNr2wq4598u2lsjyWKFHzfnCaBDchVjsuc4Ha5M9bzwpqFyfHho2mh+/KDM/G1+OTCr5pi7DCFao5ab/SKaOkxoxVswlzBBQVV+I3UYblSdDfbOxmPKYKx5c/p3l6Q8xDoxEtCfOWZIVzVFhYfh+u+2oN7VLpZ+7O2q/cftIj2W7YoqgO4qYuXqosy5P8rlL6VWtIcsSaz6Oe+Q==",
+   "reg_dt": "2026-12-21T17:16:07"
   }
  ]
 }
