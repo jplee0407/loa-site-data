@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 642,
+ "next_id": 643,
  "rows": [
   {
    "log_id": 1,
@@ -6411,6 +6411,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T15:18:23"
+  },
+  {
+   "log_id": 642,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "CREATE",
+   "target": "공지 연말 견적·구매신청 처리 일정 변경 안내",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T15:19:25"
   }
  ]
 }
