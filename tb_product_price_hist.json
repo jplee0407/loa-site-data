@@ -1,6 +1,6 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 20,
+ "next_id": 23,
  "rows": [
   {
    "hist_id": 1,
@@ -190,6 +190,36 @@
    "before_amt": "enc:v1:XHx+//XVjsRXdcXAaoA8nNpNZfEBw5SNwmMPpY88IaTQuMo=",
    "after_amt": "enc:v1:6DiU7x/vkVSAIcQXKNMfLX7tYDZtWok9B+aznzFSJ/MK9KTT",
    "reg_dt": "2026-12-21T11:38:03",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 20,
+   "product_id": 1,
+   "item_cd": "RISK",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:ZRYW/2ehxzKxCbrUw+wjNJTPV/nO3bDaS69wrEPa+FpqzF+7",
+   "after_amt": "enc:v1:KEbuLDVk5FqkVSkuyIsVoyHNggLn79Aev05sCshXoXCzPNU=",
+   "reg_dt": "2026-12-21T11:39:18",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 21,
+   "product_id": 1,
+   "item_cd": "ADM",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:xM1Hdz3P55qoiq/2vcjx8HJCUOHHPs2CKmqSxhuFVGqX1dRL",
+   "after_amt": "enc:v1:aBke87am4qaZmp5aH/Ph2t/PiadWFp3NUJz6XD2HQpypjf4=",
+   "reg_dt": "2026-12-21T11:39:18",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 22,
+   "product_id": 1,
+   "item_cd": "DOC",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:MRPU9iAlg+TZ2UUOArgS5XGVsXssq9P7FY3U7mLcBYEDgy/9",
+   "after_amt": "enc:v1:XQktYEd0F7vg8oKsQD9h0KQrQA9uNjG7z31g5M/EP27siUc=",
+   "reg_dt": "2026-12-21T11:39:18",
    "reg_admin_id": 1
   }
  ]
