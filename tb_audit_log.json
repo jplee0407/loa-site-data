@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 647,
+ "next_id": 648,
  "rows": [
   {
    "log_id": 1,
@@ -6461,6 +6461,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T15:23:17"
+  },
+  {
+   "log_id": 647,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-04-2 엑셀 일괄 등록",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T15:23:59"
   }
  ]
 }
