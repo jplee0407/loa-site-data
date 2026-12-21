@@ -1,6 +1,6 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 13,
+ "next_id": 20,
  "rows": [
   {
    "hist_id": 1,
@@ -120,6 +120,76 @@
    "before_amt": "enc:v1:GaGy/41EaRmTxrN7myp//ap6MGEjmgZBPdSnyqsGQh9OnOI=",
    "after_amt": "enc:v1:TqxlrWC0NfHXnHK3lwIV/YSde+6rsiSO9XTjZLiD7hhxmSI=",
    "reg_dt": "2026-12-21T11:37:09",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 13,
+   "product_id": 1,
+   "item_cd": "OP",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:ATYDamSKLigT+jsy3Z6WQXqs34EtImoOQlE1UMlcagpADZI=",
+   "after_amt": "enc:v1:ZATYJqEXyXbsb7Mt9/xS9z0cWQ+B77b26nZhQRXYQsEM71Rb",
+   "reg_dt": "2026-12-21T11:38:03",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 14,
+   "product_id": 1,
+   "item_cd": "T0",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:MJkNRZWVvXZ7jWiCFtOqEXnmLDhAFq8pSbWfbEgyciP++OU=",
+   "after_amt": "enc:v1:tLLw50l8blxFKx4DHLKURkoho93dZvYZDev54hIbOSbks/rL",
+   "reg_dt": "2026-12-21T11:38:03",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 15,
+   "product_id": 1,
+   "item_cd": "T1",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:IbgsEeym6PIQz+BSI7MoyK3hiFu+gOpyhHKpG9Cm6/u8skI=",
+   "after_amt": "enc:v1:DkSb3uoZfAZ3E2Wo0CD5B6NyaEC0YpxI/WXz6QwKKGpy9vaY",
+   "reg_dt": "2026-12-21T11:38:03",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 16,
+   "product_id": 1,
+   "item_cd": "T2",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:qzYGDRDnehiohpwo2Cx+SztotBhjlGb1LVKhQYwDKukis5w=",
+   "after_amt": "enc:v1:5KxZ75eq++wVIRZRY+nqFmj74ouLL1n5r77bpfeht8JpDAcA",
+   "reg_dt": "2026-12-21T11:38:03",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 17,
+   "product_id": 1,
+   "item_cd": "RISK",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:y78FW5jcSQF+nYgmd3kTRJDQsS5aWPagl0x18zGt709shbs=",
+   "after_amt": "enc:v1:iTWC/s1djVXBdN+Ue8VHbGPOi0JDLZ0EOTcI6x8hXnfHRxJM",
+   "reg_dt": "2026-12-21T11:38:03",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 18,
+   "product_id": 1,
+   "item_cd": "ADM",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:IUGYYp1J01Sipxjv4CBWsZyduEyEkvD0IY6LA6u4zb5hhOE=",
+   "after_amt": "enc:v1:0XTHQCxRsEYYBM+Oh58AVuUBpgZXiU7pKah8hgDIzU6Em6Ls",
+   "reg_dt": "2026-12-21T11:38:03",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 19,
+   "product_id": 1,
+   "item_cd": "DOC",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:XHx+//XVjsRXdcXAaoA8nNpNZfEBw5SNwmMPpY88IaTQuMo=",
+   "after_amt": "enc:v1:6DiU7x/vkVSAIcQXKNMfLX7tYDZtWok9B+aznzFSJ/MK9KTT",
+   "reg_dt": "2026-12-21T11:38:03",
    "reg_admin_id": 1
   }
  ]
