@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 686,
+ "next_id": 687,
  "rows": [
   {
    "log_id": 1,
@@ -6851,6 +6851,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T20:12:07"
+  },
+  {
+   "log_id": 686,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-03 견적발급 이력",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T20:12:11"
   }
  ]
 }
