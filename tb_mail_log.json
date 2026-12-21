@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 60,
+ "next_id": 61,
  "rows": [
   {
    "mail_id": 1,
@@ -591,6 +591,16 @@
    "subject": "[LOAHUB] 판매문의 – 예시화학(주) / 황산 (7664-93-9)",
    "body": "enc:v1:AiO+5M9cD1UIC2MuIm50I7xfMlek5rKAm+tAslncxyXb2a9GcXyNSihMQ4IkYw29pOOO7abTNxKOxfd7WUfvUvrkLfmGjMGPteutsXmOZck+hjgwOVp7yVY8kG2FZh67yD8L4aLnh7QpGuw1naJgw26xPyp6pIY9hDEePjr75cVuiL911nkjPIahe5+WTClTviMXXOtI6vMl6gZR359p8oykyW8hvUfXGdPSkOJcM5L/442m1cjCDSCbjOosWxPykdGFvJAfLjUUCYb6EX+31+MCyxk+Skx03inMzKpSgoOjCJ+qs8M52M8zYuqOq9t6N6q1CAZ2Mppd5n/XWz57zqxLF/zyRxF+FhV6mYgKYzQNblC5xbbYsTFlVcPBLVuucKdxBhPk/VLgqJeCKuRG+4NTy+Q3Y77dWmwDKi8BOxi0Y/DDvrEERdzDNQhyhcmaZ5RNOrpGPV5rbKEjImFv99IFhJEsioet5XGwHBdX09/5Wgui2V5qmG7ohQhI9nnDQhkNFDn6laVkmVL7wTxuZGJiOW/exRgC9dk8ZPsBZ7YlGqm8f16BdjoqxAMDKEsVIOzY9iOnH422K3OUowVZ6cEPKnfZy3E0Q5JtlDDJOUzPhRnWdlArKv/WUQ33ed5kOrm9apHp38ivM1dayYIcpSBDpDX7dkPfAPEUe+vJEis8qoYs5jOPkQBWw2erXg3tcAuKlof0bJLnJUgeecBdgn0bQsdrKy0lMBkyKXRCrGg=",
    "reg_dt": "2026-12-21T19:20:09"
+  },
+  {
+   "mail_id": 60,
+   "mail_kind_cd": "INQUIRY",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:AqHmEmsO/pHU2yNVNqRRiTGrKA0ZzJqV4V8UghAT3U0OFbPEeJEizBUXmxGo",
+   "subject": "[LOAHUB] 판매문의 – 예시화학(주) / 벤젠 (71-43-2)",
+   "body": "enc:v1:/3mJ2RUVF4GwXckZ4ozd0qsNaxlUjYcSlB+3aGGM33vnmxal/P35bclsdUIC1U6jCA7iaFdcWZ09qgSp1yhxiP6aiDdR0aTTYWNNcYhpFUWcsy393NZBCiQ8LjBDHCWfH69xOs8g3LBxj155rk/xqNeYyFWjjgdI9KChLHmda8//imGeLTRWDOwNo/cktHafBnYQfSZfNDaomBmX+/7qdJPbu7ZTE+WXFII5B+qPG7VBXBFigVmn4cZcIIV2jOexQAQ9Me0l+M3mDGZgx86+jAHyd/KYh+PHgrqzodr8xNErnR5t6jsLaO2BZsaFjlvBnO8OIIRGyWAASejkXrKv6wwBv0qhcBrOVkdhPqfz/CPdOcQHwt452/mAZxEx6uRPsycsC/994aRUmF8ztyXYIkid+YtVUlwQwz/BLfpsr0k8Pm82rKmvoU76qoaSvytHA9oLBNjXsLbr6DFC8k1AHZaAUX7wkeDQlR7jp5iZ5TSMHRiqYhyEF2ViII8lgebgjn/na0grkGnGH88E4G0FayWbaul0AS8faAP8rQZHyfvnAHGxUAHgJqZYkKO+kwDo0gylwLBNlL8HB4maies1fNFJB74n5JSTpYwW6RAcF3Ce8pJpURjttxuDQAAYOWyl0Y2NV3c8mxidk+pBFmg6n9mYWR85LB8XmeY7E9haCwzG8LxkqJSewcwxivr+UNV8oWrizIoNGKHC0hWDQzjUzOqwwRQabaHUL9MuaAUb",
+   "reg_dt": "2026-12-21T19:29:24"
   }
  ]
 }
