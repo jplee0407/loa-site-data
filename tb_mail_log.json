@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 52,
+ "next_id": 53,
  "rows": [
   {
    "mail_id": 1,
@@ -511,6 +511,16 @@
    "subject": "[LOAHUB] 실무 담당자 지정 – 크실렌 (1330-20-7)",
    "body": "enc:v1:jayum3UnqPjbr2EPfE+7CXGTKUozUwffoIUziedANJdUF9j7cwFYrDx+R/jK55q9OIpF/Yi2WQ3xt7x70GJ4/CzStEBye+Rl75opsLf0A2/zfrb5XCFe7N9YT4W7NZ0NhRQUxzRcBFfaUi7pb7cePH6Ig4ZiIKR0vZiEiA==",
    "reg_dt": "2026-12-21T12:07:10"
+  },
+  {
+   "mail_id": 52,
+   "mail_kind_cd": "OWNER_CHANGE",
+   "req_type_cd": "ADMIN",
+   "req_id": 1,
+   "to_addr": "enc:v1:kgAeJf2rKVrRxqVRUZRlRJT6hqFS923jnvf2+027eBPpPcgwfCaZDASV++A=",
+   "subject": "[LOAHUB] 실무 담당자 지정 – 포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드… (50-00-0)",
+   "body": "enc:v1:YrpEab9vIrBH1hyycr3YRuyFR4UACucLiS9NbRCnk1inNRDM7n14ECDjOqkLjkSbioUh3Bfo/c5N4hF5g62fk2Uoe/HkQzPjA/XkQe3Fons7j0okst08wn3laLxePl6SpF+gWGM710ohhoTZApBGfPJzuK8FD8FPA6GisUzYV74m1iyy/l5Pm4W8YbhrDAnzMdiDzI5/lWOToTkuCXLHHLu6Bz+xQ52NQlXZEBLwXadY7f99VxH51r8LguyevbwV8Gmdp7a6NF1EBq7lPV6q6IXk6LBCPo9Z5YYGx4g/fK2TLDCkttY8Zt4sPEbyT5JIWeTn7rDEYf95GKnXwS3yz4eno0ADB6W0bcQJd5ibmzi3LfC1CEwNDRrhz0IsGoL3fGHUmx0FdVZvtw++rIOZbJtZnrv1PbenULRbaqvdaOMiCLaNtXXsb1Nvbam0QGmLSiIebSomtGWJLAibwA==",
+   "reg_dt": "2026-12-21T12:07:28"
   }
  ]
 }
