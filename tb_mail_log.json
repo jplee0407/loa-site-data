@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 58,
+ "next_id": 59,
  "rows": [
   {
    "mail_id": 1,
@@ -571,6 +571,16 @@
    "subject": "[LOAHUB] 비판매물질 문의 – 예시화학(주) / 황산 (7664-93-9)",
    "body": "enc:v1:pD7enlw5l+j9DL/ErOg4pkxqJQyrET/FmcWNxuDCnShqd4sgml8XzYLjMtQQong5TGJoCDfinmowThEsUpm5Jp9M5rqEnGgh5tBxWOjf5Ce+U42xytDF5D/R8reD0Btfhei7zVU6f6H5Wbc66t5pYvuwjLO1rN3YmWU=",
    "reg_dt": "2026-12-21T17:49:17"
+  },
+  {
+   "mail_id": 58,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:ADoH+uzrS1RQw8fEeotetKi6t2DOPVFhHA0MKPqO5Ra/+a2swoicI1t2HWk=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:kINi9gqRoOqpA7jzUTyU7yDd/HbfZUNBFfyPPs8mhNVlj/y/QXi0ffM6Su8qDECopHl+HCve9UJrvuwzmeogi3Y+ZRYR8lhosYNoPHU63Q5rIqjBmx9omoGME1+98dOiYz3GY40FZP5oQPDiefDulATfEHyxbOUUN6ZusMuYtdaEhOi/H++Dfu6cCCSQgu929uy1iYcQl0XH6RBRgp9uC7eKd5cr+w75V2v0MPMUf0xRM2P8uLWFKJjB8spdHFvbrAAxFnqM3QbaLPMzHniyuCA2d4aw3e+Sl+Thn7/nXyldzVYPL0nBgBygEzRhGoC/U+EfgqTZwdSeBLsE10P4Aqw9G/LFKtfDykq+j0qkUxZN/IEzlBWY0FvuWrt4Fd+DTY+jTALHUK/dVlPdxVWm0YZ5UVoA/p7366spcwdKgciIhmuvtZycE8hG8jMVQ1xoQS/CnwQibZ0hNNzA+wd60+3JJ1A=",
+   "reg_dt": "2026-12-21T19:19:09"
   }
  ]
 }
