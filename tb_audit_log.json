@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2708,
+ "next_id": 2709,
  "rows": [
   {
    "log_id": 690,
@@ -27071,6 +27071,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-21T20:35:43"
+  },
+  {
+   "log_id": 2708,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-10 관리자 계정 관리",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-21T20:39:26"
   }
  ]
 }
