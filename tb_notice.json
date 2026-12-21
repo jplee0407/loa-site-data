@@ -1,6 +1,6 @@
 {
  "table": "tb_notice",
- "next_id": 11,
+ "next_id": 12,
  "rows": [
   {
    "notice_id": 10,
@@ -131,6 +131,19 @@
    "del_yn": "N",
    "reg_dt": "2026-11-28T09:00:00",
    "reg_admin_id": 1
+  },
+  {
+   "notice_id": 11,
+   "del_yn": "N",
+   "reg_dt": "2026-12-21T15:19:23",
+   "reg_admin_id": 1,
+   "title": "연말 견적·구매신청 처리 일정 변경 안내",
+   "content": "테스트 공지입니다.",
+   "target_cd": "ALL",
+   "popup_yn": "Y",
+   "popup_start_dt": "2026-12-21",
+   "popup_end_dt": "2026-12-28",
+   "file_ids": null
   }
  ]
 }
