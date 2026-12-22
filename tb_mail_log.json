@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 62,
+ "next_id": 63,
  "rows": [
   {
    "mail_id": 1,
@@ -611,6 +611,16 @@
    "subject": "[LOAHUB] 판매문의 – 예시화학(주) / 벤젠 (71-43-2)",
    "body": "enc:v1:zvV4zLiEuqcVCogqqMxEUKe2vmHBrVD+CTgWKmh7dSAlI7BlXnbf9Oek+xqbOtjWbhM2iCAlIloACctV8gQ1+HaMzsgMFKptB+T4maKM4nSJI5BQJV5AZfLBXkwaQzeSqGyfM3D9RNF9ahkKSTg3q4M5WnIrPz2akR6fUHGEwFCfeyUV/LG13UqlcmnU6jSQrt/viO3iF4h3SQcHo+KWV0+M9sftbLa8LcywOoPu9ayy8BkCyBGU8tgSecCODr04ZIDxaK/lHExb+We9x59yKOvw8wclvdMuLQE2/fpuO3k8RS1ivrxNeo9vY8lQVA3nAiGtSXS86dj6b7SS0CmN6vtvIl8K/dl4NgYK250eXPsDPcAqW91OIvkxVYwxlNQV2apQXy5378cyVp+y7OYHv2R7v0Z15wmJ9cEVUl7Br6gkBzicPmwoDea0/nHuBR9BVpj+NdgvYeC//OLRPVLjFLBsOS1Br6Ui6y0GNOVW63B3mnEjJSejMSn428X35UEHNgfOQPAfP8EnuUR82p8yp3yzKKeRGBn/dS6IrYl2IL+RZYqTsj5B+WQclsgq+H/o3s9G68mauasbPxEXPNf4bkDmuzYu+pTa4tAVsps5zH/6PrGiAo6RRSsUUfzXAn/N48Oqpf24+wZIoj0wXkDfEwr2qMwAYxkZQFJxQTeMaKqboqKqPZY3rLJ48cLinCnYtxv9aGvdDw3svgZ4UVggu4Gg7QsxzI1BHnUz8co3",
    "reg_dt": "2026-12-21T19:29:32"
+  },
+  {
+   "mail_id": 62,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:AZ0zY7LLtpgfezVN1dkrtWVUTytWaP9m5H2zwvsgQT6H5y/JOOY/1jQtoAk=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:JGuj0ETp6gTJnqcwUgjtgreTJGCRRgLBpzSrVEpKX+L6osnrnh1xzFrMj3IU+rusgYDp25fIlerNgAyU5k6LSvEhn/dskrlJ19dHpTRU0W95Iz1sivFDh/Ddwp4fnF4CDUO03MfTBppdTZddy0w6Dd8b8MDgCHax7to7ZOy/vosa2X1LnRIrdVtFKd5YQOZj6LfhEcP9/PDguNmMUK1dj7zpvZ4K0tOqg5cdmzcaqO7ykT902Re/r1M4Y2r/Et5sTtw1p0BInDxHbfuwFSyEOAUPHwjFyckrQKc+Ufq6zNcTKaKIr0gKqX22uGqF7CGLMFDkgMSnBo8sJgvH5pschfuTH0bO9Zh04uLPX9YsYIM5ORejNCuIm/hvW7nXzl2Krzl4RaVtmmBs3kPoqffnRu+jsx1pm6io2+OMzXnn/qBP8B4DFft2LPejDu4JH92Wg1mcE3ZAv5HzkWZv2+5sWnMIgj0=",
+   "reg_dt": "2026-12-22T09:07:26"
   }
  ]
 }
