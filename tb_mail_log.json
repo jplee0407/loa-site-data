@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 66,
+ "next_id": 67,
  "rows": [
   {
    "mail_id": 1,
@@ -651,6 +651,16 @@
    "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 크실렌 (1330-20-7)",
    "body": "enc:v1:ncBDfNdbN1jw417/F1Jt+im4mHXMHtJ9pzjC824okZpoHhB8gj4WtxzP8oArLSfQECG6XLLTK5WaQxgExhjXUKY+IDr56HUBK49QWEepEnaZTubPVtr7rir5ZqX9evfZwpFjlBXSwt8AOs7VbKL7iSoTv8T/86QEx/aKU9EUq5FTYmC192fclTzAfTRMEJIF1jCHDQ4gnTpIrdOGeEcq4ul26oTx2n0LWb4QfwToGSiAJKKubdSPFMh+WPQDtmv2pQ9wugAYvkFe6r6XjrAk1zR2seOaBVvMpgTvP446zg4zOwmNkcj3wOLZQOTJlWcHrHW37Y2V+sUuF8PvX3krNNMSf167F/9nadZTMe0vQL0ABHAQDG1pcAE0Vjbekb4PvDgIrz3BypcSQZ/zrsGkEFy9LVKNq0FHKKe6FAp/5SUkCDTBqfpzqWYsA/P44ChGnBDkYvV0WSnZDGuc7ZqMJ+CGveZfpXT6K1faZHcnW6lcTk4mkPT8SyYZIfVHeg+W7H6p3EU2u8iMVUjdLOutRzaaTPfz0MhvPs+5au6xcswfWc9T5gTpl7DKqHwIMcLHIHdbZJ6oxtBwNCdzQMJ3ycivHFqlR0VSZait23qkz6BhXWoNsAGuTQWwZscQr7q26ZhDzuosBcS8NY1FxFukvQ1Nt3oq6NYFWD2oYUXOgA0zfxdjD++2FkQfVy+bNFd1GzhAP/2nWAoYB+/884Z2vOnkc7Pcxpe4ycuP8z9bf5mmUWcP",
    "reg_dt": "2026-12-22T10:04:12"
+  },
+  {
+   "mail_id": 66,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:rxDRmYrfOehxuhahsUWENxW/nBq6W66OjkAnNQOU641V/nRkaWxZXZBaJA5KLcs03A==",
+   "subject": "[LOAHUB] 이메일 인증코드 안내",
+   "body": "enc:v1:PtOyz0IGx2xSiy4UhiMIv95Z59+CB//XIq9/dxGd+ZCGo6Tbf2bdLGhZM5nYZoznIRly11OKaN8aC0d9DOyKPcsqMUg/qnKMA/KO0RJeL6KfzqO3dz0od1ynzF4pWr1qn/IjdhmeYbYj1h1SAA6pxYcIytnz2/GEhn/sWmB09BGc7LnomX4FOrg5eJoUvn02N5/op6XdLoO2jo6sdHM2Zx4h0VX+4bkB9ARfiR4nehXxy/Nnjs2364Z67mXahI6c18ipLKZFDXbKZqrVbbfYwpUNFf4NzyFSX/cd5ZAWxryqFqe1QteN+OnsEh6n88FSISwM/JB3YXS41f/Z6b9cwdpg85CoVpci2KmSDi9KBIZngffVGx90R2PDkyKRxixxKDO38UgYmyedsyw7YkGqcX54z4z0yG8zDhCXtU4KIJDGpwsKjbyiBzdVohzjVOvsj7y+y7FQ6SOMt16fBh7aQh3DDAVEYB4=",
+   "reg_dt": "2026-12-22T10:11:43"
   }
  ]
 }
