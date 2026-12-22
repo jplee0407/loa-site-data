@@ -1,6 +1,6 @@
 {
  "table": "tb_file",
- "next_id": 22,
+ "next_id": 23,
  "rows": [
   {
    "file_id": 1,
@@ -169,6 +169,14 @@
    "file_size": 2346667,
    "storage_path": "files/u/21_참조권_구매신청서_니켈_7440-02-0_A-20261220-008-v1.pdf",
    "reg_dt": "2026-12-20T22:20:40"
+  },
+  {
+   "file_id": 22,
+   "file_nm": "첨부2) 화학물질 규제DB 업데이트 내역서.pdf",
+   "mime_type": "application/pdf",
+   "file_size": 94408,
+   "storage_path": "files/u/22_첨부2__화학물질_규제DB_업데이트_내역서.pdf",
+   "reg_dt": "2026-12-22T10:04:01"
   }
  ]
 }
