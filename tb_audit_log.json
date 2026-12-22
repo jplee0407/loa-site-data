@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2738,
+ "next_id": 2739,
  "rows": [
   {
    "log_id": 690,
@@ -27371,6 +27371,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-22T09:36:05"
+  },
+  {
+   "log_id": 2738,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "상품 니켈 (PRICE)",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-22T09:36:30"
   }
  ]
 }
