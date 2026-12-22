@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 65,
+ "next_id": 66,
  "rows": [
   {
    "mail_id": 1,
@@ -641,6 +641,16 @@
    "subject": "[LOAHUB] 판매문의 – 예시화학(주) / 황산 (7664-93-9)",
    "body": "enc:v1:WAYf46Rfg7WVewuUzqmGK7X5N+e6pBgHEiujduZom9Z5jUoHIWjIGzPKzH29den4K3BA7ppfk78V/rhDgmlk7E2rxyj6IpP2i9LdufJLnnQ3FP+YX44CHt+E2Mfhh1f1uZhIiHLV2lGk2AWFr2WkUs3ezdze/UVdfA6ZxNpKYnMhfNv9QBSu1j+0fyrhfoIpwE0Iu17o4vJMagasmTwKJoRJeExj/PBRmt7nkZ2Xy0KrqTfDBT6ZN5JVfOZcGGIG5+QfKsthnBX2z2Xfvn51zs5p7ViUJdjpJCpUKiiviQzYWy7V0bhbWIgVAZgFi1ougbDOavh+wCv+zfzuU8mMTKrzMZNEaXz0RalK0/SYQT72JTwqUKsUZ61qcEcIq/+qzpxKssKWom9i5Gnu3vRQnbginwkNLrnBzo5QyA4YJrWvJLIQX2NxNKmgVBLl0ppanTabyUqkazRgB4BsRq9Y4VQ1tSnsVuilwZ7EO9fueqFCEEYlZ5jueLXcF04/n0s0h7SUoK7QPWTe/lwkDj599fgHC4LKxdWj3mP1bUY+zRQhi9kWHRWJJUxwS23F5tW00EBbUbAFuN8RQbZyeLLfqqaOzQxYeQwkfBnxQ+GTj5NSR1nYSgb6jm5R78n11kT3JKI2KLT3hclhWbal4QHbskBfdP6CUQpdx/swdWk0vmYTpQZ9dDFydsenWfcIO9JytKIWKVaoxU+xnO39g6H8m3qVE8Ur0G5ePdx2gQqzab1lv35ijg==",
    "reg_dt": "2026-12-22T09:37:21"
+  },
+  {
+   "mail_id": 65,
+   "mail_kind_cd": "UPLOAD",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:7vCXrCp9dksfxOvBsqTciyFp29vclTuIFixD+qYPkWJ63+J+DB9hDR4INwq5GYNnf05WC02FRw8CXJ+Zwek=",
+   "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 크실렌 (1330-20-7)",
+   "body": "enc:v1:ncBDfNdbN1jw417/F1Jt+im4mHXMHtJ9pzjC824okZpoHhB8gj4WtxzP8oArLSfQECG6XLLTK5WaQxgExhjXUKY+IDr56HUBK49QWEepEnaZTubPVtr7rir5ZqX9evfZwpFjlBXSwt8AOs7VbKL7iSoTv8T/86QEx/aKU9EUq5FTYmC192fclTzAfTRMEJIF1jCHDQ4gnTpIrdOGeEcq4ul26oTx2n0LWb4QfwToGSiAJKKubdSPFMh+WPQDtmv2pQ9wugAYvkFe6r6XjrAk1zR2seOaBVvMpgTvP446zg4zOwmNkcj3wOLZQOTJlWcHrHW37Y2V+sUuF8PvX3krNNMSf167F/9nadZTMe0vQL0ABHAQDG1pcAE0Vjbekb4PvDgIrz3BypcSQZ/zrsGkEFy9LVKNq0FHKKe6FAp/5SUkCDTBqfpzqWYsA/P44ChGnBDkYvV0WSnZDGuc7ZqMJ+CGveZfpXT6K1faZHcnW6lcTk4mkPT8SyYZIfVHeg+W7H6p3EU2u8iMVUjdLOutRzaaTPfz0MhvPs+5au6xcswfWc9T5gTpl7DKqHwIMcLHIHdbZJ6oxtBwNCdzQMJ3ycivHFqlR0VSZait23qkz6BhXWoNsAGuTQWwZscQr7q26ZhDzuosBcS8NY1FxFukvQ1Nt3oq6NYFWD2oYUXOgA0zfxdjD++2FkQfVy+bNFd1GzhAP/2nWAoYB+/884Z2vOnkc7Pcxpe4ycuP8z9bf5mmUWcP",
+   "reg_dt": "2026-12-22T10:04:12"
   }
  ]
 }
