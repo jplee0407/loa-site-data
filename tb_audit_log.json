@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2715,
+ "next_id": 2716,
  "rows": [
   {
    "log_id": 690,
@@ -27141,6 +27141,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-22T09:08:14"
+  },
+  {
+   "log_id": 2715,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-06 회원 목록",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-22T09:08:17"
   }
  ]
 }
