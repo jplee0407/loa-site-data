@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 64,
+ "next_id": 65,
  "rows": [
   {
    "mail_id": 1,
@@ -631,6 +631,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:N6OcHb7EhGqfHM3pH/VO4VODELeHzUdL3hGUXstp57HXIuUXu+7xAXRLGo6bfpq17v+YqV6v8gClX26RglcjEY2cIS4vxJTv4pwIu5I29ATk21ilX3fJFuUajsX+LoOjzecoFVssjuznJxAaGOOhSu5TusIbrXnQdn9mf/dirXPvv0H4beaT4iWtA/QKzn+wsy0mC+wAyZ8EyItpuJqaHbzr5LBTyN/xaQA2tKg2LVCICnI6n48PqBU6UpsRXWa8VmekGviDmOJ0OnX91srigiwwVjNnqR5XM2uVz/7cntb8S+7pz5+WUHKM5e4xgbE0/RgZh0kgTwCIQCvbJ0E2lEK4kGSjKXKHhW4i7NkKj39AfzI8HqhJKTf2xGj51yLyhCznK7ikRPYHUdG/nHFVAnXFhSXxg9ygeHjitZJXnzCOmq7mdfjGG44aYClVDHvVzvAf+1oYEyAJUIman0AFk8SbT0o=",
    "reg_dt": "2026-12-22T09:34:03"
+  },
+  {
+   "mail_id": 64,
+   "mail_kind_cd": "INQUIRY",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:vcbSIpM0860NXJHJev0PJgaBaibjnwWjcFfeNgMt/eRBx64fVBXzzrPsMoaQ",
+   "subject": "[LOAHUB] 판매문의 – 예시화학(주) / 황산 (7664-93-9)",
+   "body": "enc:v1:WAYf46Rfg7WVewuUzqmGK7X5N+e6pBgHEiujduZom9Z5jUoHIWjIGzPKzH29den4K3BA7ppfk78V/rhDgmlk7E2rxyj6IpP2i9LdufJLnnQ3FP+YX44CHt+E2Mfhh1f1uZhIiHLV2lGk2AWFr2WkUs3ezdze/UVdfA6ZxNpKYnMhfNv9QBSu1j+0fyrhfoIpwE0Iu17o4vJMagasmTwKJoRJeExj/PBRmt7nkZ2Xy0KrqTfDBT6ZN5JVfOZcGGIG5+QfKsthnBX2z2Xfvn51zs5p7ViUJdjpJCpUKiiviQzYWy7V0bhbWIgVAZgFi1ougbDOavh+wCv+zfzuU8mMTKrzMZNEaXz0RalK0/SYQT72JTwqUKsUZ61qcEcIq/+qzpxKssKWom9i5Gnu3vRQnbginwkNLrnBzo5QyA4YJrWvJLIQX2NxNKmgVBLl0ppanTabyUqkazRgB4BsRq9Y4VQ1tSnsVuilwZ7EO9fueqFCEEYlZ5jueLXcF04/n0s0h7SUoK7QPWTe/lwkDj599fgHC4LKxdWj3mP1bUY+zRQhi9kWHRWJJUxwS23F5tW00EBbUbAFuN8RQbZyeLLfqqaOzQxYeQwkfBnxQ+GTj5NSR1nYSgb6jm5R78n11kT3JKI2KLT3hclhWbal4QHbskBfdP6CUQpdx/swdWk0vmYTpQZ9dDFydsenWfcIO9JytKIWKVaoxU+xnO39g6H8m3qVE8Ur0G5ePdx2gQqzab1lv35ijg==",
+   "reg_dt": "2026-12-22T09:37:21"
   }
  ]
 }
