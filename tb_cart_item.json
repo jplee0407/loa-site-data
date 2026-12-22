@@ -1,6 +1,6 @@
 {
  "table": "tb_cart_item",
- "next_id": 15,
+ "next_id": 16,
  "rows": [
   {
    "cart_item_id": 1,
@@ -121,6 +121,16 @@
    "opt_exp_yn": "N",
    "done_yn": "N",
    "reg_dt": "2026-12-20T22:51:38"
+  },
+  {
+   "cart_item_id": 15,
+   "member_id": 1,
+   "product_id": 1,
+   "band_no": 1,
+   "opt_doc_yn": "Y",
+   "opt_exp_yn": "N",
+   "done_yn": "N",
+   "reg_dt": "2026-12-22T09:38:48"
   }
  ]
 }
