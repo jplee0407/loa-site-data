@@ -1,6 +1,6 @@
 {
  "table": "tb_fx_rate",
- "next_id": 9,
+ "next_id": 10,
  "rows": [
   {
    "fx_id": 1,
@@ -89,6 +89,17 @@
    "reg_dt": "2026-12-20T18:44:16",
    "reg_admin_id": 1,
    "src_nm": "한국수출입은행"
+  },
+  {
+   "fx_id": 9,
+   "notice_dt": "2026-12-23",
+   "usd_rate": 1500,
+   "eur_rate": 1600,
+   "src_cd": "MANUAL",
+   "memo": null,
+   "reg_dt": "2026-12-23T17:57:01",
+   "reg_admin_id": 1,
+   "src_nm": "하나은행"
   }
  ]
 }
