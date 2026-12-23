@@ -265,7 +265,7 @@
    "band_no": 1,
    "opt_doc_yn": "Y",
    "opt_exp_yn": "Y",
-   "done_yn": "N",
+   "done_yn": "Y",
    "reg_dt": "2026-12-23T20:11:42",
    "reg_cd": "NEW",
    "from_band_no": null,
