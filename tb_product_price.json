@@ -715,6 +715,138 @@
    "item_cd": "F26",
    "currency_cd": "KRW",
    "price_amt": "enc:v1:IiNu7d78rPW4i4MPTs9wiNY3eLcLdee0w4jHuiC9foztrg=="
+  },
+  {
+   "product_id": 8,
+   "item_cd": "OP",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "T0",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "T1",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "T2",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "T3",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "RISK",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "ADM",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "DOC",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "EXP",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "G0",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "G1",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "G2",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "G3",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "ETC",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "EXPC",
+   "currency_cd": "EUR",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "ADD",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "ADDC",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "REEXP",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "REEXPC",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "CU",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "REDOC",
+   "currency_cd": "KRW",
+   "price_amt": null
+  },
+  {
+   "product_id": 8,
+   "item_cd": "F26",
+   "currency_cd": "KRW",
+   "price_amt": null
   }
  ]
 }
