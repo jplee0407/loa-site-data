@@ -498,14 +498,14 @@
    "opt_json": "{\"doc\":true,\"exp\":true,\"f26\":true,\"risk\":true}",
    "cu_cd": "X",
    "buyer_json": "{\"co\":\"삼화산업\",\"no\":\"\",\"addr\":\"서울특별시 서초구 서초대로 342 (서초동)\",\"ceo\":\"삼화사\",\"date\":\"2026-12-23\"}",
-   "amount_krw": "enc:v1:DKncdSfFfcG8Xk65gpHwTGKr73FPQYPP7lbCdDgBf4uma4CI",
+   "amount_krw": "enc:v1:VjmnCg687O7hiWduPZ1uGVBlmTYui3zwLu1aNYYA/yV5BEs=",
    "status_cd": "UPLOAD_WAIT",
    "owner_admin_id": 3,
-   "upd_dt": "2026-12-23T20:41:34",
+   "upd_dt": "2026-12-23T20:47:03",
    "cancel_dt": null,
    "reg_cd": "UP",
    "from_band_no": 0,
-   "use_cnt": 5,
+   "use_cnt": 1,
    "buyer_type_cd": "PARTY"
   }
  ]
