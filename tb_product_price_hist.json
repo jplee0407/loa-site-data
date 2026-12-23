@@ -1,6 +1,6 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 26,
+ "next_id": 27,
  "rows": [
   {
    "hist_id": 1,
@@ -250,6 +250,16 @@
    "before_amt": null,
    "after_amt": "enc:v1:QyapbWo4OMiLhdciGKQ8PouYjRLP4rc6FcDjlyhbzw4niHhf",
    "reg_dt": "2026-12-23T18:09:53",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 26,
+   "product_id": 6,
+   "item_cd": "ETC",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:qp/HB1H9qtsqxuGsiZrFVPCG01visaKFQUlt0JiOYwo4TrU=",
+   "reg_dt": "2026-12-23T19:58:42",
    "reg_admin_id": 1
   }
  ]
