@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 74,
+ "next_id": 75,
  "rows": [
   {
    "mail_id": 1,
@@ -731,6 +731,16 @@
    "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드… (50-00-0)",
    "body": "enc:v1:XSvSFm7Gt46a6T/4H7VRw1F89OorP3u7PTTCKJBnG7DC77IrHAm2aZhZubxv81WpjGqUwK48otzwY/7dMK+EkEicEW+7kFJFpZbi0haTPe7/Kw1/ttYkIEWlln9j7eB1ry3CovR/2Zh84guj/d7dCpgoXGkXIpLSy73Vrn24KnlEeDi9UjCf8797ErMIIXg7apN2XqyqJ91byvKRdEPj5xOva3mq7J+jWL8BLxpcLKK59fbioPIBwRGNRJJK74cJPv0avg6Lf2SVM89dNF142AfmijfNk/xy43cUxDvH/IbrpZv83C3tP+V38vXnAAi6mBSHTDfUodDs0KQmAG94jivsUY19LMQa/Rz7AuTJdYoMRrXWyEkPIXL9LPnQOIcq8xGiaF7Y97Qv4Zse08H8AAywXjLSzu3w8b15NK0SVkt13T1wD8grZHYqHAQXyRV2jNiOaMIIEYhxGnv8c2tBnfDKvRxVuNSQGF3U696LDHSykbvGCVN9LGTofrEvhCu4s3pmyXXvbuCZzeVvEL1q51SySIb/kfIH6Sat9iBK98mAQtNe/gBZ0tZhiTgjbCumxpMnIRuPTJakrR7NQX27oiLsEl8GCaNvql/8nRt5jJ1nUfM76jsideRaR1on8MPcSie08OkirUPr3Gv+TcBNDFTwXair8URGfs5WIhhsYplkxRFVhIXZcfkRNsXswYEsYZjU7ljODpqjf31B90o17aVDvD3aZfLd0xzTMDZpNxd/qs5wmWj0aXsQRnzW77q0W4/EI3zNEMsgnTM4R1mz01aPAR8vjX5VdsyhHmFI7oPXuXY+fwOE1KGPX3gGE2HAU3/hg2+Yrkk/zCD9kIo3hR8cxNO+ZKLk9L6tJxww+ZU5h6kPJD4oViPkmlY30QLu++VEuifmHP6wTQG0o4NxY0fMOqBcRR3qMYBddiDxQ6Vu98UruwZaGlKb05sw2tIr5Ws3KWZ24kXaU8bNTj52smcd2g1NFDJdFaacZ3+tyE5vFs6A95gk28MgvMm38lLw4LFydwjCizZGvhzmodFqG6mFryPDWTBySqudXxnXr7fL2qi9M5wCb2MtOqql+0DgTtSOhgziRGaKM38Zyrf9MWjMJ6+DIzKbCIkxdoGTtjupgLXXdDqPLuw=",
    "reg_dt": "2026-12-23T18:28:40"
+  },
+  {
+   "mail_id": 74,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:dVrDPsm01q5NLh5NobqkfMEba6V3s7Vi8Q1Cbj0YTOzLJt12Sq3jNyQNyI4=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:K86Jn5C4qKFLbSK+IgJTUFgdT3mPqMz/TcGhsASAAFtSy4LL2FBCZAPG3/YYTq9fePNgUGye2eqEXEQ7r3vm2njWTVKkvvKTAbVpb2IhxPTnv9ew8YAKy+y7YEwvfCpl6RUzXBtE3vkmTqIN2o2FDX8P8Fly6pv9afEgTfvD2BIIlJS55QHA9GkG2Tkzeso/4IG6g8a8mZzIhr6byDrCEIdxOcGaZWtCoul5EUbnIa5PQbn35fyDvaey8EUGAmHyhUyRN+VXDO+O5MzePqrWlo5vDWgcEQrR3QfouU5RB+5J9U8vQMhXTENCOgMmDwzeyzMPbV3diy49Jvjnks/A7rqWAkxC4ld4o3CBdEfZ2K00Vaimz3HzcvIS/l0GO1zxxxArPL55qjLnHcDcmhVughMqny6zqVxuX1hoWi4T6orbEx9KEiKkFzbTwtLcDzSqE14cmJxQICk83zFFnvPQlwwXvNk=",
+   "reg_dt": "2026-12-23T19:26:38"
   }
  ]
 }
