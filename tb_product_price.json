@@ -720,133 +720,133 @@
    "product_id": 8,
    "item_cd": "OP",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:ySR8kGN/OT/AxbD0ixuVEzX2IF5U5sdwTgwU+FnvTiJEYqw="
   },
   {
    "product_id": 8,
    "item_cd": "T0",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:1lcsGsPyXkerSNPwDxiYf9kaChfwOTz8KYnVhnCAlvDHEG0="
   },
   {
    "product_id": 8,
    "item_cd": "T1",
-   "currency_cd": "KRW",
-   "price_amt": null
+   "currency_cd": "EUR",
+   "price_amt": "enc:v1:9+6fuu340kBuTUeN2AYkb/iBYTol9CzPmMEE37XB8y2ZGjA="
   },
   {
    "product_id": 8,
    "item_cd": "T2",
-   "currency_cd": "KRW",
-   "price_amt": null
+   "currency_cd": "USD",
+   "price_amt": "enc:v1:ZFKxSfrETN2Ccsye4HJ8st53ulw3MPNMMiy3ieZzrICY40I="
   },
   {
    "product_id": 8,
    "item_cd": "T3",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:5/ztRbLr91zADOx1c8naxeiz1MK+OBnVIQnBED7t81DSKcs="
   },
   {
    "product_id": 8,
    "item_cd": "RISK",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:ObxAAhevFFnAMnGSnkB/1Hrp1jJcLvRYnx7UtmDHeQmcHlU="
   },
   {
    "product_id": 8,
    "item_cd": "ADM",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:3lcEMuiVNzcYI2NTTWg7I07A7YoYGheAKTXor8lVoklZo9k="
   },
   {
    "product_id": 8,
    "item_cd": "DOC",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:gF0CK/eczWG7wdQwaLovuRiCHHQ4/vkreSYZ1payH9Dxa9Y="
   },
   {
    "product_id": 8,
    "item_cd": "EXP",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:iCApAB4katz/FpbaaYLTra6hqGIcUvPIeyNPp3qX1bcOcbw="
   },
   {
    "product_id": 8,
    "item_cd": "G0",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:DA1oPGDXlHyF/XEs2G2nnlmQVpK2lTVB4EXiNMOTUrqIhzE="
   },
   {
    "product_id": 8,
    "item_cd": "G1",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:Nr92jvALyGw8An/w0MdxiMmQdK6quiDLPiuvWL40M2YiKkE="
   },
   {
    "product_id": 8,
    "item_cd": "G2",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:SbNHm4JkdV0Se9LltH5acXEzZw6BD4ZO5wk0Fv77ScV0XqQ="
   },
   {
    "product_id": 8,
    "item_cd": "G3",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:n7F2DjfdKpStXq4GsIikSE02A/gbWFxyeyzJKMiuD2U3sOA="
   },
   {
    "product_id": 8,
    "item_cd": "ETC",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:vwkDKf5BkAeTrTwjM7Of13Arci/3x86ZsxGxrxWXO3zKgVo="
   },
   {
    "product_id": 8,
    "item_cd": "EXPC",
    "currency_cd": "EUR",
-   "price_amt": null
+   "price_amt": "enc:v1:Q8qCLE+53cfkgjVQLZ4QrCxW8E/TPSbxqFbUEZZQ0Nz3Ddg="
   },
   {
    "product_id": 8,
    "item_cd": "ADD",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:0RLgbYUKF3PzTrQ4+UgKrySbQ8PaCjXoHPlphh8yuGrkJ0w="
   },
   {
    "product_id": 8,
    "item_cd": "ADDC",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:sUQIcJoaWUxIsGzE1NZkbVrLHLMnoigiaJ9uGfcCBFHUUww="
   },
   {
    "product_id": 8,
    "item_cd": "REEXP",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:iD4mIAdrZjXGkhJij6iWBHYn0SkhcUuNNdtvqV5a80mOxu4="
   },
   {
    "product_id": 8,
    "item_cd": "REEXPC",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:V/8ZUe2p0pe85H4IRLc0GXtpsludyMGeIPQT1zyYGMGFXW4="
   },
   {
    "product_id": 8,
    "item_cd": "CU",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:wCUUbzaYslE5QPEbk4mRamuKBjCQbjsgZabXLQ/fY9ryUs4="
   },
   {
    "product_id": 8,
    "item_cd": "REDOC",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:n0kP7+L/1aWIKfgfEXl9Ew9LiTkK3ytj9CkZtp7hcuJkc2A="
   },
   {
    "product_id": 8,
    "item_cd": "F26",
    "currency_cd": "KRW",
-   "price_amt": null
+   "price_amt": "enc:v1:Jw9Ob7tP9bF+URGoROX8+70uAAiomLvpNVs+ZbzicdoQF2Y="
   }
  ]
 }
