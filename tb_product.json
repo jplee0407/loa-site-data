@@ -170,21 +170,21 @@
    "cas_no": "7647-01-0",
    "ke_no": "KE-예시0008",
    "max_band": 2,
-   "sale_yn": "N",
-   "kcia_yn": "N",
+   "sale_yn": "Y",
+   "kcia_yn": "Y",
    "status_cd": "ON_SALE",
-   "owner_admin_id": 4,
+   "owner_admin_id": 1,
    "quote_admin_id": 1,
    "quote_note": "",
    "del_yn": "N",
    "reg_dt": "2026-12-18T09:00:00",
-   "upd_dt": "2026-12-18T09:00:00",
+   "upd_dt": "2026-12-23T19:44:54",
    "upd_admin_id": 1,
    "carc_yn": "N",
    "simple_yn": "N",
    "quote_note_chg": "",
    "note_same_yn": "N",
-   "keco_yn": "N"
+   "keco_yn": "Y"
   }
  ]
 }
