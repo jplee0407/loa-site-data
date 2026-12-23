@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2856,
+ "next_id": 2857,
  "rows": [
   {
    "log_id": 690,
@@ -28551,6 +28551,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-23T19:58:44"
+  },
+  {
+   "log_id": 2856,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "상품 크실렌 (QUOTE)",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-23T19:58:56"
   }
  ]
 }
