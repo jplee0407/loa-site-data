@@ -1,6 +1,6 @@
 {
  "table": "tb_cart_item",
- "next_id": 21,
+ "next_id": 22,
  "rows": [
   {
    "cart_item_id": 1,
@@ -271,6 +271,22 @@
    "from_band_no": 0,
    "use_cnt": 1,
    "cu_yn": "N",
+   "opt_f26_yn": "Y",
+   "opt_stamp_yn": "Y"
+  },
+  {
+   "cart_item_id": 21,
+   "member_id": 7,
+   "product_id": 1,
+   "band_no": 1,
+   "opt_doc_yn": "Y",
+   "opt_exp_yn": "Y",
+   "done_yn": "N",
+   "reg_dt": "2026-12-23T20:49:31",
+   "reg_cd": "NEW",
+   "from_band_no": null,
+   "use_cnt": 3,
+   "cu_yn": "Y",
    "opt_f26_yn": "Y",
    "opt_stamp_yn": "Y"
   }
