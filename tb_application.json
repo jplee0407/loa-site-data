@@ -1,6 +1,6 @@
 {
  "table": "tb_application",
- "next_id": 21,
+ "next_id": 22,
  "rows": [
   {
    "app_id": 1,
@@ -456,6 +456,29 @@
    "status_cd": "RECEIVED",
    "owner_admin_id": 1,
    "upd_dt": "2026-12-23T18:28:35",
+   "cancel_dt": null,
+   "reg_cd": "NEW",
+   "from_band_no": null,
+   "use_cnt": 1,
+   "buyer_type_cd": "NONPARTY"
+  },
+  {
+   "app_id": 21,
+   "member_id": 7,
+   "product_id": 8,
+   "cart_item_id": 19,
+   "reg_dt": "2026-12-23T20:22:39",
+   "quote_no": "Q-20261223-006",
+   "form_cd": "KCIA",
+   "form_version_no": 6,
+   "band_no": 1,
+   "opt_json": "{\"doc\":true,\"exp\":true,\"f26\":true,\"risk\":true}",
+   "cu_cd": "O",
+   "buyer_json": "{\"co\":\"삼화산업\",\"no\":\"\",\"addr\":\"서울특별시 서초구 서초대로 342 (서초동)\",\"ceo\":\"삼화사\",\"date\":\"2026-12-23\"}",
+   "amount_krw": "enc:v1:h0QFQhl+s5V9jqBN2Y4uNMU+1oXxKjnC9gLT7ax3wa6bIHkRjIQ=",
+   "status_cd": "UPLOAD_WAIT",
+   "owner_admin_id": 1,
+   "upd_dt": "2026-12-23T20:22:39",
    "cancel_dt": null,
    "reg_cd": "NEW",
    "from_band_no": null,
