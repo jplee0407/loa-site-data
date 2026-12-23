@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2796,
+ "next_id": 2797,
  "rows": [
   {
    "log_id": 690,
@@ -27951,6 +27951,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-23T17:41:19"
+  },
+  {
+   "log_id": 2796,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-15 대시보드",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-23T17:41:22"
   }
  ]
 }
