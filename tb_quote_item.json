@@ -1873,6 +1873,22 @@
    "cu_yn": "Y",
    "opt_f26_yn": "Y",
    "opt_stamp_yn": "Y"
+  },
+  {
+   "quote_id": 49,
+   "seq": 1,
+   "product_id": 8,
+   "band_no": 1,
+   "opt_doc_yn": "Y",
+   "opt_exp_yn": "Y",
+   "amount_krw": "enc:v1:hs44LmS4ioGDoyKL1ZmLteAiZMxuxrIm87dbPbfdjwYwKox/xzs=",
+   "lines_json": "enc:v1:83fSid8836gADp79zra7fRdrqaBzjgdIecQpgo/sAYTdFtTsn/3/5Fqr68yCH0gLSz9JeJVmcwm8mYRlq5+JiHRhpdy7ty3AXEbASSc/khA6jP8ubFpueujmzRKjwY8ost5UAnq3GQgIkViJ+GALhRo6E9DHhGv7oxXKtEHkJj5xF6kl89PWxKZhtaFd/wQwpCx94oNheFWsTuQRHhGwV8PMkXF5W3VF9W1sbP9E/YOKajrh0Rh+dE7s6FyC9lbSJV1s6TNuclHKTmwhx1MQ2lVerzfulveb92poshjNqCArWsiDM6hfq3G786df+VQnVO0iJwxBYuNAGVXq2EdNKY/Oxe/TGWitfCP5UOCg7gVlCQz5IetvqmKPTPnYHLTQIHq9GbE0Rx4R3WLLXyEBf07nVs/CEWa1s7kyUCSUAMchEhF7eyWEG0MY4HPZyznApquTbgIhRkSU7DLFjxe80dH16Ukk7zZdrSlZw7V4Qjrujzr4k7GMzxcJzz334rqHqIJ63kFa2PE5RRZxbXrfgL4aA6fZsgHJzgnYoHXOF1E5D2SA5TC8+PVaCkTmEl0OmuLMQSgkFdUnzqELlZDby0+CVm/7wufpyjzbS8NMH67npzNwY7K8k6uMGuBPpPWfibUBNxGKHMtUZHXp9CFgkBZ4N6r2XeunzEwu7mP4nV8Nr+l2bneAmqiScAP1wzYHTwcdaBIC+HAfgVoVSFu50pl2Qr5bbV7C2mi0O3y2TZJ7jtqh6ghzIlkEfTbpC4hnAj/COkik/mQ2GsOZ7Zl9RyurEi7MLcXXGvJ1kcEM43Z2U1y4mUVLv7c1D+4fAXthycplhUcq291BaT1RNp+wOMGVdMnlRRBXBiec3/hLF/nMXtbVYQG7ucQaudydL24taN7c37giALH11JGdl/wMJ2WS386ErprYFX8Lnc+9tvgfdO+s4Q1CHrwYGRrME+sfDV3LPTDaUSAe1BogXkz/y4/UZmv6GgWEeykL+1tRKFNv0TTBQ0cNUbj8bDgRsw06aaf4gP1I4oIXRcIrfuSjNaYWW62KbetWJSDdcdGtiDU06k3Sc9StXOVz0kjRtlC03N1brtGSP9eCYvv58iegW6pT6BSaglo+SIH1lkS4i8cLff1PyELe+1OtcbmTsDVQO8YyCkxvJmfqnerwtEBDXRQGi/krPl4Lx8M9DujWgoyNc60tNyeIVSshXj2t9DdjbTg7fpUpTpzAHAj2qOh0hlKGErBMObyucJMCpbgXkc60ZLAnVKEITUcMChv7J+PhAIarmBAB2fi3Xr1ZuVzmardZlI6TRY0kMdeQqpd/RybVGA1blto7XcKFOKOKRSvs8X+FsKy6C8DiNsGt77+Ba3WCUKEWWIW0E8DnUHKUu5l41IRz+5JbaFNVkKLsGJrX/rwVmKYNVW18zDLQffznV0FSk66W+Bin6fOyWP787+yHRzMRQQJHGc4h7XpX5hNdIzhDjuBpckpMKIb5PL9Q35kDxAfn3ZFJP3zjw9bHXkgsr/hwrQ3rdZN2FgEMMWe67MKSh2OPM3rKhwhGeQJ/jMNbaCpDl0jWO7BGLmsZCxmiHEKhuUz878OLXUFyFMbBUovX2ODjrJVX2K9HuGSdo81vMJw=",
+   "reg_cd": "NEW",
+   "from_band_no": null,
+   "use_cnt": 1,
+   "cu_yn": "Y",
+   "opt_f26_yn": "Y",
+   "opt_stamp_yn": "Y"
   }
  ]
 }
