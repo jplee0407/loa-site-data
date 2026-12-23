@@ -67,14 +67,6 @@
    "reg_dt": "2026-12-18T22:09:16"
   },
   {
-   "file_id": 9,
-   "file_nm": "참조권 구매신청서_7440-02-0_A-20261218-0001-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 2414359,
-   "storage_path": "files/u/9_참조권_구매신청서_7440-02-0_A-20261218-0001-v1.pdf",
-   "reg_dt": "2026-12-18T22:13:00"
-  },
-  {
    "file_id": 10,
    "file_nm": "KICA 로고.png",
    "mime_type": "image/png",
@@ -131,54 +123,6 @@
    "reg_dt": "2026-12-20T11:54:21"
   },
   {
-   "file_id": 17,
-   "file_nm": "참조권 구매신청서_포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드…_50-00-0_A-20261220-001-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 2205878,
-   "storage_path": "files/u/17_참조권_구매신청서_포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드__50-00-0_A-20261220-001-v1.pdf",
-   "reg_dt": "2026-12-20T16:58:35"
-  },
-  {
-   "file_id": 18,
-   "file_nm": "참조권 구매신청서_포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드…_50-00-0_A-20261220-002-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 2205865,
-   "storage_path": "files/u/18_참조권_구매신청서_포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드__50-00-0_A-20261220-002-v1.pdf",
-   "reg_dt": "2026-12-20T17:35:04"
-  },
-  {
-   "file_id": 19,
-   "file_nm": "참조권 구매신청서_포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드…_50-00-0_A-20261220-003-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 2206193,
-   "storage_path": "files/u/19_참조권_구매신청서_포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드__50-00-0_A-20261220-003-v1.pdf",
-   "reg_dt": "2026-12-20T18:47:51"
-  },
-  {
-   "file_id": 20,
-   "file_nm": "참조권 구매신청서_메탄올_67-56-1_A-20261220-005-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 2248311,
-   "storage_path": "files/u/20_참조권_구매신청서_메탄올_67-56-1_A-20261220-005-v1.pdf",
-   "reg_dt": "2026-12-20T20:14:07"
-  },
-  {
-   "file_id": 21,
-   "file_nm": "참조권 구매신청서_니켈_7440-02-0_A-20261220-008-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 2346667,
-   "storage_path": "files/u/21_참조권_구매신청서_니켈_7440-02-0_A-20261220-008-v1.pdf",
-   "reg_dt": "2026-12-20T22:20:40"
-  },
-  {
-   "file_id": 22,
-   "file_nm": "첨부2) 화학물질 규제DB 업데이트 내역서.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 94408,
-   "storage_path": "files/u/22_첨부2__화학물질_규제DB_업데이트_내역서.pdf",
-   "reg_dt": "2026-12-22T10:04:01"
-  },
-  {
    "file_id": 23,
    "file_nm": "wm2-kcia.png",
    "mime_type": "image/png",
@@ -195,36 +139,12 @@
    "reg_dt": "2026-12-23T17:00:00"
   },
   {
-   "file_id": 25,
-   "file_nm": "참조권 구매신청서_예시화학(주)_50-00-0_A-20261223-003-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 2973189,
-   "storage_path": "files/u/25_참조권_구매신청서_예시화학_주__50-00-0_A-20261223-003-v1.pdf",
-   "reg_dt": "2026-12-23T18:28:27"
-  },
-  {
-   "file_id": 26,
-   "file_nm": "참조권 구매신청서_예시화학(주)_7440-02-0_A-20261223-002-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 3391724,
-   "storage_path": "files/u/26_참조권_구매신청서_예시화학_주__7440-02-0_A-20261223-002-v1.pdf",
-   "reg_dt": "2026-12-23T19:42:34"
-  },
-  {
    "file_id": 27,
    "file_nm": "20_참조권_구매신청서_메탄올_67-56-1_A-20261220-005-v1.pdf",
    "mime_type": "application/pdf",
    "file_size": 2248311,
    "storage_path": "files/u/27_20_참조권_구매신청서_메탄올_67-56-1_A-20261220-005-v1.pdf",
    "reg_dt": "2026-12-23T19:57:15"
-  },
-  {
-   "file_id": 28,
-   "file_nm": "참조권 구매신청서_삼화산업_7647-01-0_A-20261223-004-v1.pdf",
-   "mime_type": "application/pdf",
-   "file_size": 3511160,
-   "storage_path": "files/u/28_참조권_구매신청서_삼화산업_7647-01-0_A-20261223-004-v1.pdf",
-   "reg_dt": "2026-12-23T20:26:09"
   }
  ]
 }

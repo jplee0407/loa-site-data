@@ -36,7 +36,7 @@
    "from_band_no": null,
    "buy_from_nm": null,
    "content": null,
-   "mail_id": 59
+   "mail_id": null
   },
   {
    "inquiry_id": 4,
@@ -48,7 +48,7 @@
    "from_band_no": null,
    "buy_from_nm": null,
    "content": null,
-   "mail_id": 60
+   "mail_id": null
   },
   {
    "inquiry_id": 5,
@@ -60,7 +60,7 @@
    "from_band_no": null,
    "buy_from_nm": null,
    "content": null,
-   "mail_id": 61
+   "mail_id": null
   },
   {
    "inquiry_id": 6,
@@ -72,7 +72,7 @@
    "from_band_no": null,
    "buy_from_nm": null,
    "content": null,
-   "mail_id": 64
+   "mail_id": null
   }
  ]
 }
