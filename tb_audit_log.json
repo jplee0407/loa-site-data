@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2848,
+ "next_id": 2849,
  "rows": [
   {
    "log_id": 690,
@@ -28471,6 +28471,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-23T19:44:56"
+  },
+  {
+   "log_id": 2848,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "UPDATE",
+   "target": "상품 염화수소 (PRICE)",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-23T19:51:10"
   }
  ]
 }
