@@ -10,7 +10,8 @@
    "src_cd": "MANUAL",
    "memo": "최초 입력 (테스트 고정값)",
    "reg_dt": "2026-12-18T09:00:00",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   },
   {
    "fx_id": 2,
@@ -20,7 +21,8 @@
    "src_cd": "MANUAL",
    "memo": null,
    "reg_dt": "2026-12-20T15:41:36",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   },
   {
    "fx_id": 3,
@@ -30,7 +32,8 @@
    "src_cd": "MANUAL",
    "memo": "테스트 수정",
    "reg_dt": "2026-12-20T15:41:45",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   },
   {
    "fx_id": 4,
@@ -40,7 +43,8 @@
    "src_cd": "MANUAL",
    "memo": "테스트2",
    "reg_dt": "2026-12-20T15:42:14",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   },
   {
    "fx_id": 5,
@@ -50,7 +54,8 @@
    "src_cd": "MANUAL",
    "memo": null,
    "reg_dt": "2026-12-20T15:44:08",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   },
   {
    "fx_id": 6,
@@ -60,7 +65,8 @@
    "src_cd": "MANUAL",
    "memo": null,
    "reg_dt": "2026-12-20T15:44:17",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   },
   {
    "fx_id": 7,
@@ -70,7 +76,8 @@
    "src_cd": "MANUAL",
    "memo": null,
    "reg_dt": "2026-12-20T15:46:12",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   },
   {
    "fx_id": 8,
@@ -80,7 +87,8 @@
    "src_cd": "MANUAL",
    "memo": null,
    "reg_dt": "2026-12-20T18:44:16",
-   "reg_admin_id": 1
+   "reg_admin_id": 1,
+   "src_nm": "한국수출입은행"
   }
  ]
 }
