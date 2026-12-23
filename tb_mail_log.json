@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 78,
+ "next_id": 79,
  "rows": [
   {
    "mail_id": 1,
@@ -771,6 +771,16 @@
    "subject": "[LOAHUB] 날인본 접수 – 삼화산업 / 염화수소 (7647-01-0)",
    "body": "enc:v1:S3O9jb3ZvlkImrgSCIQfpj5pZW38+AwJhYctJbNy5JyA1z6pagjCEgl2C77d56XS5XDlELPnt/XZyURSSeRcEo6bUwiDw5zW6gM0GXDWCo+mxKZ76fuOSXYh230YFFrxlgVvgiKZDC2DC8R9UqO48/i1hrGI4Ajxujw/BUdXHPPqKrXcFZrtZexAlCXnvn7Vlefjinv+bLxr5VRSAJ5LhfO4bDEBvYnK/C/76kEq0VlnVhk3Ow2D8rPtHvMA53/aF1agBV62CAfRECZt660FmNdxnVDmaYi6f0TyZ2y9Ii7qfr2rLOa5qlVfknJ07YOZh4OWnjjLhQWzoY+jFwoZ3hrKqmYwQ8aW5qnY4kGM1UbavQAwH/lAvaL4DgsMBVaoVzGvCuBa7OJL8n02N81/priggwvNdYI/DZNzDr2EsSJBb1n/MRPNCo9rPN3js/bzC1pGPHw98PnjTZ2K205JUYszcZkb5XPQRN5WmqiUfQW9jGhccOJQUU/peq3/MYAMvTAzedCQrJFVPGagr6+yX7N4knAmXlUZzkEvOLWq8SYvY5rqp6lqOc3IOtRHY7WA+3hdCzIFbvJBu6N7XVcdkhXLMJwUYd8SIEBMcfO7j92EpSUN4w2ogjZAzQbB1WwP04EKXDS4SaUvdX/XI/0Kel1hBfTnkgtxhxYa0QayQPA3u9jCmUvErta2HFzVBSGLXjKT9K+LR+DizibmdgN2RUSPgBpOEViChZWtDM8pQv9IBOLJYJPiVjgUVfpot1fdvc9OhCJcQB4U+XbDdpc/vfYOagkEE0JyxLrvnOuiY7mM+en2rZ/CWn5nEQyO487lEPn/JsIQfifwJHY=",
    "reg_dt": "2026-12-23T20:26:22"
+  },
+  {
+   "mail_id": 78,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:y3dahIQrTJVFZavO1i3dJeu3mqr9yz0kpSHt7sey0on4QBmfdRo9iY8pbiY=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:6r5oOhpwReqKw4Ovysk+27I7snWMISWsRGXH0shT8hk+uzMSFhH1QCt13HQVTpTkRvR7j7CQKy7Hqq1M41n0EvfMpZ5MskNP9A/e4orXhwc/YMrAi7VPzc1prLt03RWh/8+LhjDf2ap9e7Z7TC8cE1RdAETMoO9/gjU6I6WKvE/QgKDqOImWQu1uqy30OPgLHHlzbOLfuSyoNekIbbXPkNfbrm99r+cNr4hdFskRX9xjFbFyngdyWhz0fTtpTVDXTQL8kO9nrXC1bcxYWyI6nbl/L5qIVlAuZ3lK2+F/QGzYo6PriTSll/TTTJGDUQdkJdmNCCB7LwLgYdWeiklIz/JeAYzwQ1Pg4iLs/30syHanXdASYtO66/Eyq5iPiPwOGXv0zSkaLMDJu/dSxZ7DEHiv6sm7AVvU0fKpypND39mXmGPlcgcndvrMZZZgeqv2hgXHOGxvyg66a/VEIUuNnR+czZU=",
+   "reg_dt": "2026-12-23T20:52:49"
   }
  ]
 }
