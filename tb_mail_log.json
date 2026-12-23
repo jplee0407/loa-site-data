@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 76,
+ "next_id": 77,
  "rows": [
   {
    "mail_id": 1,
@@ -751,6 +751,16 @@
    "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 니켈 (7440-02-0)",
    "body": "enc:v1:8jMh7YMnlouR1vU6Av/sNR8nBJRs6P6y5kFQd3i62ABUv7axZ/LNg//yBqmIddpD9jl8ssYrp5lYHU8ah5s8/MfEjibmlEwj8GIq3QmKzBNBouokntK5ukosboqy3GoHxE8jktgsSD75toAxsthGN0x7SOTyKdSehrPyr86bbYchfprxGg62JCGTX/h2AquVimvEuKgrl76j/KhbV2aC/lKjggtPUvDAM5QvV7H7fU7Sr+Kh/UDx8Xa9szGLKwDG9A1qjyOrGvSjrFymfCw11myLYbYla28kUgtIwDLBHuYVUIZawpymqiyDpwqGp6wKvcr1p1r5ks+pPE79DpetpK7MaMHwKs3CGZ61n6lM3+TFFDFiBTho1/hWW1WyXmxUsYnS6WzJmRTQYoGZt3A7bNdAqRu0FYU8jlrpLfq71pvNRTq53Mib/kyk65qGuvxTmTDRv1OMuiUcIgtKihmUeuBi6+/1IelqIdL6mFu9PsCzRBocvGin4CIJfPYw/ITsS1/TylNkU60tIelkbp/2p1e8AHWEeGvp5rLmudbGkBsa++yScBvhaIkqBjy3ns7rdhJrO3G6y8h7vX7j5C41ex1auENwpNxHnljRjYtPmfTaRhxou06i4PYBPJo3JCWX2U88z92YI3q/Fq/zf5wFWTDYqFEYcWLVF4UDHFv4WK/ly03DmYq1RdXO6dyqMA4MSIojM2HXvxjAOHeaZuZE1AWVbOFhrdjAhWw+/9q8ivq4Zh/cuCtm9KOQ1uDDpjKbaTrT/H4MNKiLQisj1j58+7p0dtL5zv2EMPrFUw15K6Um7cgfwlsahao0uwY6QzRpjJCOsfEQp4YEnknDl63L",
    "reg_dt": "2026-12-23T19:42:47"
+  },
+  {
+   "mail_id": 76,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:XnXjmBOlsg5CKcqCyQgnqRZts0Nww1OVV9pVphWDnr2WoxXEmCgrZyfjklfiSgAKVw==",
+   "subject": "[LOAHUB] 이메일 인증코드 안내",
+   "body": "enc:v1:HGn9nE5aFLQqvW+RnPUqDAuxbMqt/da3upuxE/lEcVCc7o623uk1eBrKKAEOLkZIMvgT2mO9B4Yw7KmEAutL06OHu2yLM3xEtqmHHvvpvdhTTlgETtqUE93NwcBi/eUXtct+nnJz8ItmLJBjc1eL8+miiIFi9brXlEOMJx4yFSSjxEVmtWJ1G4QRuZLqY0B9+ftjFDO+3v6SZ5XhrJX1YoW0w1owpwEYSFH609z5qnpxdsJI4JmvXqouEA20RTAyz3AZS2O+t9SybA1HNJcrHCHEV/sVg6ngb5P9Qe8sFaQB7G0OrydFSWNFqs1wcuBhB7UKjMu5y6m8cPVs2AX63LHMh0iMQ7AxZUW0YiZy0kv8LX8LpMHZ7hkhBqcCJdSuqt+wFuTSopW5MefunBzAK1kqsGYGfSroJqqeazO9JrJZljdEDqiVAFAfn95crqVJYf7wEHEsibMUBivwZHrcPgGBVTN1av4=",
+   "reg_dt": "2026-12-23T19:56:54"
   }
  ]
 }
