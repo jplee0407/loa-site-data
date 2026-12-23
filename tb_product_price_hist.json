@@ -1,6 +1,6 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 27,
+ "next_id": 49,
  "rows": [
   {
    "hist_id": 1,
@@ -260,6 +260,226 @@
    "before_amt": null,
    "after_amt": "enc:v1:qp/HB1H9qtsqxuGsiZrFVPCG01visaKFQUlt0JiOYwo4TrU=",
    "reg_dt": "2026-12-23T19:58:42",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 27,
+   "product_id": 8,
+   "item_cd": "OP",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:61rAeqcUcPDg0nzCL1JsSHJgDCDsHBxDUjW4JlesGSWMkCQ=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 28,
+   "product_id": 8,
+   "item_cd": "T0",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:plY9T0JxTmbdnfNt1+FhfREITJd588ihxTH0V471wr0fT6Y=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 29,
+   "product_id": 8,
+   "item_cd": "T1",
+   "currency_cd": "EUR",
+   "before_amt": null,
+   "after_amt": "enc:v1:S9ceacTgmJk8yTykT+6RtqkphQ9z5rc/MLTi6TsKvOgiK4I=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 30,
+   "product_id": 8,
+   "item_cd": "T2",
+   "currency_cd": "USD",
+   "before_amt": null,
+   "after_amt": "enc:v1:MENPHdHE7ClSIA5zMcIP/AIXkubhkjlwdzj/MEfAILrzBW4=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 31,
+   "product_id": 8,
+   "item_cd": "T3",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:8SpKQjcC63uTpbBNOiKlXGpQL/rdIlJJopKTZ3A2rwa3+TU=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 32,
+   "product_id": 8,
+   "item_cd": "RISK",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:4YZ7WxprnruhbZNQHxYGYr++0034E/qXZ2w5p4n7t5/PnyQ=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 33,
+   "product_id": 8,
+   "item_cd": "ADM",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:6DqffbHbXb/q1vIrvZpQP/2oLepOuDCj3H7YzuJV85vatLs=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 34,
+   "product_id": 8,
+   "item_cd": "DOC",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:Ds5cPLGqwtG/PMueMJ21pxHnkGECqikPDBgj6YSzCslxN+U=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 35,
+   "product_id": 8,
+   "item_cd": "EXP",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:QfGXX9aR3MMKehg/NBn/t5D5aiagZMePdBpcC4zYzG3oT4k=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 36,
+   "product_id": 8,
+   "item_cd": "G0",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:/C6oHbwGFsLbDRffGq8OpyJ1f80RyXIBxs7eTT62BP3Dgk0=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 37,
+   "product_id": 8,
+   "item_cd": "G1",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:/Bh4QgDk1NKfWOrhLfA/wcNpv0Cm+vlbNFABVPz6v7FFcHs=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 38,
+   "product_id": 8,
+   "item_cd": "G2",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:0hkEvoNf9YE0ZkrmQc+nyt9wIBL4rCQ/OQUR+bh9ALf3KTA=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 39,
+   "product_id": 8,
+   "item_cd": "G3",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:C2IhLlP9hwaOzxfFcXNTSNJnEW8nI0XPtnrTw5EMzCfAUkQ=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 40,
+   "product_id": 8,
+   "item_cd": "ETC",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:dwqWdQSULTpC5xm0aSM6Y39ksDrR6g1SacTLhCJWtEVNhUY=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 41,
+   "product_id": 8,
+   "item_cd": "EXPC",
+   "currency_cd": "EUR",
+   "before_amt": null,
+   "after_amt": "enc:v1:zsnw3bdCg9/O8zqH4+lDwmVohibzom5RILV+UOO7imesuNw=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 42,
+   "product_id": 8,
+   "item_cd": "ADD",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:5TDxlAQSos8kGm8yCKOyQ0X2YhUxspkIgoum8/e//hSlVeY=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 43,
+   "product_id": 8,
+   "item_cd": "ADDC",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:iwmonXDBb+k+n+htKKTixCQ+CnsQsDt48NBOSC+vDGeh3iY=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 44,
+   "product_id": 8,
+   "item_cd": "REEXP",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:4ploAhOdGSK1TJEncSmk8Rvajz0eHcAN1gOh8N0jWAyBTV8=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 45,
+   "product_id": 8,
+   "item_cd": "REEXPC",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:0KrQ9a+OXgCCHT0OGIZhBoaX4egxdT3ThMvvf9sjwWhhySs=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 46,
+   "product_id": 8,
+   "item_cd": "CU",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:6gdvGq7cN4zP8bjZcjozquIyxmD/3nLSoENN7yWUSWxBS3o=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 47,
+   "product_id": 8,
+   "item_cd": "REDOC",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:7C7PZomlBBhLN0kX60ay2VRrhb1F5T8yG1eW+wCBLsw4D8k=",
+   "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 48,
+   "product_id": 8,
+   "item_cd": "F26",
+   "currency_cd": "KRW",
+   "before_amt": null,
+   "after_amt": "enc:v1:DQBZBjOlY4wLFSvMz+gDdaruFI4WQqR7UQb0Xi62XKIDBdE=",
+   "reg_dt": "2026-12-23T20:05:04",
    "reg_admin_id": 1
   }
  ]
