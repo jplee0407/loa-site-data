@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 77,
+ "next_id": 78,
  "rows": [
   {
    "mail_id": 1,
@@ -761,6 +761,16 @@
    "subject": "[LOAHUB] 이메일 인증코드 안내",
    "body": "enc:v1:HGn9nE5aFLQqvW+RnPUqDAuxbMqt/da3upuxE/lEcVCc7o623uk1eBrKKAEOLkZIMvgT2mO9B4Yw7KmEAutL06OHu2yLM3xEtqmHHvvpvdhTTlgETtqUE93NwcBi/eUXtct+nnJz8ItmLJBjc1eL8+miiIFi9brXlEOMJx4yFSSjxEVmtWJ1G4QRuZLqY0B9+ftjFDO+3v6SZ5XhrJX1YoW0w1owpwEYSFH609z5qnpxdsJI4JmvXqouEA20RTAyz3AZS2O+t9SybA1HNJcrHCHEV/sVg6ngb5P9Qe8sFaQB7G0OrydFSWNFqs1wcuBhB7UKjMu5y6m8cPVs2AX63LHMh0iMQ7AxZUW0YiZy0kv8LX8LpMHZ7hkhBqcCJdSuqt+wFuTSopW5MefunBzAK1kqsGYGfSroJqqeazO9JrJZljdEDqiVAFAfn95crqVJYf7wEHEsibMUBivwZHrcPgGBVTN1av4=",
    "reg_dt": "2026-12-23T19:56:54"
+  },
+  {
+   "mail_id": 77,
+   "mail_kind_cd": "UPLOAD",
+   "req_type_cd": "MEMBER",
+   "req_id": 7,
+   "to_addr": "enc:v1:A2RHY9jtojaYYXrd/563Kgpf2Hvm/Jv2ZjUsM9k7HT/CDoeCO3MGAogY5SXaWPqfSIdpeAbc4+uXnuzl7s5N",
+   "subject": "[LOAHUB] 날인본 접수 – 삼화산업 / 염화수소 (7647-01-0)",
+   "body": "enc:v1:S3O9jb3ZvlkImrgSCIQfpj5pZW38+AwJhYctJbNy5JyA1z6pagjCEgl2C77d56XS5XDlELPnt/XZyURSSeRcEo6bUwiDw5zW6gM0GXDWCo+mxKZ76fuOSXYh230YFFrxlgVvgiKZDC2DC8R9UqO48/i1hrGI4Ajxujw/BUdXHPPqKrXcFZrtZexAlCXnvn7Vlefjinv+bLxr5VRSAJ5LhfO4bDEBvYnK/C/76kEq0VlnVhk3Ow2D8rPtHvMA53/aF1agBV62CAfRECZt660FmNdxnVDmaYi6f0TyZ2y9Ii7qfr2rLOa5qlVfknJ07YOZh4OWnjjLhQWzoY+jFwoZ3hrKqmYwQ8aW5qnY4kGM1UbavQAwH/lAvaL4DgsMBVaoVzGvCuBa7OJL8n02N81/priggwvNdYI/DZNzDr2EsSJBb1n/MRPNCo9rPN3js/bzC1pGPHw98PnjTZ2K205JUYszcZkb5XPQRN5WmqiUfQW9jGhccOJQUU/peq3/MYAMvTAzedCQrJFVPGagr6+yX7N4knAmXlUZzkEvOLWq8SYvY5rqp6lqOc3IOtRHY7WA+3hdCzIFbvJBu6N7XVcdkhXLMJwUYd8SIEBMcfO7j92EpSUN4w2ogjZAzQbB1WwP04EKXDS4SaUvdX/XI/0Kel1hBfTnkgtxhxYa0QayQPA3u9jCmUvErta2HFzVBSGLXjKT9K+LR+DizibmdgN2RUSPgBpOEViChZWtDM8pQv9IBOLJYJPiVjgUVfpot1fdvc9OhCJcQB4U+XbDdpc/vfYOagkEE0JyxLrvnOuiY7mM+en2rZ/CWn5nEQyO487lEPn/JsIQfifwJHY=",
+   "reg_dt": "2026-12-23T20:26:22"
   }
  ]
 }
