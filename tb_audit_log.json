@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2951,
+ "next_id": 2952,
  "rows": [
   {
    "log_id": 2882,
@@ -895,6 +895,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-24T18:16:38",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2951,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-04 상품 목록",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T18:16:41",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
