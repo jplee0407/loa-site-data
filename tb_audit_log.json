@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2922,
+ "next_id": 2923,
  "rows": [
   {
    "log_id": 2882,
@@ -521,6 +521,19 @@
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
+  },
+  {
+   "log_id": 2922,
+   "actor_type_cd": "MEMBER",
+   "actor_id": "hong01",
+   "action_cd": "UPDATE",
+   "target": "회사 정보 123-45-67890",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T13:56:57",
+   "actor_company_nm": "예시화학(주)",
+   "actor_nm": "enc:v1:eVWdMPVTx6mEawjCTyq38WTe6FjtKUUntJHE6BEzoq9PyXVKCg==",
+   "detail": "대표자: 김대표 → 김사람"
   }
  ]
 }
