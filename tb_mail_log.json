@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 86,
+ "next_id": 87,
  "rows": [
   {
    "mail_id": 79,
@@ -71,6 +71,16 @@
    "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 톨루엔 (108-88-3)",
    "body": "enc:v1:upIiAtspo1/6UPjjOa29YN4/+A46o7UOm56YR4JGkBhbY7HTc8c0HjAW0Dq2oapouobFhs/kMWHnaLbVAz79lFKtJca+SLAB6LoUMUsaezbrJDYxQleIdTYsySYhrWTcr/GKyoHgmbNE0A7Gk8bROBqQpZmRJtyAr82erXgt24alc0fZZ/aZ8sp2kHGpAoMWUjiOStY8xggJ1d1TvB2M9NXctuUDV+CdaEJLZ2lqqh3PC2TkDcqagRPIWOH/A5NTmPcpgobvi0FApGbP7/gKWuiMq/NsErz+8TPzOmju2iJODFU9sHom+/bHHtKTcwc3OhIHdE73wq2DU0RErtVcV4lIVgGRPMgOID8FLb4gGTdfTB0Fe/UeaUYAQvuVgkWpifiyKleGt6DYEXGMYj7JeAaPoA/HitKT/4q0OJ3zLdpLT2TdwSmkRXQjVkXuffP+pXyOoGKNk2/+9NORiMwBwSzOJAqX09+6iBxf3GKEXaw4H8TZ1Yb7hCByz8t2KLNkedkywju4fRq01/cSUBJp+s9XvoSBFCfYvlh8bfvcm4kyr2ZH+WT6E12pO+Bs9qQ/8EEexp4aUuJC0uoF9RgUAV8wTW1wfwtkpXB51c47oIsA//L6o33bA4eUaieYcTVVXa8EbptLsPH4RMnA/xbhxxQdWFhN+iJ42wauPC4CbOaqdD4DrjVyr26bh+CtdFMZosZaDw4/eNRE3axVol53aiELUQoJzM8Xw8PpyJu7whKR9aQTNmgNwDQbvOkV5pm8iLk/1hfbXgDhjhUkkL1/f5lR+oI7eKD9VXkipNN+50PV0TtNfgfIfaHsMAJvGjrWKCM0r18zjrH4XxMj9HzZ+FdWRDzvi4T/LmouL2I=",
    "reg_dt": "2026-12-24T13:55:06"
+  },
+  {
+   "mail_id": 86,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:7tTwf/KadBl2aMTUnI1RszQvEkKEIaGiqmQ/1obpCE3d8zESqAYU9YIov4w=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:T6LEFba65surWf8pFRh2VpXe17WDHM6KZqlSWrygMxK0O1UxUy7FWM+9W1AhN1vNP6SEHGpqiRiyf6jd3A2Bj/FF24TvWRmm99cgDhc/wC72aJs37PT0HpJ0dyex8iSoPBpkt/Eh4Xpw9c4IFA70tp8iHlEAOEjo9r332w/2LA0Igo3n3SWuEvnTAk7zzp2LRF6OgRn6dAdvdSm5KToDhQxAPLWJrT1S8M53gFnHHXdtf6ry3qqBkKogitSPciEL0tOGUWq73YqTL7C5RVWFKD5aNvYSnJXm2VCFJO6vmFt3ZIoffnp5oYTs8P1vUj4z8AZ1D1vKDT9Pi7uwRSXHz4OHdMoA5SW6yl6TuIa/FKgiKWuLDZZIAxzcCkdm2rRC8SeB14AWgkqMQR594XOtzjvaJvhpWTpgnC4R/CC/k4qLSQVai/QWAlN7mgHLojvBph4bPxxeJK5pZ1RF99hyfyIgd7I=",
+   "reg_dt": "2026-12-24T13:59:04"
   }
  ]
 }
