@@ -1,6 +1,6 @@
 {
  "table": "tb_notice",
- "next_id": 12,
+ "next_id": 13,
  "rows": [
   {
    "notice_id": 10,
@@ -144,6 +144,19 @@
    "popup_start_dt": "2026-12-21",
    "popup_end_dt": "2026-12-28",
    "file_ids": null
+  },
+  {
+   "notice_id": 12,
+   "del_yn": "N",
+   "reg_dt": "2026-12-24T12:02:44",
+   "reg_admin_id": 3,
+   "title": "파일첨부 공지 테스트",
+   "content": "파일첨부 공지 테스트",
+   "target_cd": "ALL",
+   "popup_yn": "Y",
+   "popup_start_dt": "2026-12-24",
+   "popup_end_dt": "2026-12-27",
+   "file_ids": "29,30"
   }
  ]
 }
