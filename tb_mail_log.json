@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 82,
+ "next_id": 83,
  "rows": [
   {
    "mail_id": 79,
@@ -31,6 +31,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:DOEWdkpw1xhZb6qAIZa/hQArMQZrmgDyrYINI5kwtq0g7CAsQRfwOBAEcbDFKKKcl2w5hYbUFyuSUixslWWz19brxYuE3ZBiOmKdN2WyL+IlO3KoHasi+tFcKHRGB0jHD8bOptPjoX6QXKXwCmoEBEZfVZDCjmhQiYk6uWViroS7BbEKtxu0cZ1MKlXVNTczScqVcGAjbqCO1JOx60tt3BQ3kzJBd+rYJPGvCP5oe6I8NZeoMgMHcKSUOrmVXXWtd8T3mLfj9OQy7eCAZrzmC58ejocft3FwN1am1/0IxyzTazad9jNZLEddzsmm2NVOKZLxCYQQtEZso+wm7d3xtg1HajWnLZBiq0uKsTtWTzepQrBBXW7U6Vf0TCRnGTwpcim8DkU9/sK6noxVEJy15xxxrSKoHtRMssnsbl+LQ+RKzu2G2nF5VhkwuUJrDKgr23fMRYIN18sPy8novL1N79vieDw=",
    "reg_dt": "2026-12-24T12:50:20"
+  },
+  {
+   "mail_id": 82,
+   "mail_kind_cd": "INQUIRY",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:3s/OTodya3QFjRBk+KzYta3WPfkx5iw2UzM/mtrVklKNil7viyUOc89dCwPz",
+   "subject": "[LOAHUB] 판매문의(100~1,000톤) – 예시화학(주) / 포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드… (50-00-0)",
+   "body": "enc:v1:D7nNjmpt7UBKvACk1Y5LMr8nwnim+e9apMpA8lesZGLQVf+hMHTY/gi/XBPjmh42/MUYC44FYY5VdtWZ5j4L5CvpevquyGueKuqNT5E6VnWO/YOW99oSMam4qnJ5UGdghbpRHyFboFu7JBx97YnPAUKG9iHfjYnvT2yw1P3cvF06STtVDPU6Kk/WISxk4A5m51UXVZAIjYtWZxFgVl3+VxpwewdrdFtQlP+JxV2elicrGwRDyEzcgU8a2qkVYX0b5KCauuqWqBV8XqimhTzexC8aPCvkaYLXVeI6+4gnMIBru7lusGM5ODQaqle+vtbjZ1O6pqm/kQj78IMFkEdJwr9FrYwKRFxhbm9Y2tHDF2+6hxghiYHECzOO5lfHRogeQIuNE/qEUubtlaXSbDYTxugBWp/S/fZWYgF867hr7qS0vKsqlSg1lYyXi1k4RpiD0LqNCA93a3CQlgXa1390HbEB+0zNDe1swaKLzkWXDr8rCSGMFuNuQqVnMIha7/NOvN+534b8fqxZNMvL9AuxoN31Q8waFzwxHrJJTZGKTKXuxOK1JtTfyJyJ1Drl6kXeFr4oQkJCmNcDEA9irlqZSHfPZ2bxnFPjixlsLSyzImZ53sJn2kOIoMrkOqD8zAYCMlvbZzLAwRytt0hked/paQq9gJ0K74Ua6ydo71J6sa+b/bIrOO7Ta7eEaQTu3ZQsEzNNyngaDtSV0XtG4/ftE1l2bPCz8satHOjRWeiuVjNBHKPJwbc01spTE7kguxqXxpIhJw4Jtlx0gh5CgqxzxTz2/scEygNuXZlGnP0ADrDJtgxYDzBy/QTwGvL3bhlEzZg9E91B/t42o2eHmwIPPu2MxnNJS5hSdM7CoBOq3ju08ma8TnHvgtnEtIbKD08+aIySMQcxrh+0GPbXUCRWYwluW/+Gxs2O25rGztp+IeUWzOxlyWcT4KTDaD770tV6Rm4Hz28M4PZU4sQUUg7vIfHo1z/6DAU53u+v5MunXzoRtOEPFkojq41jvTz5bY16Ke3AUPP5t9gD3dINQtvMmAaZCZn4h765tsR9zKj24qj5lWr/qzzJUfHp6X3u4C7k683w9LEewg0GKPmemX8KQktgtFh0aKkgLoKgtUyzmzgeWq2YS3JMX7dF2Od4c9o=",
+   "reg_dt": "2026-12-24T13:46:22"
   }
  ]
 }
