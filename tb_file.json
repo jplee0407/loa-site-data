@@ -1,6 +1,6 @@
 {
  "table": "tb_file",
- "next_id": 31,
+ "next_id": 32,
  "rows": [
   {
    "file_id": 1,
@@ -161,6 +161,14 @@
    "file_size": 3410395,
    "storage_path": "files/u/30_참조권_구매신청서_예시화학_주__108-88-3_A-20261224-001-v1.pdf",
    "reg_dt": "2026-12-24T12:02:40"
+  },
+  {
+   "file_id": 31,
+   "file_nm": "참조권 구매신청서_예시화학(주)_108-88-3_A-20261224-001-v1 (1).pdf",
+   "mime_type": "application/pdf",
+   "file_size": 3410395,
+   "storage_path": "files/u/31_참조권_구매신청서_예시화학_주__108-88-3_A-20261224-001-v1__1_.pdf",
+   "reg_dt": "2026-12-24T12:20:19"
   }
  ]
 }
