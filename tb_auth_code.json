@@ -588,7 +588,7 @@
    "target_email": "enc:v1:h6dUaKca7kuV7gXGC6i1Whcm4rk3XfzgpF0a4XpwQ6k1z188GyqtU4kLpQ==",
    "auth_code": "473654",
    "expire_dt": "2026-12-24T12:00:25",
-   "used_yn": "N",
+   "used_yn": "Y",
    "reg_dt": "2026-12-24T11:55:25",
    "target_email_bidx": "491d940e4762c64ca546756e27fc2dd1dc83508d3bb559567e6c1c13d0afaeb5"
   }
