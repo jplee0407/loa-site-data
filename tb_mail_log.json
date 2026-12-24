@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 88,
+ "next_id": 89,
  "rows": [
   {
    "mail_id": 79,
@@ -91,6 +91,16 @@
    "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 톨루엔 (108-88-3)",
    "body": "enc:v1:xVQQuh4SoVoFt6gEsfqk9HsutRgxqCNCeLlUD79uKqO7TSRgAKadsd2Ar0epNgUgSvNRGpLZSH14loRmC2eUhD6iQpgS3Dln5RaW/Z7y2tTAKjhtj5pcHaOWmBhf1B2ErQiJfFe7BkGppHs4yPMgjTXkD/Nr70ZUPTrr0HmBJdz9VG/xxiRYXRyz3HgVDG9gZQFaofH8zFpf1EhbsfkKz32zOBeuolixDqkZMT2PH/XXtwfinQTxPtuqrcrGQ0JqOtdZt0Rrv7cxVNFYqBr4s/s1e1icmh7gkzTnAEC7FV7mER7FQE4WzG9ikQ4eNm8kXGBv2VBthsDc/ieA9M7xlyhbfuU5g7wTbIngfDeBOC0pTy3uu8Hxluqa2Eu6zsR+6Nfw5kpC16Mm29UYI/hUOkEIC3v22HzFc1cZE2M97ISD+7ULbv7cZ3Ey+9tDbd6gWM9ErCusOXdirM663e/j+SXUhC+zR6yAF7NYcBozvc5gXyp1QeY0Qaq8SXPo9FueldrdE4SahGu2BYD5EEJoMAAuokq/EpeGh0Q/49sL75PKrerF+SGViza1eRSyUzHbUGwyaqPL4va5B2Jxvyyl5Gbmvm4oTIztSbShoJh+epBkMkd5Kj4UoPiZzzMHMAC5yRmbe4sGqTIyZfzvyijJ8sIGRmzfeKo7cUs7ngUiRnVqgMbeQLt+JMlFLP6rcRM+Y5EtuiK+XCBiZbRMXEc6cy0Y9I03DQLZ+cXq6UQ3DVHzKduJ/EfkVbGp3eA3F8vlT/JhX2ussCC+QYfSn8g2MIyHtika00T4rjJzX6wCAX3U1UQfsncmifQ7scog2HXXFN9rjYWLvnH44bASxyDdy384Q2MBICWtKpMu1EQ=",
    "reg_dt": "2026-12-24T15:15:43"
+  },
+  {
+   "mail_id": 88,
+   "mail_kind_cd": "UPLOAD",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:5WBNgaPo4XIOanDlpcmjM5tmL3JmZaPZ2KSFlBYLyTe3gvop9mnRTfoeIICJ6ra0gSk9H7qnXOJLlHzv7ABH",
+   "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 크실렌 (1330-20-7)",
+   "body": "enc:v1:bSH8Vb/+vq2EScNEIP/PfFIalz5eF929d2x7F7oHBbzcGSsWrukjSheLtYwD6KEt/wcn7t1DEVFSCdZ/MwySHMIsAfgpEgopicVJmxAdK+KXX0LnyaG+1R1aJV2FUklRTwLDUpG2rZwrLEDiYAjsA4Bfv2gZGW/Wa/l+fwSGoTg3Cy/X6q/i7spIeGY2v8a9iQHb8BkcGLGaut/U5kMVY7N//JGNDYZ1qL6UyWPyNxAwXMGEKd4kqMScIm840qcJuk+xcRAZH3/xtxzfyZnhBLBFZQvuNMdZdNph9YZB0LMHVcR2c8aWLirfxNuYlHC4sxiWMqvQxJbCly+Nhl99STWIx2ipXPvqWixlXvFGQHZzTctabuIjlBTjHP/BK+FhhhsfC3203mlaY8ULgFv2OqjBAmdkjn0icGUwK6R/85A50Rq8Xc/P1ASInMI0d/rJtUBAmT6z8ZRGoLgNCZLX8Pys1FdDCIqSsntEyz9nKGxMoLgBybGNXVhKXrErYxl/SFdTXFLpIpkRWn79wQng+YAzAqjyVibUBZRFMfj1Bq2kCPloK+LLBF7RT/rdVK+UY40+kClOCuUBe6eDPcMFuCEvQFcVKhVSpiA5GNx8DFy8vTf86wZ7/SxBLNbc53iU7MU/oeRL/zAgt8DeG/maxGfjxtTxEwHK5kBaY32Gz7bbdcLIvAsR0Jnd9HkHz4UgrsfLBeJMxCjlKU3/BHzm04QhRbNZVl5kXSiCDiJhvJggNkn6hNN4bETKKvF2aaDabNmUX213vD/uQtNSAeEdhrI4bg5Xm3E2d2PxcKmT9GxNLM0o27mOttDjSM0DkG3IyDeS95fOdsUBLg==",
+   "reg_dt": "2026-12-24T15:17:57"
   }
  ]
 }
