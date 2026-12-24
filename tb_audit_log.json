@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2918,
+ "next_id": 2919,
  "rows": [
   {
    "log_id": 2882,
@@ -466,6 +466,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-24T13:53:28",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2918,
+   "actor_type_cd": "MEMBER",
+   "actor_id": "hong01",
+   "action_cd": "CREATE",
+   "target": "견적서 Q-20261224-008",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T13:54:05",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
