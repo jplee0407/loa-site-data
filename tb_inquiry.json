@@ -1,6 +1,6 @@
 {
  "table": "tb_inquiry",
- "next_id": 7,
+ "next_id": 8,
  "rows": [
   {
    "inquiry_id": 1,
@@ -61,6 +61,16 @@
    "from_band_no": null,
    "content": null,
    "mail_id": null
+  },
+  {
+   "inquiry_id": 7,
+   "member_id": 1,
+   "product_id": 4,
+   "band_no": 2,
+   "reg_dt": "2026-12-24T13:46:24",
+   "from_band_no": null,
+   "content": "enc:v1:pA7l5h6ToKDSsAHfNSJmOfkr1pzObbz63FAb3uYiO1Sa/Re/o50s7h1i6F4wO74MxGlAtIYuxg==",
+   "mail_id": 82
   }
  ]
 }
