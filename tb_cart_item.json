@@ -189,8 +189,8 @@
    "reg_dt": "2026-12-20T22:51:38",
    "reg_cd": "NEW",
    "from_band_no": null,
-   "use_cnt": 2,
-   "cu_yn": "N",
+   "use_cnt": 1,
+   "cu_yn": "Y",
    "opt_f26_yn": "N",
    "opt_stamp_yn": "Y",
    "opt_risk_yn": "Y"
