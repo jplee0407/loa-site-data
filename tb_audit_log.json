@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2912,
+ "next_id": 2913,
  "rows": [
   {
    "log_id": 2882,
@@ -388,6 +388,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-24T13:49:40",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2912,
+   "actor_type_cd": "MEMBER",
+   "actor_id": "hong01",
+   "action_cd": "CREATE",
+   "target": "신청서 저장 24",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T13:50:56",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
