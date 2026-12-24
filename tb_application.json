@@ -15,15 +15,15 @@
    "opt_json": "{\"doc\":true,\"exp\":true,\"f26\":true,\"risk\":true}",
    "cu_cd": "O",
    "buyer_json": "{\"co\":\"예시화학(주)\",\"no\":\"\",\"addr\":\"서울특별시 서초구 서초대로 350 3층\",\"ceo\":\"김대표\",\"date\":\"2026-12-24\"}",
-   "amount_krw": "enc:v1:w1AlsoyNnFqgld3ZbTsWlcZERMfva6tQodgltCx3kC74fTc=",
+   "amount_krw": "enc:v1:S0Mq5T2pt4xMtMg8s3TlMGJqE6c/7tw+UWgKXIu02orOVXAU",
    "status_cd": "UPLOAD_WAIT",
    "owner_admin_id": 4,
-   "upd_dt": "2026-12-24T11:52:04",
+   "upd_dt": "2026-12-24T11:54:06",
    "cancel_dt": null,
    "reg_cd": "UP",
    "from_band_no": 0,
-   "use_cnt": 1,
-   "buyer_type_cd": "NONPARTY"
+   "use_cnt": 2,
+   "buyer_type_cd": "PARTY"
   }
  ]
 }
