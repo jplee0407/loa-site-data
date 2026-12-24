@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2936,
+ "next_id": 2937,
  "rows": [
   {
    "log_id": 2882,
@@ -700,6 +700,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-24T15:13:32",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2936,
+   "actor_type_cd": "MEMBER",
+   "actor_id": "hong01",
+   "action_cd": "DOWNLOAD",
+   "target": "신청서 A-20261224-005-v1",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T15:15:16",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
