@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2923,
+ "next_id": 2924,
  "rows": [
   {
    "log_id": 2882,
@@ -534,6 +534,19 @@
    "actor_company_nm": "예시화학(주)",
    "actor_nm": "enc:v1:eVWdMPVTx6mEawjCTyq38WTe6FjtKUUntJHE6BEzoq9PyXVKCg==",
    "detail": "대표자: 김대표 → 김사람"
+  },
+  {
+   "log_id": 2923,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "LOGIN_FAIL",
+   "target": "admin:lead",
+   "ip_addr": "test",
+   "result_cd": "FAIL",
+   "reg_dt": "2026-12-24T13:58:24",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
   }
  ]
 }
