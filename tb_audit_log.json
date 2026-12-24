@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2893,
+ "next_id": 2894,
  "rows": [
   {
    "log_id": 2882,
@@ -111,6 +111,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-24T11:55:42"
+  },
+  {
+   "log_id": 2893,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "kim",
+   "action_cd": "MENU",
+   "target": "SCR-A-08 참조권 신청서 양식관리",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T11:55:44"
   }
  ]
 }
