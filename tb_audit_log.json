@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2897,
+ "next_id": 2898,
  "rows": [
   {
    "log_id": 2882,
@@ -151,6 +151,16 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-24T12:01:56"
+  },
+  {
+   "log_id": 2897,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "kim",
+   "action_cd": "CREATE",
+   "target": "공지 파일첨부 공지 테스트",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T12:02:46"
   }
  ]
 }
