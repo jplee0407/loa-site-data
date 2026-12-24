@@ -1,6 +1,6 @@
 {
  "table": "tb_application_upload",
- "next_id": 16,
+ "next_id": 17,
  "rows": [
   {
    "upload_id": 11,
@@ -45,6 +45,15 @@
    "file_id": 35,
    "cancel_yn": "N",
    "reg_dt": "2026-12-24T15:15:34",
+   "cancel_dt": null
+  },
+  {
+   "upload_id": 16,
+   "app_id": 27,
+   "doc_no": "A-20261224-006-v1",
+   "file_id": 36,
+   "cancel_yn": "N",
+   "reg_dt": "2026-12-24T15:17:49",
    "cancel_dt": null
   }
  ]
