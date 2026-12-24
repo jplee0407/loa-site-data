@@ -367,8 +367,8 @@
    "reg_dt": "2026-12-24T18:10:41",
    "reg_cd": "UP",
    "from_band_no": 0,
-   "use_cnt": 1,
-   "cu_yn": "N",
+   "use_cnt": 2,
+   "cu_yn": "Y",
    "opt_f26_yn": "N",
    "opt_stamp_yn": "Y",
    "opt_risk_yn": "Y"
