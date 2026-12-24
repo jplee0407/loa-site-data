@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 89,
+ "next_id": 90,
  "rows": [
   {
    "mail_id": 79,
@@ -101,6 +101,16 @@
    "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 크실렌 (1330-20-7)",
    "body": "enc:v1:bSH8Vb/+vq2EScNEIP/PfFIalz5eF929d2x7F7oHBbzcGSsWrukjSheLtYwD6KEt/wcn7t1DEVFSCdZ/MwySHMIsAfgpEgopicVJmxAdK+KXX0LnyaG+1R1aJV2FUklRTwLDUpG2rZwrLEDiYAjsA4Bfv2gZGW/Wa/l+fwSGoTg3Cy/X6q/i7spIeGY2v8a9iQHb8BkcGLGaut/U5kMVY7N//JGNDYZ1qL6UyWPyNxAwXMGEKd4kqMScIm840qcJuk+xcRAZH3/xtxzfyZnhBLBFZQvuNMdZdNph9YZB0LMHVcR2c8aWLirfxNuYlHC4sxiWMqvQxJbCly+Nhl99STWIx2ipXPvqWixlXvFGQHZzTctabuIjlBTjHP/BK+FhhhsfC3203mlaY8ULgFv2OqjBAmdkjn0icGUwK6R/85A50Rq8Xc/P1ASInMI0d/rJtUBAmT6z8ZRGoLgNCZLX8Pys1FdDCIqSsntEyz9nKGxMoLgBybGNXVhKXrErYxl/SFdTXFLpIpkRWn79wQng+YAzAqjyVibUBZRFMfj1Bq2kCPloK+LLBF7RT/rdVK+UY40+kClOCuUBe6eDPcMFuCEvQFcVKhVSpiA5GNx8DFy8vTf86wZ7/SxBLNbc53iU7MU/oeRL/zAgt8DeG/maxGfjxtTxEwHK5kBaY32Gz7bbdcLIvAsR0Jnd9HkHz4UgrsfLBeJMxCjlKU3/BHzm04QhRbNZVl5kXSiCDiJhvJggNkn6hNN4bETKKvF2aaDabNmUX213vD/uQtNSAeEdhrI4bg5Xm3E2d2PxcKmT9GxNLM0o27mOttDjSM0DkG3IyDeS95fOdsUBLg==",
    "reg_dt": "2026-12-24T15:17:57"
+  },
+  {
+   "mail_id": 89,
+   "mail_kind_cd": "UPLOAD",
+   "req_type_cd": "MEMBER",
+   "req_id": 1,
+   "to_addr": "enc:v1:YqRvxe4Ld+IZGB2iNS81aXhd4tTp5iEvIjbdANuBG9ZymV92pc2n9Zy5yYLwAqhAghCm74kwMxzo2Sjf7PPX",
+   "subject": "[LOAHUB] 날인본 접수 – 예시화학(주) / 포름알데히드포름알데히드포름알데히드포름알데히드포름알데히드… (50-00-0)",
+   "body": "enc:v1:GXulpKreySg+8PU6JXy9D1xjzgR0RnKmvNrArPGn6qqXj3ZsFxMizF8bkZfAAVipBbm9rpyg80CTQMm3QKi2ukKYuSRGBrMjMuSFIj5N8J2zR9+1RoCIAwVUR4eCwY2QX9GTn83CSeZ3Uab8vVW8Ntv9Pw31TFhH48gLBwsuhl2masNUWoiUP5Pmuyyl+S0FWSvk+2zNOIaLyDeDryCygWouETY7TakdgySIc13vqcY9eiYXJpemsdPiL/deqLUSrTxGaR1zK9XmHdc5o0dYsn0udw9gZLY+PAToQ0Vs/V4JIKz7jE6Ksabdh8WkNh9lt1x0uWxX8iMdQ654OAYuTcX13dcSqrNdhDuJQHMwJrxPMqJeys/NI12BgmHbnnX+1A/7VfNeTpo2rIVfSeQNvAo1ZsHuKG2B1T3VYmPzokYp1Mxmhu6DfUpF+mjI7P+i0r2aZKoowibMuA7ZzFUrEfxFCx4ccpSv41pXORwcu3dzIkKwqatpqWas41/hzp14nLV6kcaZ4gvzrnsK9Skrnj+yJNA4GaAZGranKPIM9q06MQ/Nyld1lb4LcpBd5sMtgfLpXp2Vdxk8UBxZCLHiX/7Vu0ifnIinxvFnX7l2daUMRUJLhDHD0Rdtk8CwwMaTTCMNGzpvCPJr+LfqUcKO4PWA9CDsUMUyT0Usdc9+F3O3m9D4yY5Edt9Kogtr+XQN+bDDvO7rGQoUgw7eQt+c2CAXAXs1U5McOwvphKkltBkINoHYXvvRvmbb43GRhl1ayX+1biWfaBHJzKKgEev/RzE5bQu7RwdC3yt+61nQ1egwBon/5c4/qAarkpaCimLTJMsPbjWt54g4SCXSBz8zOfLMI0jVla3c0NAU8F8DYsM8jkwJvFNg5Acop2FzesP5IgecAIjy0+9n1/9a6NggrfeSMiflYXYt3lCnjHipDFTjLj/tsAQwtdOBbX7KNE6SkOJ4Uo3jLfVGZLoad4S5m1PFh8hcgRf/P9cJbxRkts6sX5RFGjya/RJ5j4jCDkGk8XDMn5WzSKa7AMnhLX3elqD7arQVnGcIeUdUYyxo1IBu3C1VLMEqWnT1rFxPvQX01ySGdFJGd0NkBYh5YthHIRqqWMByfL4UDPojMmVmy4oJhOAYwTTOVGGwOetXNhEf7t7AfDB9rTM5RnpC58YpK+83f4uBcg==",
+   "reg_dt": "2026-12-24T18:13:56"
   }
  ]
 }
