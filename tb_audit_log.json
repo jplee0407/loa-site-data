@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2909,
+ "next_id": 2910,
  "rows": [
   {
    "log_id": 2882,
@@ -349,6 +349,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-24T13:44:08",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2909,
+   "actor_type_cd": "MEMBER",
+   "actor_id": "hong01",
+   "action_cd": "CREATE",
+   "target": "문의 50-00-0 100~1,000톤",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2026-12-24T13:46:26",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
