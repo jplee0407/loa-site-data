@@ -1,6 +1,6 @@
 {
  "table": "tb_member",
- "next_id": 8,
+ "next_id": 9,
  "rows": [
   {
    "member_id": 1,
@@ -113,6 +113,22 @@
    "last_login_dt": "2026-12-23T19:57:46",
    "withdraw_dt": null,
    "email_bidx": "a7592090ecb3846d9d5b759cf6eea622cafbc50cc9926948bb4d7b86c63bf4a2"
+  },
+  {
+   "member_id": 8,
+   "login_id": "test01",
+   "pwd_hash": "pbkdf2_sha256$600000$4qYrrq4Px622bdGH++TqAw==$cA1uC+DiOboRG50jsB3tjdtysdD+ev1Z9rTBFWybn1g=",
+   "member_nm": "enc:v1:BZi89R6M1K2NMdtAgNRRj1Qi/4AGR6CdAhip1Ti9FzfEd6pbyg==",
+   "email": "enc:v1:yIowA1yGj2WCn8pmwt4lIY6sTTtK0+eQ8tpHRJ5MGaGJIQBCepmJm2sfGDCvFQ==",
+   "email_bidx": "a3cb0c2af5243e5c344c00dea614dcb1541f280dc07871e3feaec56ac2a79cfb",
+   "phone_no": "enc:v1:W/F3mWGAZrEfZOv10+FcBFXT8B1kh7k0SkE9ITRL2A25Pvi10/X4+kw=",
+   "position_nm": "대리",
+   "biz_no": "999-99-99997",
+   "status_cd": "ACTIVE",
+   "fail_cnt": 0,
+   "reg_dt": "2026-12-25T09:00:00",
+   "last_login_dt": null,
+   "withdraw_dt": null
   }
  ]
 }
