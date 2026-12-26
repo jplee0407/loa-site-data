@@ -155,8 +155,8 @@
   {
    "product_id": 4,
    "item_cd": "DOC",
-   "currency_cd": "EUR",
-   "price_amt": "enc:v1:7AdGZy5SlZ6DFFUFoGDSxl9OXDXNKGpnWB0Qzjp1tHI="
+   "currency_cd": "KRW",
+   "price_amt": "enc:v1:9+UEXcW0coweOx/JMVNG7ThouIKjnr2bp9Wg3SHo7+oe2Ho="
   },
   {
    "product_id": 4,
@@ -803,7 +803,7 @@
   {
    "product_id": 8,
    "item_cd": "EXPC",
-   "currency_cd": "EUR",
+   "currency_cd": "KRW",
    "price_amt": "enc:v1:Q8qCLE+53cfkgjVQLZ4QrCxW8E/TPSbxqFbUEZZQ0Nz3Ddg="
   },
   {

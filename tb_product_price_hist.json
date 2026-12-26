@@ -1,6 +1,6 @@
 {
  "table": "tb_product_price_hist",
- "next_id": 49,
+ "next_id": 51,
  "rows": [
   {
    "hist_id": 1,
@@ -480,6 +480,26 @@
    "before_amt": null,
    "after_amt": "enc:v1:DQBZBjOlY4wLFSvMz+gDdaruFI4WQqR7UQb0Xi62XKIDBdE=",
    "reg_dt": "2026-12-23T20:05:04",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 49,
+   "product_id": 4,
+   "item_cd": "DOC",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:7AdGZy5SlZ6DFFUFoGDSxl9OXDXNKGpnWB0Qzjp1tHI=",
+   "after_amt": "enc:v1:9+UEXcW0coweOx/JMVNG7ThouIKjnr2bp9Wg3SHo7+oe2Ho=",
+   "reg_dt": "2026-12-26T23:16:33",
+   "reg_admin_id": 1
+  },
+  {
+   "hist_id": 50,
+   "product_id": 8,
+   "item_cd": "EXPC",
+   "currency_cd": "KRW",
+   "before_amt": "enc:v1:Q8qCLE+53cfkgjVQLZ4QrCxW8E/TPSbxqFbUEZZQ0Nz3Ddg=",
+   "after_amt": "enc:v1:Q8qCLE+53cfkgjVQLZ4QrCxW8E/TPSbxqFbUEZZQ0Nz3Ddg=",
+   "reg_dt": "2026-12-26T23:16:33",
    "reg_admin_id": 1
   }
  ]
