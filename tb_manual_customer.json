@@ -1,0 +1,16 @@
+{
+ "table": "tb_manual_customer",
+ "next_id": 2,
+ "rows": [
+  {
+   "customer_id": 1,
+   "reg_dt": "2027-01-02T19:47:44",
+   "company_nm": "티오화학",
+   "company_size_cd": "MEDIUM",
+   "info_json": "enc:v1:xb72Q96ye3G2olpDQrMKeJj90YlHfL2yCm7HAkEioB37VIGymwNlrIAQ5ttwkN8r3hKAXdH5KcBcJdfZvLD2sMbt7TI8IPax7zJPkw0Gh3bm9lAvxdQv2v6Ys9OaHexeKEILh72+12FAM6L0w4es8yUXNcwk7bqBOsE+fSCwq5GJ+9UsvXQctF8lVSF6f2ajQhqcRJs5VKMDDowjK4SEp6PbPgLVC1zkhoZr0dTbUY1KZk98VQ==",
+   "upd_dt": "2027-01-02T19:47:44",
+   "admin_id": 1,
+   "admin_nm": "최팀장"
+  }
+ ]
+}
