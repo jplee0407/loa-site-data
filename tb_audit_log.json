@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2963,
+ "next_id": 2964,
  "rows": [
   {
    "log_id": 2882,
@@ -1051,6 +1051,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2026-12-25T00:12:57",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2963,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "LOGIN",
+   "target": "admin",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2027-01-02T19:46:46",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
