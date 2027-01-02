@@ -1,6 +1,6 @@
 {
  "table": "tb_mail_log",
- "next_id": 93,
+ "next_id": 94,
  "rows": [
   {
    "mail_id": 79,
@@ -141,6 +141,16 @@
    "subject": "[LOAHUB] 관리자 로그인 인증코드",
    "body": "enc:v1:AI8HXHb50bSeG5YdhEMaUHghIyrM+ZflnzbvFeuwkJx51NnZx9Mf3GdYDjBxk266tPK/X+aVtOzlRyHj5nT0fbvlv3KLFsXAaC+im3e24Odb6S2GBJDmkWhN6k55dsPLNBpBh+7o/uX/qjS2SihYjpYMweUT1JRPJyPbG3C3zPy5HtExDXaVmBQZYmMaIg/DJdzF+asT5oDFNM3cOEU8KN1IhfX9FFgvPNEVhhwzBBehu5WQW6Ayba9VWI6Wiwx1G9Bqo9T1zF+Geoyl8RQdXylDYV/FZfP9QBagEnq4/LIs45IMfX+5q/5ad+QdNVM56DGTyBTGLx7R+NCsDwm3AKHxDv0xQyjG4UQHDQE5Pdgo8jRxud+wOekeR9WtnibIJgPA012gigfYuRvZWFLNb/HfhuY9otpNOB2mwU+PmJ/mA1zAR6dsF0BssPkS/d+TmtA8Mo6ie+5LBnN7KrkYujA5oa4=",
    "reg_dt": "2026-12-25T00:12:37"
+  },
+  {
+   "mail_id": 93,
+   "mail_kind_cd": "AUTH_CODE",
+   "req_type_cd": "SYSTEM",
+   "req_id": null,
+   "to_addr": "enc:v1:IH3WNhqFCmqoJy5jjNXh7HyDRz8KroH/Nw8Bmmn3gmv4mcxbNQvpOaVs9Qs=",
+   "subject": "[LOAHUB] 관리자 로그인 인증코드",
+   "body": "enc:v1:YxiI3i8KS6Fqw1xzvJVy8NJk90Aj5XEFb91mX/lHUhqcxhme7tUcQ9l9C2KmwUNR2a8H0kNl/H69p8Qxe/ym0134KyfGYWivYUrTDiFFvP/q6aRocQvzxbd0cfsvdltbhOqOIodwzINu4r9Zc5WFeb3hYOJIu65kN1I0BtxkY7fEA5UV5BqyI8aMhGOcBSVgv/NnjaKYZaH1QvLKhyZS9sGeD2CiRJbYBVkNp/mok4IfHpWnSFZVRR/oAmpVXz3x+b2TR4DFvIma9MxNVLpXcUq2y8g2vdnuPJBX9eqn3FG1p76mcRJaxD+0gaon5RCUmbePONxSg11o4dP/0q0YMTpJ9llvaMoYt+rPB5BnXgZnmw2rU+qbVLAY3JmcUZ2/OQJpucF3BEqt9OjSiYyGW1xwL32nMU6euOWoVp4pTYefZKA4F2UqeItu/f9GpoQ88hIWLHuKsvJ30HS48+IINoJMNto6eXhuMAJdbwVTIG+VOk6MX1dtgIC963IK2J3LyA5j5qVFw33i34qbuHw=",
+   "reg_dt": "2027-01-02T19:46:33"
   }
  ]
 }
