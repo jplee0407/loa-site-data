@@ -19,7 +19,7 @@
    "opt_f26_yn": "N",
    "opt_stamp_yn": "Y",
    "opt_risk_yn": "Y",
-   "manual_quote_id": null,
+   "manual_quote_id": 1,
    "reg_dt": "2027-01-02T19:48:14",
    "admin_id": 1,
    "admin_nm": "최팀장"
