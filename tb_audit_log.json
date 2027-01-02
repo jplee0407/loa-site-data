@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2965,
+ "next_id": 2966,
  "rows": [
   {
    "log_id": 2882,
@@ -1077,6 +1077,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2027-01-02T19:46:48",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2965,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "MENU",
+   "target": "SCR-A-18 견적·신청서 수기발급",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2027-01-02T19:47:07",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
