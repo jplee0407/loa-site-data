@@ -1,6 +1,6 @@
 {
  "table": "tb_audit_log",
- "next_id": 2968,
+ "next_id": 2969,
  "rows": [
   {
    "log_id": 2882,
@@ -1116,6 +1116,19 @@
    "ip_addr": "test",
    "result_cd": "OK",
    "reg_dt": "2027-01-02T19:48:34",
+   "actor_company_nm": null,
+   "actor_nm": null,
+   "detail": null
+  },
+  {
+   "log_id": 2968,
+   "actor_type_cd": "ADMIN",
+   "actor_id": "lead",
+   "action_cd": "CREATE",
+   "target": "수기 신청서 M-20270102-001-1-v1",
+   "ip_addr": "test",
+   "result_cd": "OK",
+   "reg_dt": "2027-01-02T19:49:28",
    "actor_company_nm": null,
    "actor_nm": null,
    "detail": null
