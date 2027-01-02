@@ -1,0 +1,18 @@
+{
+ "table": "tb_manual_quote_item",
+ "next_id": 1,
+ "rows": [
+  {
+   "manual_quote_id": 1,
+   "seq": 1,
+   "product_id": 1,
+   "name_ko": "니켈",
+   "cas_no": "7440-02-0",
+   "reg_cd": "NEW",
+   "use_kind_cd": null,
+   "from_band_no": null,
+   "band_no": 1,
+   "amount_krw": "enc:v1:AGaUhK/wr40tYdWB05T0EFT/GSGJfpD20F37gvtebNNj3zIp"
+  }
+ ]
+}
